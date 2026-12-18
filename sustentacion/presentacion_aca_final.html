@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sustentación ACA Final — Cristian Camilo Tabares Villanueva</title>
+  <style>
+    :root {
+      --navy: #1B365D;
+      --blue: #2C5282;
+      --green: #2F855A;
+      --bg: #F7FAFC;
+      --text: #1A202C;
+      --muted: #4A5568;
+      --border: #CBD5E0;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Segoe UI', Calibri, sans-serif; background: #111827; color: var(--text); }
+    .controls {
+      position: fixed; bottom: 18px; right: 24px; z-index: 100;
+      display: flex; gap: 10px; align-items: center;
+      background: rgba(27, 54, 93, 0.92); color: #fff; padding: 8px 14px; border-radius: 999px;
+      font-size: 14px; box-shadow: 0 6px 20px rgba(0,0,0,0.3);
+    }
+    .controls button {
+      background: #fff; color: var(--navy); border: none; border-radius: 999px;
+      padding: 4px 12px; font-weight: 700; cursor: pointer;
+    }
+    .slide {
+      width: 1120px; min-height: 630px; margin: 24px auto; background: #fff;
+      border-radius: 10px; padding: 48px 56px; box-shadow: 0 12px 32px rgba(0,0,0,0.28);
+      display: flex; flex-direction: column; justify-content: space-between;
+      page-break-after: always; position: relative; border-top: 8px solid var(--navy);
+    }
+    .slide-header { display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid #EDF2F7; padding-bottom: 12px; margin-bottom: 24px; }
+    .slide-tag { font-size: 12px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--green); }
+    .slide-num { font-size: 13px; color: var(--muted); font-weight: 600; }
+    h1 { font-size: 34px; color: var(--navy); line-height: 1.22; margin-bottom: 16px; }
+    h2 { font-size: 26px; color: var(--navy); margin-bottom: 18px; }
+    p, li { font-size: 18px; line-height: 1.5; color: var(--text); }
+    ul { padding-left: 22px; display: flex; flex-direction: column; gap: 10px; }
+    .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+    .card { background: var(--bg); border: 1px solid var(--border); border-left: 5px solid var(--blue); border-radius: 8px; padding: 18px; }
+    .card.green { border-left-color: var(--green); }
+    .card h3 { font-size: 17px; color: var(--navy); margin-bottom: 8px; }
+    .card p { font-size: 15px; line-height: 1.45; }
+    table { width: 100%; border-collapse: collapse; margin-top: 8px; font-size: 14px; }
+    th { background: var(--navy); color: #fff; text-align: left; padding: 9px 10px; }
+    td { border-bottom: 1px solid var(--border); padding: 8px 10px; }
+    tr:nth-child(even) td { background: var(--bg); }
+    .highlight { background: #EBF8FF; border-left: 5px solid var(--navy); padding: 16px 20px; border-radius: 6px; font-size: 18px; font-weight: 600; color: var(--navy); }
+    .footer { display: flex; justify-content: space-between; font-size: 12px; color: var(--muted); border-top: 1px solid #EDF2F7; padding-top: 10px; margin-top: 20px; }
+    @media print {
+      body { background: #fff; }
+      .controls { display: none; }
+      .slide { margin: 0; box-shadow: none; border-radius: 0; width: 100%; height: 100vh; }
+    }
+  </style>
+</head>
+<body>
+  <div class="controls">
+    <button onclick="scrollSlide(-1)">← Anterior</button>
+    <span id="counter">11 diapositivas · 10 min</span>
+    <button onclick="scrollSlide(1)">Siguiente →</button>
+  </div>
+
+  <!-- Slide 1 -->
+  <section class="slide">
+    <div>
+      <div class="slide-header">
+        <span class="slide-tag">CUN · Escuela de Ingeniería · Ingeniería de Sistemas</span>
+        <span class="slide-num">01 / 11</span>
+      </div>
+      <h1 style="margin-top: 32px;">Apropiación de modelos de inteligencia artificial generativa para la optimización de la comercialización directa de productos orgánicos en pequeños productores de Silvania, Cundinamarca (2026–2027)</h1>
+      <p style="font-size: 20px; color: var(--blue); margin-top: 16px;">Sustentación Final — Trabajo de Investigación en Ingeniería (ISD37 · Grupo 55587)</p>
+      <div class="grid-2" style="margin-top: 40px;">
+        <div class="card">
+          <h3>Autor</h3>
+          <p><strong>Cristian Camilo Tabares Villanueva</strong><br/>Desarrollador de Software · Estudiante Ingeniería de Sistemas</p>
+        </div>
+        <div class="card green">
+          <h3>Contexto Académico</h3>
+          <p>Docente: Camilo Barajas<br/>Ciclo 26P05 · Silvania, Cundinamarca, Colombia</p>
+        </div>
+      </div>
+    </div>
+    <div class="footer"><span>ACA Final · ISD37</span><span>Diciembre de 2026</span></div>
+  </section>
+
+  <!-- Slide 2 -->
+  <section class="slide">
+    <div>
+      <div class="slide-header">
+        <span class="slide-tag">Planteamiento del Problema</span>
+        <span class="slide-num">02 / 11</span>
+      </div>
+      <h2>El cuello de botella no es falta de tecnología: es brecha digital de segundo nivel</h2>
+      <div class="grid-2">
+        <div class="card">
+          <h3>Realidad Territorial (Silvania)</h3>
+          <p>Producción diversa (café especial, mora, hortalizas) cerca de Fusagasugá y Bogotá (Acuerdo Municipal 08 de 2024), pero con alta dependencia de intermediación tradicional.</p>
+        </div>
+        <div class="card green">
+          <h3>Evidencia Nacional Verificada</h3>
+          <p><strong>MinTIC (2024):</strong> &gt;49M accesos móviles en Colombia (4G predominante).<br/><strong>DANE (2024, ENA 2023):</strong> 61,2M toneladas agropecuarias con fragmentación comercial.</p>
+        </div>
+      </div>
+      <div class="highlight" style="margin-top: 24px;">
+        Problema central: Limitada comercialización directa digital en pequeños productores orgánicos de Silvania, no por ausencia de teléfono, sino por alta fricción cognitiva frente a herramientas de escritorio.
+      </div>
+    </div>
+    <div class="footer"><span>Cristian Camilo Tabares Villanueva</span><span>Bloque 1 · 0:25 – 1:15</span></div>
+  </section>
+
+  <!-- Slide 3 -->
+  <section class="slide">
+    <div>
+      <div class="slide-header">
+        <span class="slide-tag">Diagnóstico Causal y Línea Base</span>
+        <span class="slide-num">03 / 11</span>
+      </div>
+      <h2>Priorización sistémica mediante Matriz de Vester (escala 0–3)</h2>
+      <table>
+        <thead>
+          <tr><th>Causa priorizada</th><th>Activo (X)</th><th>Pasivo (Y)</th><th>Clasificación</th><th>Rol en la solución</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>C2. Brecha y fricción cognitiva</strong></td><td>8</td><td>6</td><td><strong>Crítica</strong></td><td>Reducir carga cognitiva mediante lenguaje natural</td></tr>
+          <tr><td><strong>C5. Falta de flujos guiados (prompts)</strong></td><td>5</td><td>3</td><td><strong>Activa</strong></td><td>Palanca de intervención: caja modular móvil</td></tr>
+          <tr><td>C4. Desarticulación de confianza</td><td>4</td><td>6</td><td>Crítica leve</td><td>Fichas con trazabilidad y relato de origen</td></tr>
+          <tr><td>C1. Falta de activos digitales</td><td>3</td><td>7</td><td>Pasiva</td><td>Catálogos y mensajes en WhatsApp Business</td></tr>
+          <tr><td>C3. Tiempo y conectividad veredal</td><td>2</td><td>0</td><td>Indiferente</td><td>Selección de herramientas ≤ 15 MB/sesión</td></tr>
+        </tbody>
+      </table>
+      <p style="margin-top: 16px; font-size: 15px; color: var(--muted);">Línea base preliminar separa datos oficiales (DANE, MinTIC, OECD) de supuestos municipales por medir en campo en el OE1.</p>
+    </div>
+    <div class="footer"><span>Cristian Camilo Tabares Villanueva</span><span>Bloque 1 · 1:15 – 2:00</span></div>
+  </section>
+
+  <!-- Slide 4 -->
+  <section class="slide">
+    <div>
+      <div class="slide-header">
+        <span class="slide-tag">Pregunta y Objetivos</span>
+        <span class="slide-num">04 / 11</span>
+      </div>
+      <h2>Pregunta de investigación y arquitectura de objetivos</h2>
+      <div class="highlight" style="font-size: 16px; margin-bottom: 18px;">
+        ¿De qué manera la apropiación técnica de modelos de IAG, mediada por flujos de ingeniería de prompts en lenguaje natural desde dispositivos móviles, impacta la generación de activos digitales y fortalece la comercialización directa de productos orgánicos en pequeños productores de Silvania (2026–2027)?
+      </div>
+      <div class="grid-3">
+        <div class="card">
+          <h3>OE1 · Diagnosticar</h3>
+          <p>Barreras socio-técnicas, conectividad y venta directa en 20–30 productores de Silvania (Semanas 1–4).</p>
+        </div>
+        <div class="card">
+          <h3>OE2 · Caracterizar</h3>
+          <p>≥ 3 herramientas IAG en móviles gama baja/media: usabilidad, datos ≤ 15 MB y privacidad (Semanas 5–7).</p>
+        </div>
+        <div class="card green">
+          <h3>OE3 · Evaluar</h3>
+          <p>Impacto de piloto de 4 semanas: ≥ 75 % tareas completadas, ≥ 3 activos/productor y pedidos directos (Semanas 8–14).</p>
+        </div>
+      </div>
+    </div>
+    <div class="footer"><span>Cristian Camilo Tabares Villanueva</span><span>Bloque 2 · 2:00 – 3:10</span></div>
+  </section>
+
+  <!-- Slide 5 -->
+  <section class="slide">
+    <div>
+      <div class="slide-header">
+        <span class="slide-tag">Hipótesis y Variables</span>
+        <span class="slide-num">05 / 11</span>
+      </div>
+      <h2>Sistema de hipótesis contrastables y operacionalización</h2>
+      <div class="grid-2" style="margin-bottom: 18px;">
+        <div class="card green">
+          <h3>H1 (Hipótesis de investigación)</h3>
+          <p>La apropiación técnica de IAG con prompts móviles modulares incrementa la autonomía en generación de activos digitales y mejora los indicadores de venta directa en la muestra piloto.</p>
+        </div>
+        <div class="card">
+          <h3>H0 (Hipótesis nula)</h3>
+          <p>No existen variaciones estadísticamente significativas en la generación autónoma de activos digitales ni en los pedidos directos tras el piloto de 4 semanas.</p>
+        </div>
+      </div>
+      <table>
+        <thead><tr><th>Tipo</th><th>Variable</th><th>Indicadores clave</th></tr></thead>
+        <tbody>
+          <tr><td>Independiente</td><td>Apropiación técnica de IAG móvil</td><td>Tasa finalización (%), frecuencia semanal, escala TAM</td></tr>
+          <tr><td>Dependiente 1</td><td>Activos digitales comerciales</td><td>Piezas/semana, tiempo de creación, tasa de error factual</td></tr>
+          <tr><td>Dependiente 2</td><td>Desempeño en venta directa</td><td>Pedidos directos/semana, variación % canal directo</td></tr>
+          <tr><td>Control</td><td>Conectividad, gama móvil, escolaridad</td><td>Red (3G/4G/Wi-Fi), RAM del teléfono, años estudio</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="footer"><span>Cristian Camilo Tabares Villanueva</span><span>Bloque 2 · 3:10 – 4:00</span></div>
+  </section>
+
+  <!-- Slide 6 -->
+  <section class="slide">
+    <div>
+      <div class="slide-header">
+        <span class="slide-tag">Marco Teórico y Conceptual</span>
+        <span class="slide-num">06 / 11</span>
+      </div>
+      <h2>Cuatro pilares teóricos para entender la adopción rural</h2>
+      <div class="grid-2">
+        <div class="card">
+          <h3>1. TAM (Davis, 1989)</h3>
+          <p>Utilidad percibida y facilidad de uso percibida predicen la aceptación tecnológica.</p>
+        </div>
+        <div class="card">
+          <h3>2. Difusión de Innovaciones (Rogers, 2003)</h3>
+          <p>Compatibilidad lingüística, baja complejidad y prueba rápida aceleran adopción.</p>
+        </div>
+        <div class="card green">
+          <h3>3. Circuitos Cortos (Gori &amp; Castellini, 2023)</h3>
+          <p>Proximidad y comunicación transparente de atributos orgánicos construyen confianza.</p>
+        </div>
+        <div class="card green">
+          <h3>4. Prompts Modulares (Shah, 2024; Gouroubera et al., 2026)</h3>
+          <p>Interfaces conversacionales con rol, contexto y formato estabilizan salidas sin programar.</p>
+        </div>
+      </div>
+    </div>
+    <div class="footer"><span>Cristian Camilo Tabares Villanueva</span><span>Bloque 3 · 4:00 – 5:00</span></div>
+  </section>
+
+  <!-- Slide 7 -->
+  <section class="slide">
+    <div>
+      <div class="slide-header">
+        <span class="slide-tag">Estado del Arte y Marco Legal</span>
+        <span class="slide-num">07 / 11</span>
+      </div>
+      <h2>12 referentes indexados en Zotero y cumplimiento normativo</h2>
+      <div class="grid-2">
+        <div class="card">
+          <h3>Vacío en el Estado del Arte (2023–2026)</h3>
+          <ul>
+            <li>Enshassi et al. (2025) y OECD (2025): adopción rápida en pymes con formación breve.</li>
+            <li>Álvarez-Palomino &amp; Franco-Ortega (2025) y Gakhar et al. (2026): foco agronómico, vacío en comercialización directa.</li>
+            <li>Alsaleh et al. (2025): métricas clave de UX móvil.</li>
+          </ul>
+        </div>
+        <div class="card green">
+          <h3>Marco Legal (Pirámide de Kelsen)</h3>
+          <ul>
+            <li><strong>Ley 1581 de 2012:</strong> Consentimiento y anonimización (P01–P30).</li>
+            <li><strong>Leyes 23/1982 y 1915/2018:</strong> Titularidad del productor sobre sus fotos/relatos.</li>
+            <li><strong>Ley 1273 de 2009 + ISO 25010/27001:</strong> Higiene digital y calidad móvil.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer"><span>Cristian Camilo Tabares Villanueva</span><span>Bloque 3 · 5:00 – 6:00</span></div>
+  </section>
+
+  <!-- Slide 8 -->
+  <section class="slide">
+    <div>
+      <div class="slide-header">
+        <span class="slide-tag">Diseño Metodológico</span>
+        <span class="slide-num">08 / 11</span>
+      </div>
+      <h2>Enfoque mixto secuencial (CUAN + CUAL) con integración explícita</h2>
+      <div class="grid-3">
+        <div class="card">
+          <h3>Diseño y Muestra</h3>
+          <p>Pre-post de un grupo (4 semanas) con <strong>20–30 productores</strong> (conveniencia + bola de nieve) + 8–10 entrevistas por variación máxima hasta saturación.</p>
+        </div>
+        <div class="card">
+          <h3>Análisis Cuantitativo</h3>
+          <p>Estadística descriptiva + prueba de rangos con signo de <strong>Wilcoxon</strong> (o t pareada según Shapiro-Wilk, α = 0,05).</p>
+        </div>
+        <div class="card green">
+          <h3>Punto de Integración</h3>
+          <p>Triangulación convergente entre métricas de bitácora/rúbrica y codificación temática de entrevistas para explicar adopción.</p>
+        </div>
+      </div>
+    </div>
+    <div class="footer"><span>Cristian Camilo Tabares Villanueva</span><span>Bloque 4 · 6:00 – 7:20</span></div>
+  </section>
+
+  <!-- Slide 9 -->
+  <section class="slide">
+    <div>
+      <div class="slide-header">
+        <span class="slide-tag">Instrumentos, Validez y Ética</span>
+        <span class="slide-num">09 / 11</span>
+      </div>
+      <h2>Instrumentos listos en anexos con validación y salvaguardas</h2>
+      <ul>
+        <li><strong>Anexo A — Consentimiento informado:</strong> Autorización expresa Ley 1581 de 2012 y prohibición de ingresar datos personales sensibles en modelos públicos.</li>
+        <li><strong>Anexo B — Encuesta diagnóstica TAM adaptada:</strong> Conectividad veredal, gama del equipo, canal actual y escala Likert 1–5 en español sencillo.</li>
+        <li><strong>Anexo C — Guía de entrevista de cierre:</strong> Percepción de utilidad, reacción de compradores y ajustes de plantillas.</li>
+        <li><strong>Anexo D — Rúbrica técnica móvil:</strong> Consumo (≤ 15 MB), pasos (≤ 3), privacidad y tasa de finalización autónoma (meta ≥ 75 %).</li>
+      </ul>
+    </div>
+    <div class="footer"><span>Cristian Camilo Tabares Villanueva</span><span>Bloque 4 · 7:20 – 8:30</span></div>
+  </section>
+
+  <!-- Slide 10 -->
+  <section class="slide">
+    <div>
+      <div class="slide-header">
+        <span class="slide-tag">Presupuesto y Cronograma</span>
+        <span class="slide-num">10 / 11</span>
+      </div>
+      <h2>Viabilidad financiera y ejecución en 16 semanas (EDT)</h2>
+      <div class="grid-2">
+        <div class="card">
+          <h3>Presupuesto Total: $ 3.652.500 COP</h3>
+          <ul>
+            <li>Aporte en especie (investigador + equipo): $ 2.800.000</li>
+            <li>Desembolso efectivo (datos, transporte veredal, tarjetas de prompts, licencia contraste e imprevistos): <strong>$ 852.500 COP</strong></li>
+          </ul>
+        </div>
+        <div class="card green">
+          <h3>Cronograma (4 Fases · 16 Semanas)</h3>
+          <ul>
+            <li><strong>Mes 1 (S1–S4):</strong> Validación, encuesta OE1 y línea base.</li>
+            <li><strong>Mes 2 (S5–S8):</strong> Evaluación OE2 y caja de prompts.</li>
+            <li><strong>Mes 3 (S9–S12):</strong> Talleres y piloto 4 semanas (OE3).</li>
+            <li><strong>Mes 4 (S13–S16):</strong> Entrevistas, Wilcoxon y transferencia.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer"><span>Cristian Camilo Tabares Villanueva</span><span>Bloque 5 · 8:30 – 9:20</span></div>
+  </section>
+
+  <!-- Slide 11 -->
+  <section class="slide">
+    <div>
+      <div class="slide-header">
+        <span class="slide-tag">Conclusión Proyectada y Cierre</span>
+        <span class="slide-num">11 / 11</span>
+      </div>
+      <h2>Ingeniería de sistemas centrada en el usuario rural</h2>
+      <div class="highlight" style="margin-top: 24px;">
+        La solución más efectiva para el campo no siempre es programar una aplicación compleja desde cero, sino diseñar una capa de mediación lingüística y operativa (prompts modulares + WhatsApp Business) que reduzca la fricción cognitiva.
+      </div>
+      <div class="grid-2" style="margin-top: 32px;">
+        <div class="card">
+          <h3>Trazabilidad 100 %</h3>
+          <p>20 referencias verificadas en Zotero (`referencias_zotero.ris`), matriz de 12 referentes y coherencia total pregunta-objetivos-método.</p>
+        </div>
+        <div class="card green">
+          <h3>Muchas gracias</h3>
+          <p>Cristian Camilo Tabares Villanueva<br/>Repositorio: github.com/soycamiloypunto/investigacion_ingenieria</p>
+        </div>
+      </div>
+    </div>
+    <div class="footer"><span>Cristian Camilo Tabares Villanueva</span><span>Bloque 5 · 9:20 – 10:00</span></div>
+  </section>
+
+  <script>
+    let current = 0;
+    const slides = document.querySelectorAll('.slide');
+    function scrollSlide(dir) {
+      current = Math.max(0, Math.min(slides.length - 1, current + dir));
+      slides[current].scrollIntoView({ behavior: 'smooth' });
+    }
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'ArrowRight' || e.key === 'PageDown') scrollSlide(1);
+      if (e.key === 'ArrowLeft' || e.key === 'PageUp') scrollSlide(-1);
+    });
+  </script>
+</body>
+</html>

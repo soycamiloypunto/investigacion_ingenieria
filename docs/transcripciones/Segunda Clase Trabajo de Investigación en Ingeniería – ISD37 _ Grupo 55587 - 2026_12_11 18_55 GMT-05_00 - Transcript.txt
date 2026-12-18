@@ -1,0 +1,1109 @@
+﻿Segunda Clase Trabajo de Investigación en Ingeniería – ISD37 / Grupo 55587
+Asistentes
+ALBERT ANTONIO BARRAZA GAMERO, ALFONSO GALEANO CONDE, ANDREA VERÓNICA CASTELBLANCO URREGO, CAMILO ANDRÉS BARAJAS ROZO, DEISY JOHANNA RODRIGUEZ RIVEROS, EDWIN GIOVANNY CARRANZA VARGAS, FREDY IVAN CARVAJAL BAYONA, JHON KENNEDY MENDOZA URREGO, JHON MAYRON HINESTROZA VALENCIA, JORGE LUIS TRILLERAS DIAZ, JUAN FERNANDO BUSTAMANTE ACEVEDO, MARIA JOSE ACOSTA POLO, Presentación de CAMILO ANDRÉS BARAJAS ROZO
+Transcripción
+CAMILO ANDRÉS BARAJAS ROZO: Bueno, muy buenas tardes a todos los que están conectados.
+CAMILO ANDRÉS BARAJAS ROZO: Eh, muchísimas gracias por su puntualidad.
+CAMILO ANDRÉS BARAJAS ROZO: Les pido, por favor, esperemos unos 10 minuticos más a que se conecten más personas y iniciamos.
+CAMILO ANDRÉS BARAJAS ROZO: Listo.
+ALFONSO GALEANO CONDE: Listo, profe.
+ALFONSO GALEANO CONDE: Gracias.
+ALFONSO GALEANO CONDE: Buenas noches.
+00:05:00
+CAMILO ANDRÉS BARAJAS ROZO: Bueno, eh buenas tardes para todos, para los que se acabaron de conectar.
+CAMILO ANDRÉS BARAJAS ROZO: Estamos esperando aproximadamente 4 minutos para iniciar.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces les pido un poco de paciencia.
+CAMILO ANDRÉS BARAJAS ROZO: M.
+CAMILO ANDRÉS BARAJAS ROZO: Listo, ahora sí ya vamos a continuar.
+CAMILO ANDRÉS BARAJAS ROZO: Vamos a iniciar ahora sí la sesión del día de hoy.
+CAMILO ANDRÉS BARAJAS ROZO: Eh, bueno, actualmente ya se encuentra la grabación disponible.
+CAMILO ANDRÉS BARAJAS ROZO: Eh, apenas termine el encuentro como tal, las estaré cargando.
+CAMILO ANDRÉS BARAJAS ROZO: Yo creo que más tardar el día de mañana.
+CAMILO ANDRÉS BARAJAS ROZO: Eh, déjenme por acá activo la cámara.
+CAMILO ANDRÉS BARAJAS ROZO: Listo.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, eh, primero voy a decirles que me encuentro enfermo, entonces perdón si me escuchan un poco mal.
+00:10:00
+CAMILO ANDRÉS BARAJAS ROZO: Eh, todavía estoy bastante resentido de la garganta.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, si no me escuchan muy bien o si no se alcanza a entender o me escucha muy bajito, me lo dicen y por favor eh yo repito lo que acabo de decir o lo escribo por el chat.
+CAMILO ANDRÉS BARAJAS ROZO: Eso para que lo tengan en cuenta.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Y ya y ya con respecto a eso, pues no hay nada más que mencionar.
+CAMILO ANDRÉS BARAJAS ROZO: Ahora sí, lo que yo les quiero mostrar el día de hoy.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, regálenme un segundo para compartirles pantalla y ya les muestro eh justamente el contenido de la sesión del día de hoy.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Listo.
+CAMILO ANDRÉS BARAJAS ROZO: Ahora sí, espero estén viendo mi pantalla.
+CAMILO ANDRÉS BARAJAS ROZO: Me confirman eh en la reunión.
+CAMILO ANDRÉS BARAJAS ROZO: Si están viendo mi pantalla, pueden levantar el pulgar, pueden escribirme por el chat o pueden activar el micrófono.
+ALFONSO GALEANO CONDE: Sí, señor.
+CAMILO ANDRÉS BARAJAS ROZO: Listo.
+ALFONSO GALEANO CONDE: Se está viendo
+CAMILO ANDRÉS BARAJAS ROZO: Listo.
+CAMILO ANDRÉS BARAJAS ROZO: Muchísimas gracias.
+CAMILO ANDRÉS BARAJAS ROZO: Ahí veo que participaron.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, eh parece que sí se está viendo.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, lo que yo les quiero comentar, ustedes son el curso trabajo de investigación en la ingeniería 55587. Eh, bueno, entonces, ¿por dónde vamos a iniciar en este caso?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, ven que hoy la clase fue un poco diferente a las sesiones eh que supuestamente se tienen planteadas o que desde la Dirección Nacional de Investigaciones se tienen planteadas.
+CAMILO ANDRÉS BARAJAS ROZO: Yo les había dicho que por horario ellos exigen de que sea siempre de 5 a 7 de la tarde y que sea un día entre semana, de lunes a viernes.
+CAMILO ANDRÉS BARAJAS ROZO: Sin embargo, por un tema de de que estaba esperando a que todos ustedes respondieran lo que es el lo que es e el formulario e de selección de las clases, porque recuerden que yo la primera semana les había enviado un formulario,
+CAMILO ANDRÉS BARAJAS ROZO: ese formulario estaba orientado para que ustedes pudieran eleger el día que les quedaba más conveniente para dictar la clase, porque el horario, vuelvo y les repito, siempre es el mismo, es de 5 a si pues estaba esperando a que hubieran más respuestas,
+CAMILO ANDRÉS BARAJAS ROZO: sin embargo, hubo poca participación, pero con esa poca participación aunque sea se logró establecer un día eh que la mayoría, creo yo, le quedaba fácil asistir a los encuentros.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, el lo que yo encontré en ese formulario fue que los lunes de 5 a 7 es como como la zona preferida para ustedes para tomar la clase.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, de cierta manera ese ya quedó como el horario establecido.
+CAMILO ANDRÉS BARAJAS ROZO: Ya ustedes ya les envié lo que es un una programación en Google Calendar con copia su correo.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, seguramente ya les llegó la notificación.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, para que por favor la acepten, la revisen y ya como tal ese quedó establecido el horario los lunes de 5 a 7. ¿Qué pasa entonces?
+CAMILO ANDRÉS BARAJAS ROZO: Como este lunes fue fue lunes 7 de diciembre, fue lunes de velitas y de cierta manera yo todavía no había no habían respondido como la mayoría el formulario y no se podía determinar un día concreto, pues de cierta manera lo que yo hice fue organizar la sesión,
+CAMILO ANDRÉS BARAJAS ROZO: una sesión provisional para el día de hoy.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, por eso es que se está dictando en un horario extraordinario y en un día que ustedes no eligieron inicialmente.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Eso como para que lo tengan en cuenta.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, vuelvo y les digo, o sea, la intención es llegar a un acuerdo entre ustedes y yo como docente.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, definir cuáles son mis espacios y cuáles son los espacios que ustedes les queda pertinente para asistir.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, eso es como para aclarar un poco acerca de de la sesión del día de hoy.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Eso por esa parte.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, eh nuevamente, como yo siempre suelo hacer en mis cursos, pues vamos a iniciar por la plataforma.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, ¿por qué es importante la plataforma?
+CAMILO ANDRÉS BARAJAS ROZO: Porque básicamente la plataforma donde ustedes van a tener su interacción con el curso.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, más allá de incluso los encuentros sincrónicos como son estos, lo principal es que ustedes puedan acceder a la plataforma, revisar los contenidos y realizar los eventos evaluativos.
+CAMILO ANDRÉS BARAJAS ROZO: Eso es lo primordial.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Con que ustedes desarrollen eso, ya yo me doy por satisfecho, aunque igual en el reglamento académico dice que es obligatorio asistir a los encuentros y revisar las grabaciones, pero yo destaco la importancia de la plataforma porque si ustedes no están pendientes de la plataforma,
+CAMILO ANDRÉS BARAJAS ROZO: pues seguramente vayan a a perder el curso como tal, porque pues en el en la plataforma está todo literalmente.
+CAMILO ANDRÉS BARAJAS ROZO: Eh, recordemos que la plataforma está dividida en dos zonas.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, la primera zona es la zona de bienvenida y la zona general.
+CAMILO ANDRÉS BARAJAS ROZO: Después ya viene la zona temática, que es donde básicamente están los tres cortes.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, tema uno es el corte uno, tema dos corte dos y tema tres el corte tres.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, aquí, ¿qué quiero comentarles acerca de la plataforma?
+00:15:00
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, primero me voy a ir a la zona de avisos que está en la parte general.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, aquí yo les coloqué dos avisos que son muy importantes.
+CAMILO ANDRÉS BARAJAS ROZO: El primero se denomina espacio de asesorías.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, vamos a ver qué es este aviso.
+CAMILO ANDRÉS BARAJAS ROZO: Recordemos que yo en avisos yo les había indicado que les había indicado que aquí es donde básicamente les voy a comunicar información acerca de la clase.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, es una especie de espacio en donde yo tengo una interacción directa con ustedes, ¿no?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces ahí donde ustedes me pueden leer, donde ustedes pueden enterarse de los aspectos importantes de la clase.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces ahí yo les voy a estar hablando de programación de la clase, si una clase no se puede dictar, eh si la voy a reprogramar, eh por ejemplo eh si alguna eventualidad pasa o en general cosas improvistas o no improvistas o programadas que pasen con respecto a la clase.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces lo primero es que yo les coloqué este aviso de acá que se llama espacio de asesorías.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, si yo le doy clic a este espacio de asesorías que dice, básicamente esto es para informarles que ya se estableció un día en concreto en donde vamos a realizar las asesorías.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, ¿cuál cuál es el el tema principal de las asesorías?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, las asesorías están destinadas a que si ustedes no entendieron un tema, si ustedes de cierta manera tienen problemas para desarrollar su ACA número uno o su ACA final, entonces por favor asistan a las asesorías, yo les respondo las preguntas que ustedes tengan,
+CAMILO ANDRÉS BARAJAS ROZO: les ayudo a corregir sus trabajos.
+CAMILO ANDRÉS BARAJAS ROZO: Obviamente no les voy a no se los voy a hacer, sino que simplemente les voy a dar como unas indicaciones para que ustedes mejoren el AK1 o el AK final y que lo puedan entregar de manera correcta.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, ¿cuándo van a iniciar las asesorías?
+CAMILO ANDRÉS BARAJAS ROZO: Van a iniciar este sábado 12 de diciembre.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Las asesorías van a ser los sábados de 9 a 10 a.
+CAMILO ANDRÉS BARAJAS ROZO: Lastimosamente es el horario que a mí me queda disponible.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, por favor, les pido de cierta manera flexibilidad en este sentido, aunque entiendo que hay personas que no se pueden conectar un sábado, ¿no?
+CAMILO ANDRÉS BARAJAS ROZO: Y mucho menos en el horario de la mañana.
+CAMILO ANDRÉS BARAJAS ROZO: Por eso es que yo les propongo que de igual manera, si ustedes no tienen el tiempo, pero igualmente quieren el espacio de asesoría, me lo hagan saber a través de mi correo electrónico y yo de cierta manera intento buscar un espacio en mi agenda y
+CAMILO ANDRÉS BARAJAS ROZO: organizamos aunque sea un encuentro de 10, 15 minutos, 20 minutos para una asesoría, ¿listo?
+CAMILO ANDRÉS BARAJAS ROZO: Una asesoría muy corta, muy concreta, pero que de cierta manera también les quede bien a ustedes como me quede bien a mí.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, como les digo, todo se trata de ir negociando, ¿listo?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, no es como imponer, sino negociar.
+CAMILO ANDRÉS BARAJAS ROZO: Eh, aquí les dejé el enlace para que se puedan conectar a las asesorías.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, como vuelvo y les digo, estos son como los horarios de asesorías.
+CAMILO ANDRÉS BARAJAS ROZO: Algo importante con estas asesorías que quiero comentarles es que me he dado cuenta que esas asesorías no asiste mucha gente.
+CAMILO ANDRÉS BARAJAS ROZO: De hecho, hay días en donde no hay nadie en las asesorías.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, de cierta manera es un tiempo que yo puedo destinar para otras cosas, ¿no?
+CAMILO ANDRÉS BARAJAS ROZO: Porque pues obviamente yo no solo eh les estoy dictando clases, sino que también organizo clases, soy docente de investigación, entonces escribo artículos, documentos, ponencias.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, de cierta manera es un poco un tiempo que que yo puedo destinar a otra cosa.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, eh si alguien se va a conectar a la asesoría, por favor escríbame mi correo electrónico para confirmarme que va a a asistir.
+CAMILO ANDRÉS BARAJAS ROZO: Yo de cierta manera preparar un poco la asesoría y estar ahí porque pues la asesoría no es una clase, ¿no?
+CAMILO ANDRÉS BARAJAS ROZO: No, yo no voy a dictar un tema en la asesoría.
+CAMILO ANDRÉS BARAJAS ROZO: La asesoría simplemente es para escucharlos a ustedes y darles respuesta o solución.
+CAMILO ANDRÉS BARAJAS ROZO: con respecto a una temática que ustedes tengan duda o con respecto a algún trabajo que ustedes quieran entregar.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, por eso es que las asesorías, pues entre comillas, yo considero que que mejor me escriban para confirmar que van a asistir, como para yo poder dedicar este tipo para otra cosa si no van a asistir, porque es que me doy cuenta que la mayoría de veces no hay nadie conectado en una asesoría.
+CAMILO ANDRÉS BARAJAS ROZO: una clase, sí, ustedes pues no hay problema con que no haya nadie, yo la dicto normalmente, igual ustedes pueden revisar la grabación unos días después o no, pero una asesoría pues si no hay nadie es como complicado un poco eh desarrollarla de esa manera.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, eso es como para informarlos eh y que te que quede todo claro desde un inicio.
+CAMILO ANDRÉS BARAJAS ROZO: Y bueno, listo.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, pasando al segundo al segundo aviso que les coloqué acá, es el aviso de las clases de trabajo e investigación.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, como tal, ya quedó establecido las clases, cuándo y dónde se van a dictar.
+00:20:00
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, ¿cuándo se van a dictar los días lunes?
+CAMILO ANDRÉS BARAJAS ROZO: De las 7 a las 19, o sea, de las 5 a las 7 de la tarde.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, todos los lunes vamos a tener clase desde las 5 a las 7. Este horario ya quedó fijo.
+CAMILO ANDRÉS BARAJAS ROZO: Ese horario se estableció a partir de, obviamente, mi disponibilidad como docente y el día que ustedes eligieron en ese formulario que yo les envié.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, de cierta manera, yo esperé bien juicioso que hubieran bastantes respuestas y me di cuenta que la mayoría le quedaba conveniente ese horario.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, de cierta manera fue algo que ustedes eh eligieron y que ustedes eh de cierta manera determinaron que fue lo mejor.
+CAMILO ANDRÉS BARAJAS ROZO: Este es el enlace que ustedes pueden asistir, aunque de igual manera, vuelvo y les digo, eso ya de cierta manera les debió llegar eh a su Google Calendar y ya debe estar programado en el Google Calendar.
+CAMILO ANDRÉS BARAJAS ROZO: Y si no, pues acepten y ya les queda ahí programado en el Google Calendar.
+CAMILO ANDRÉS BARAJAS ROZO: Y también les envié copia a su correo.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces ustedes pueden revisar y ya de cierta manera también les les aparece lo que es los encuentros como tal.
+CAMILO ANDRÉS BARAJAS ROZO: Este enlace pueden acceder desde el enlace también.
+CAMILO ANDRÉS BARAJAS ROZO: De hecho, acá si le doy click me dice que el próximo encuentro es el lunes 14. Listo.
+CAMILO ANDRÉS BARAJAS ROZO: Bueno, eh este enlace sirve para todas las clases, ¿listo?
+CAMILO ANDRÉS BARAJAS ROZO: Desde la primera hasta la última.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, como vuelvo y les digo, este horario va a ser fijo.
+CAMILO ANDRÉS BARAJAS ROZO: Ya todas las clases que se van a dictar de aquí a que se acabe el curso van a ser los días lunes, ¿listo?
+CAMILO ANDRÉS BARAJAS ROZO: En este horario.
+CAMILO ANDRÉS BARAJAS ROZO: Eh, no sé si tienen preguntas, dudas con respecto a estos avisos que les acabo de mencionar.
+ALFONSO GALEANO CONDE: No, profe, está está claro el tema.
+ALFONSO GALEANO CONDE: Eh, de pronto la clase del lunes, digamos que a las 5 de la tarde me queda un poco difícil, pero bueno, ahí la estaré viendo de manera asincrónica.
+ALFONSO GALEANO CONDE: Gracias, profe.
+CAMILO ANDRÉS BARAJAS ROZO: Listo, Alfonso, no, no te preocupes.
+CAMILO ANDRÉS BARAJAS ROZO: Eh eh nuevamente vuelvo y les digo, eh son horarios que establece la dirección de investigaciones.
+CAMILO ANDRÉS BARAJAS ROZO: Yo entiendo que es un poco complejo.
+CAMILO ANDRÉS BARAJAS ROZO: A mí me gustaría hacerla un poco más tarde.
+CAMILO ANDRÉS BARAJAS ROZO: De hecho, esta clase a mí me parece perfecta, de 7 a 9. Siento que les queda muy bien a ustedes porque pues obviamente yo entiendo que ustedes tienen otros compromisos, pero lastimosamente es lo que establece la Dirección Nacional de Investigación,
+CAMILO ANDRÉS BARAJAS ROZO: que es básicamente a la al donde yo estoy eh como tal mi contrato, ¿no?, que es la dirección de investigación.
+CAMILO ANDRÉS BARAJAS ROZO: Eh, bueno, otra cosa que le quiero comentar, pues si es igualmente si no pueden asistir, vean las grabaciones.
+CAMILO ANDRÉS BARAJAS ROZO: Yo no tengo ningún problema con que no asistan a la clase, pero sí es importante que por favor revisen las grabaciones.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, eso como temas por aclarar, o sea, eso ya lo había mencionado anteriormente, pero igual como cosas que vale la pena mencionar.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, no no sea más preguntas, dudas, comentarios.
+CAMILO ANDRÉS BARAJAS ROZO: Listo, parece que todo claro.
+CAMILO ANDRÉS BARAJAS ROZO: Bueno, entonces ya con esta parte terminamos la zona de avisos.
+CAMILO ANDRÉS BARAJAS ROZO: Algo también bastante importante y que me quiero detener es en el centro de recursos de la asignatura.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces no sé si ustedes ya tuvieron la posibilidad de acceder al centro de recursos de la asignatura.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, eh, no sé si quiere participar, si quiere comentarme por el chat.
+ALFONSO GALEANO CONDE: Sí, en mi caso sí, profe, sí, ya he accedido a los recursos, ahí están las guías, pues usted nos pone un ejemplo ahí del tema del trabajo, así que sí, por mi parte sí he podido acceder.
+ALFONSO GALEANO CONDE: Gracias.
+ALFONSO GALEANO CONDE: Yeah.
+CAMILO ANDRÉS BARAJAS ROZO: Listo, muchísimas gracias.
+CAMILO ANDRÉS BARAJAS ROZO: Eh, bueno, entonces ya como el compañero nos lo dijo, el compañero Alfonso, él ya pudo acceder a este centro de recursos la asignatura.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, pues él bien nos dijo que es una carpeta de Google Drive.
+CAMILO ANDRÉS BARAJAS ROZO: En esta carpeta de Google Drive se encuentra lo que son las diapositivas, lo que son e los ejemplos y demás documentos importantes, ¿no?
+CAMILO ANDRÉS BARAJAS ROZO: Algo importante que yo quiero comentarles es que les acabo de anexar en clases la clase número uno.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, ustedes le dan clic a la clase número uno, encuentras lo que es la grabación de la primera clase.
+CAMILO ANDRÉS BARAJAS ROZO: Eh, entonces aquí ya está completa esta grabación y encuentra la transcripción del chat.
+CAMILO ANDRÉS BARAJAS ROZO: Listo.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, algo importante en la transcripción del chat es que yo les había colocado acá lo que es el acuerdo pedagógico, entonces no recuerdo cuál de estos enlaces es, pero acá les coloqué el acuerdo pedagógico.
+CAMILO ANDRÉS BARAJAS ROZO: Me di cuenta que muy poca gente ha respondido el acuerdo pedagógico.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, por favor, los que están viendo la grabación y los que están en llamada, si no han respondido el acuerdo pedagógico, por favor, lo hagan.
+CAMILO ANDRÉS BARAJAS ROZO: Recuerden que el acuerdo pedagógico yo también se los coloqué en documentos importantes acá en acuerdo pedagógico.
+CAMILO ANDRÉS BARAJAS ROZO: Acá tienen el enlace y pueden acceder al formulario del acuerdo pedagógico.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+00:25:00
+CAMILO ANDRÉS BARAJAS ROZO: Para que por favor lo respondan porque es indispensable que lo hagan.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, bueno, eso por esa parte.
+CAMILO ANDRÉS BARAJAS ROZO: Eh, bueno, entonces continuamos.
+CAMILO ANDRÉS BARAJAS ROZO: Les había dicho que ya les cargué la clase número uno, entonces lo que es la grabación y el la copia de del del chat, ¿no?
+CAMILO ANDRÉS BARAJAS ROZO: También les coloqué las diapositivas.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, recordemos que la sesión número uno, yo trabajé lo que fue la clase uno y la clase dos porque les había dicho que había un lío administrativo, entonces de cierta manera no se pudo dictar la clase número uno.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, de cierta manera yo en esa clase número dos dicté lo que fue la clase uno y la clase dos.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, básicamente eso es como como tal los contenidos y por eso es que la clase uno tiene las diapositivas de la clase uno y la clase número dos.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Bueno, eso es como lo que yo quiero comentarles que si les anexé.
+CAMILO ANDRÉS BARAJAS ROZO: Eh, también les voy a anexar lo que es la clase número dos apenas finalice la grabación de esta clase.
+CAMILO ANDRÉS BARAJAS ROZO: Algo también que les quiero comentar es que de pronto voy a ver si les coloco un ejemplo del aca número uno.
+CAMILO ANDRÉS BARAJAS ROZO: Sin embargo, pues es bastante sencillo porque es un avance delante del proyecto que ustedes ya tienen y de cierta manera ya ustedes tienen un ejemplo acá en documentos importantes.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, acá está el ejemplo y si recuerdan el ACA número uno es bastante sencillo y explícito.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, ¿qué nos dice el ACA número uno?
+CAMILO ANDRÉS BARAJAS ROZO: Bueno, en la ACA número uno nos dice que es un documento de cuatro a seis páginas sin contar la portada y las referencias.
+CAMILO ANDRÉS BARAJAS ROZO: Tiene que ir planteamiento del problema con las causas, consecuencias y la pregunta de investigación, justificación teórica y metodológica y los objetivos.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Objetivo general y los tres objetivos específicos.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, si nos vamos al ejemplo que yo les dejé en la plataforma, pues es un ejemplo muy muy diciento y muy explícito.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, acá está lo que es la problematización.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, observen que contiene lo que les había dicho, causas, consecuencias y alternativas de solución.
+CAMILO ANDRÉS BARAJAS ROZO: Acá está la pregunta de investigación, está la justificación, están los objetivos, tanto el general como los específicos.
+CAMILO ANDRÉS BARAJAS ROZO: Y básicamente esto es lo que tienen que desarrollar en este primer ac estoy pensando en cargarles otro ejemplo que es este que tengo acá.
+CAMILO ANDRÉS BARAJAS ROZO: Ya lo tengo listo, lo alcancé a terminar esta semana como para que ustedes puedan observar también otro otro ejemplo.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, acá hay otra problematización.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, este es el título, este es el planteamiento del problema, esto es el contexto y los antecedentes.
+CAMILO ANDRÉS BARAJAS ROZO: Acá de cierta manera coloca un diagrama como para ejemplificar un poco más estos antecedentes de acá.
+CAMILO ANDRÉS BARAJAS ROZO: Acá nombra unas causas, unas consecuencias, plantea una justificación teórica y práctica.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Acá plantea lo que son los objetivos y por último hace una tabla de concordancia, aunque esta tabla yo creo que sobra.
+CAMILO ANDRÉS BARAJAS ROZO: Yo se las coloqué como para que lo observen, pero esto no es obligatorio.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, eh para que pues tengan dos ejemplos y dos maneras diferentes de ver la cosa.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces este ejemplo lo iré trabajando conforme vayamos avanzando las temáticas.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces acá vuelvo y les digo, este documento es un ejemplo académico.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces las cifras son ilustrativas.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Eh, entonces se los voy a colgar como para que tengan dos diferentes ejemplos para para observar y ver.
+CAMILO ANDRÉS BARAJAS ROZO: que es el contenido del de los sacas como tal.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Bueno, eso por esa parte.
+CAMILO ANDRÉS BARAJAS ROZO: Ahora, entonces ya terminé la parte general, ahora sí me voy a las temáticas.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, recordemos que cada temática corresponde a un corte.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, vamos en el tema número uno, porque estamos en el corte uno.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, aquí encontramos lo que es la página de contenidos del corte.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, contenido uno, contenido dos y contenido tres.
+CAMILO ANDRÉS BARAJAS ROZO: El contenido tres es el que vamos a trabajar el día de hoy, ¿listo?
+CAMILO ANDRÉS BARAJAS ROZO: que corresponde a la semana número tres.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, recordemos que tenemos una evaluación docente.
+CAMILO ANDRÉS BARAJAS ROZO: Cada semestre es una evaluación docente.
+CAMILO ANDRÉS BARAJAS ROZO: Eh, entonces esta evaluación docente es indispensable que ustedes la hagan para que se desbloqueen sus eventos evaluativos.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, si no hacen la evaluación docente, no se les va a desbloquear los eventos evaluativos del corte.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, como este es el corte uno, pues si no hacen la evaluación docente uno, no se les desbloquea el quiz uno ni el AK número uno.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces recordemos que tenemos un quiz número uno.
+CAMILO ANDRÉS BARAJAS ROZO: Yo les había dado tiempo para que ustedes hacan este quiz número uno.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, habíamos establecido la primera clase que hasta el día de hoy, viernes 11 de diciembre a las 23:59 horas es el plazo que ustedes tienen para hacer este quiz.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Este quiz tiene que ver básicamente con lo que ya trabajamos la primera semana, o sea, con los contenidos de la clase uno y la clase número dos.
+CAMILO ANDRÉS BARAJAS ROZO: Tenemos también este AKA, tenemos el AKA número uno.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, que este AKA número uno es lo que yo les había dicho, este ejemplo que les acabo de mostrar y este otro ejemplo que les acabo de mostrar, este es el ejemplo del AK final como tal, el que está en la plataforma.
+00:30:00
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces ustedes ven y ya están todos los contenidos.
+CAMILO ANDRÉS BARAJAS ROZO: O sea, esto es lo que tenemos que lograr nosotros con el AK final.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, el AK, el AK, el AK1 es un avance de este primer del AK final.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, simplemente que ustedes hagan esta primera parte, problematización, justificación y objetivos.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, por eso es que el otro ejemplo del acta número uno lo deja hasta ahí.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, problematización, eh, justificación y objetivos.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, básicamente eso es lo que yo quiero que ustedes suban.
+CAMILO ANDRÉS BARAJAS ROZO: Eh, entonces, pues es bastante sencillo.
+CAMILO ANDRÉS BARAJAS ROZO: Acá mismo, es muy claro con lo que debe contener.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, problematización con causos, consecuencias y pregunta de investigación, justificación, práctica, teórica y metodológica, objetivos y al menos tres objetivos específicos.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Eso por esa parte.
+CAMILO ANDRÉS BARAJAS ROZO: Eh, recuerden que aquí también en la en el centro de recursos de la asignatura, en documentos importantes, yo les dejé una guía.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces esta guía establece qué debe contener el título, qué debe contener el planteamiento del problema, qué debe contener la justificación, cómo se plantea el objetivo general, cuáles son los objetivos específicos.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Y básicamente esto es el contenido de este primer ac.
+CAMILO ANDRÉS BARAJAS ROZO: No sé si tienen dudas, preguntas.
+ALBERT ANTONIO BARRAZA GAMERO: Ah.
+CAMILO ANDRÉS BARAJAS ROZO: Recuerden las fechas, ¿no?
+CAMILO ANDRÉS BARAJAS ROZO: Recuerden que el quiz uno va a estar el día de hoy, ¿no?
+CAMILO ANDRÉS BARAJAS ROZO: Día viernes 11 de diciembre a las 23:59 horas.
+CAMILO ANDRÉS BARAJAS ROZO: Y el ACA 1 va hasta el domingo 13 de diciembre a las 23:59 horas.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, no sé si tienen dudas, preguntas, comentarios.
+CAMILO ANDRÉS BARAJAS ROZO: Ahí veo que hay una mano levantada.
+CAMILO ANDRÉS BARAJAS ROZO: Eh, Albert, eh, ¿tienes una pregunta?
+ALBERT ANTONIO BARRAZA GAMERO: Sí, sí.
+ALBERT ANTONIO BARRAZA GAMERO: Buenas noches.
+ALBERT ANTONIO BARRAZA GAMERO: Sí, profesor y compañeros.
+ALBERT ANTONIO BARRAZA GAMERO: Eh, sí, mi pregunta era si el ACA iba hasta el 13 y si es en grupo de seis tengo entendido máximo.
+CAMILO ANDRÉS BARAJAS ROZO: Exactamente.
+CAMILO ANDRÉS BARAJAS ROZO: Sí, el el ACA efectivamente va hasta este domingo 13. Es algo muy sencillo, vuelvo y se los digo, o sea, son siete páginas sin contar la portada y sin contar las referencias.
+CAMILO ANDRÉS BARAJAS ROZO: es algo muy concreto, tampoco no no se extienda mucho en eso.
+CAMILO ANDRÉS BARAJAS ROZO: Eh, la intención es obviamente que ustedes evidencien un proceso de investigación.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, aquí básicamente yo lo que yo les exijo es que las referencias estén muy bien planteadas y que todo siga la estructura que yo les había mencionado, esa estructura que está en la guía de presentación del del documento final.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, si ustedes hacen eso, si siguen la guía, si lógicamente entregan lo que está acá y si son bien cuidadosos con las referencias que colocan, pues ya con eso se pueden dar por bien servidos.
+CAMILO ANDRÉS BARAJAS ROZO: Y en cuanto a si son seis personas, eh, sí es un grupo como máximo de seis personas.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, la intención es que por favor se vayan organizando.
+CAMILO ANDRÉS BARAJAS ROZO: Eh, yo sé que estamos ya cerca del cierre, entonces intentemos como agilizar ese proceso.
+CAMILO ANDRÉS BARAJAS ROZO: De igual manera, si ustedes no encuentran equipo, ya sea porque laboralmente no pueden hacérselo en un equipo, porque personalmente no no se sienten bien en un equipo o por alguna otra razón, por favor les pido que me la comenten en mi correo electrónico,
+CAMILO ANDRÉS BARAJAS ROZO: yo los tengo en cuenta y de cierta manera entreguen su trabajo de manera individual como para que no se les pase la fecha del 13 de diciembre.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+ALBERT ANTONIO BARRAZA GAMERO: Disculpe, otra pregunta.
+ALBERT ANTONIO BARRAZA GAMERO: Esta este curso está encadenado con el proyecto de grado que tenemos que hacer el próximo semestre para graduarnos de ingenieros de sistema.
+ALBERT ANTONIO BARRAZA GAMERO: M.
+CAMILO ANDRÉS BARAJAS ROZO: Eh, no, no, señor.
+CAMILO ANDRÉS BARAJAS ROZO: Eh, este, si bien acá estamos haciendo un antiproyecto de investigación que les podría servir a ustedes para lo que es eh la materia de proyecto uno, algo así, o proyecto eh de grado, no sé muy bien cómo se denomina la materia.
+CAMILO ANDRÉS BARAJAS ROZO: esta no es una materia de grado.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, esa esa sí es una materia de grado y lógicamente tiene unos eh requisitos diferentes, pero sí les podría servir ese trabajo para eso, porque de cierta manera aquí estamos haciendo un antreproyecto, un anteproyecto de investigación.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, ustedes podrían literalmente coger lo que hicieron en esta materia y presentarlo en su siguiente materia de grado, porque literal es lo mismo.
+CAMILO ANDRÉS BARAJAS ROZO: Ustedes es tienen que presentar un anteproyecto de trabajo de investigación.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces sí les podría servir, pero no está relacionada.
+ALBERT ANTONIO BARRAZA GAMERO: Okay, muchas gracias.
+ALBERT ANTONIO BARRAZA GAMERO: M.
+CAMILO ANDRÉS BARAJAS ROZO: Listo, Albert.
+CAMILO ANDRÉS BARAJAS ROZO: No sé si tienen otra pregunta, duda, comentario.
+CAMILO ANDRÉS BARAJAS ROZO: Bueno, si no hay más dudas, preguntas o comentarios, yo creo que entonces vamos a iniciar con la temática del día de hoy.
+00:35:00
+CAMILO ANDRÉS BARAJAS ROZO: Eh, bueno, entonces eh la temática del día de hoy es bastante sencilla.
+CAMILO ANDRÉS BARAJAS ROZO: Vamos a trabajar sobre lo que es los objetivos que acá en el ejemplo está.
+CAMILO ANDRÉS BARAJAS ROZO: Bueno, voy a verme el otro ejemplo que este me gusta más este.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, vamos a trabajar sobre los objetivos.
+CAMILO ANDRÉS BARAJAS ROZO: Son estos que están acá.
+CAMILO ANDRÉS BARAJAS ROZO: Vamos a trabajar sobre la justificación esta que está acá, la justificación.
+CAMILO ANDRÉS BARAJAS ROZO: y adelantar un poco de lo que es la zona del estado del arte, que esto ya se sale de nuestro entregable del ACA número uno, pero como para ir abordando temáticas.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, la sesión anterior ya vimos lo que es la problematización y la pregunta problema, perdón, o la pregunta de investigación.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, ya vemos que como para hacer un recorderis muy rápido.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, la problematización en un trabajo de investigación, la problematización es básicamente donde se mencionan las causas y consecuencias que han llevado a nuestra problemática de investigación.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, recordemos que ustedes tienen que plantear una problemática de investigación que sea libre.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Ustedes pueden elegir el tema, pueden incluso trabajar temas que ustedes ya hayan desarrollado anteriormente.
+CAMILO ANDRÉS BARAJAS ROZO: Eh, lo importante es que lógicamente se ajuste al contenido del ACA y al contenido del curso.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, si esas dos cosas se ajustan, perfecto.
+CAMILO ANDRÉS BARAJAS ROZO: Ustedes pueden presentar algo que ya desarrollaron anteriormente.
+CAMILO ANDRÉS BARAJAS ROZO: Eh, entonces, ¿qué contiene esa problematización?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, contiene causas, consecuencias y alternativas de solución.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, es como una redacción estructurada.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, fíjense que aquí esta problemática nos menciona de un diseño de un modelo de optimización logístico eh para la distribución de productos perecederos en la presa frutiverde SAS en la ciudad de Medellín.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, aquí nos habla que en el sector agroalimentario presentan eh importantes desafíos en la logística, en la cadena de suministros, especialmente en la distribución de productos perecederos.
+CAMILO ANDRÉS BARAJAS ROZO: Si ven que está comenzando a introducir los antecedentes de la problemática, entonces acá habla donde los factores como el tiempo, la temperatura y la eficiencia logística influyen directamente en la calidad del producto y la satisfacción del cliente.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, en el contexto de la empresa, no cuenta con un sistema de optimización logístico, de cierta manera también está situándonos en el problema.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, de eso se trata la problematización.
+CAMILO ANDRÉS BARAJAS ROZO: Importante es la problematización.
+CAMILO ANDRÉS BARAJAS ROZO: Coloquen referenciación bibliográfica.
+CAMILO ANDRÉS BARAJAS ROZO: Listo.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces aquí observen que nos habla de Chopra y Main 2016, justamente para justificar porque ellos hicieron un estudio sobre las empresas que no cuentan con sistema de optimización logístico, presentan unos costos elevados y una baja competitividad.
+CAMILO ANDRÉS BARAJAS ROZO: Es importante que ustedes a la hora de justificar algo, pues coloquen una referencia, porque si ustedes no colocan una referencia significa que ustedes están afirmando eso.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Y con qué respaldo ustedes afirman eso?
+CAMILO ANDRÉS BARAJAS ROZO: Con ningún respaldo.
+CAMILO ANDRÉS BARAJAS ROZO: Pues es algo que entonces va a quedar en el aire, va a quedar vacío.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces aquí vea.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces él habla, contextualiza, menciona las causas de la problemática.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, asimismo, la gestión inadecuada de los residuos eh y la eficiente planificación del transporte afecta significativamente la rentraabilidad y la organización y las organizaciones dedicadas a la comercialización de alimentos perecederos.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, por acá nos habla de las consecuencias.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, Frutiverde SAS, dedicada a la comercialización de distribución de frutas en la ciudad de Medellín ha experimentado un crecimiento significativo en la demanda durante los últimos años.
+CAMILO ANDRÉS BARAJAS ROZO: Sin embargo, este crecimiento no ha sido acompañado de una modernización.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, acá las empresas no implementan estrategias de integración logística como logística presentan mayores dificultades para responder eficientemente las exigencias del mercado y las variaciones de la demanda.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, aquí comienza a hablar de consecuencias.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, aquí habla de alternativas de solución por acá más adelante.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, de los solucionarse esta situación, la empresa podría perder a sus clientes, disminuir su competitividad.
+CAMILO ANDRÉS BARAJAS ROZO: Sigue hablando de las causas.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, por lo tanto, se surgiera una necesidad de diseñar un modelo de optimización logístico que permita mejorar la distribución de productos perecederos, optimización de recursos y garantizando la calidad del servicio.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, es algo muy sencillo.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, a partir de esta problematización, yo estoy viendo que me va llevando a mi problema.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, aquí estoy diciendo, bueno, todo esto me sugiere que yo haga esto.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, ahí ya estoy encontrando mi problema y ahí al encontrar yo mi problema, pues estoy encontrando mi problematización.
+00:40:00
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, mi problematización sería cómo diseñar un modelo de optimización logístico que permita mejorar la eficiencia en la distribución de productos perecederos en la presa frutiverde SAS en la ciudad de Medellín, que es este componente que les decía, el problema de la investigación.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, esto es lo que yo quiero investigar, esto es lo que yo quiero hacer.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, yo quiero hacer un sistema de un modelo de optimización para mejorar la eficiencia logística.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, esto nace a partir de la problematización.
+CAMILO ANDRÉS BARAJAS ROZO: Sin embargo, esta problem este problema de la investigación está muy está muy alineado con lo que es el objetivo.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, si ustedes leen acá, entonces, ¿cómo diseñar un modelo de optimización?
+CAMILO ANDRÉS BARAJAS ROZO: Mi objetivo general es diseñar un modelo de optimización.
+CAMILO ANDRÉS BARAJAS ROZO: O sea, que yo cambié el cómo diseñar por simplemente diseñar un modelo de optimización.
+CAMILO ANDRÉS BARAJAS ROZO: Y el título es igual que mi problema.
+CAMILO ANDRÉS BARAJAS ROZO: diseño de un modelo de optimización.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, observen que estos tres componentes están muy relacionados.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, tanto el problema de la investigación como el objetivo general.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, ya ahorita vamos a ver qué debe contener ese objetivo general para que ustedes puedan construir el problema de la investigación y a su vez darle el título a su documento.
+CAMILO ANDRÉS BARAJAS ROZO: Sin embargo, la problematización me imagino que ustedes ya la debieron haber desarrollado.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Bueno, eso por esa parte.
+CAMILO ANDRÉS BARAJAS ROZO: A regáleme un segundito.
+CAMILO ANDRÉS BARAJAS ROZO: Listo, ahora sí, qué pena dejarlos aquí esperando.
+CAMILO ANDRÉS BARAJAS ROZO: Ya regresé.
+CAMILO ANDRÉS BARAJAS ROZO: Listo.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, estábamos hablando de que justamente este es el tema que vamos a abordar el día de hoy, los objetivos, justificación y estado del arte.
+CAMILO ANDRÉS BARAJAS ROZO: Bueno, eh entonces vamos a comenzar entonces.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Qué es lo que nosotros vamos a o qué es lo que ustedes van a aprender al finalizar la clase?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, lo primero es a formular.
+CAMILO ANDRÉS BARAJAS ROZO: Formular qué el objetivo general y los objetivos específicos de un trabajo de investigación.
+CAMILO ANDRÉS BARAJAS ROZO: Vamos a aprender qué son los criterios Smart para ayudarnos a orientar ese objetivo general y los objetivos específicos.
+CAMILO ANDRÉS BARAJAS ROZO: Vamos a ver lo que son los verbos que se deben utilizar en los objetivos.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, un objetivo tiene una característica muy importante que es que se tiene que validar, se tiene que verificar que se realizó algo.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, ¿cómo yo verifico que se se se realizó algo?
+CAMILO ANDRÉS BARAJAS ROZO: Pues si yo puedo medirlo, significa que yo puedo determinar que de cierta manera se le dio un cumplimiento al mismo.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, la inición es trabajar sobre estos verbos medibles, verbos verificables, verbos que generen un cambio.
+CAMILO ANDRÉS BARAJAS ROZO: También se llaman verbos de cambio.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, eso es lo que yo quiero que identifiquemos.
+CAMILO ANDRÉS BARAJAS ROZO: Otra parte es aprender a argumentar.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, vamos a ver cómo se realiza una justificación desde la parte práctica, teórica y metodológica.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Okay.
+CAMILO ANDRÉS BARAJAS ROZO: Lógicamente lo que yo les digo y lo que yo les planteo que debemos realizar en esa número uno.
+00:45:00
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, por último, vamos a aprender la sintetización.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, vamos a aprender lo que es el estado del arte, cómo buscar referencias bibliográficas, porque yo les había dicho que de cierta manera ustedes tienen que incorporar referencias bibliográficas dentro de lo que es la justificación y dentro de lo que es la problematización,
+CAMILO ANDRÉS BARAJAS ROZO: pero yo no les estoy diciendo cómo buscar las referencias bibliográficas.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, aquí vamos a aprender diferentes métodos para buscar referencias bibliográficas en donde yo puedo buscar eh documentos de investigación, ¿listo?
+CAMILO ANDRÉS BARAJAS ROZO: Y cómo y cómo voy a trabajar con ellos, ¿no?
+CAMILO ANDRÉS BARAJAS ROZO: Listo.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, eso por esa parte.
+CAMILO ANDRÉS BARAJAS ROZO: Y por último, temas de verificar.
+CAMILO ANDRÉS BARAJAS ROZO: Verificar que lógicamente todos los componentes que ustedes hayan trabajado, pues los hayan apropiado de manera correcta.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, esto sería como lo que vamos a ir trabajando.
+CAMILO ANDRÉS BARAJAS ROZO: Básicamente, esto es como la línea de tiempo de la clase del día de hoy.
+CAMILO ANDRÉS BARAJAS ROZO: No la voy a leer porque pues la intención no es leer todo y simplemente la voy a dejar para que ustedes la vean, la revisen.
+CAMILO ANDRÉS BARAJAS ROZO: Recuerden que estas diapositivas también van a estar en la plataforma.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, si le quieren tomar pantallazo, si la quieren revisar más tarde, pues ahí bien se las voy a dejar.
+CAMILO ANDRÉS BARAJAS ROZO: Listo.
+CAMILO ANDRÉS BARAJAS ROZO: Bueno, entonces ahora sí, ¿cuál es este primer contenido?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, vamos a hablar de los objetivos.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, objetivos que se puedan evaluar.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, ¿de qué manera se puede evaluar un objetivo?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, yo ya les había adelantado un poco.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, un objetivo evaluable es aquel objetivo que se puede medir.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, aquí nos establece una frase muy interesante.
+CAMILO ANDRÉS BARAJAS ROZO: Un objetivo no es un deseo, es un resultado verificable.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, ¿qué nos dice el objetivo general?
+CAMILO ANDRÉS BARAJAS ROZO: expresa un logro global, los objetivos específicos desengranan ese camino.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, básicamente por eso es que el objetivos general, si ustedes lo ven acá en el trabajo, está relacionado con el problema de la investigación.
+CAMILO ANDRÉS BARAJAS ROZO: Porque básicamente si yo digo que mi objetivo general, acá en este ejemplo, si yo digo que el objetivo general se cumple, pues estoy diciendo que se cumple mi problema de la investigación.
+CAMILO ANDRÉS BARAJAS ROZO: Y si se cumple mi problema de la investigación, significa que doy por concluido la investigación.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, los objetivos específicos son herramientas complementarias, son como desgloses o partes que me van a ayudar a cumplir con mi objetivo general.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, yo estoy diciendo, bueno, mis objetivos generales van a contribuir a que mi objetivo, mis objetivos específicos van a contribuir al cumplimiento de mi objetivo general.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, esa es como la diferenciación que yo quiero que entiendan.
+CAMILO ANDRÉS BARAJAS ROZO: Bueno, entonces ahora vamos a ver qué es un objetivo general.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, un objetivo general es una acción alcanzable.
+CAMILO ANDRÉS BARAJAS ROZO: Es una acción, perdón, perdón, es una acción, un alcance y un resultado.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, responde a la pregunta de investigación, no solo es la pregunta con un verbo añadido.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, acá yo les había dicho que es muy similar.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, la pregunta con un verbo añadido, ¿no?
+CAMILO ANDRÉS BARAJAS ROZO: Pero no es así.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, yo generalmente lo planteo de la misma manera, pero observen que de igual manera tienen diferencias.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, ¿cómo diseñar un modelo de optimización logístico que permita mejorar la eficiencia de la distribución de productos perecederos en la empresa Frutiverde SAS en la ciudad de Medellín?
+CAMILO ANDRÉS BARAJAS ROZO: Pero fíjense que acá es cómo diseñar un modelo de optimización de productos perecederos que permita, acá está la diferencia, mejorar la eficiencia operativa y reducir los costos logísticos en el primer periodo 2026. Entonces, fíjense que yo esto no lo mencioné en la problematización,
+CAMILO ANDRÉS BARAJAS ROZO: perdón, en la pregunta de investigación.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, la inición es que de respuesta a la pregunta de investigación, pero haciendo una claridad.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Es una respuesta la pregunta de investigación.
+CAMILO ANDRÉS BARAJAS ROZO: No es lo mismo que la pregunta de investigación, aunque de cierta manera yo sí suelo tratarlos como lo mismo, pero eso es como para que tengan una claridad que no es lo mismo.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Pero podríamos como manejarlo de esta manera.
+CAMILO ANDRÉS BARAJAS ROZO: Eh, entonces aquí nos propone un ejemplo, analizar la relación entre la capacidad, gestión y confiabilidad.
+CAMILO ANDRÉS BARAJAS ROZO: Sin embargo, este ejemplo yo no lo considero adecuado porque es que fíjense que acá en el ejemplo yo establezco unas cosas muy claves y más más adelante voy a mencionar cuáles son esas cosas clave.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, acá eh defino muy bien lo que voy a hacer, defino bien cuál es esa población a la que voy a trabajar y cuál es ese periodo en que lo voy a realizar.
+CAMILO ANDRÉS BARAJAS ROZO: a este a este a este objetivo general le hace faltan muchas cosas.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, ahora los objetivos específicos, ¿qué son los objetivos específicos?
+CAMILO ANDRÉS BARAJAS ROZO: Son resultados parciales.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, puede ser de tres a cinco objetivos.
+CAMILO ANDRÉS BARAJAS ROZO: Yo lo que les recomiendo es que siempre hagamos tres.
+00:50:00
+CAMILO ANDRÉS BARAJAS ROZO: Cuando yo hago cinco objetivos específicos, ya mi investigación se amplía mucho.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, al ampliar mucho mi investigación significa que va a ser más difícil de yo poderla concretar.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, intentemos reducir para abarcar menos y de cierta manera darle cumplimiento.
+CAMILO ANDRÉS BARAJAS ROZO: Porque si, ¿qué pasa?
+CAMILO ANDRÉS BARAJAS ROZO: Si yo abarco mucho, pues cae caigo en un riesgo de que yo por temas de los recursos que dispongo no puedo dar cumplimiento a mi investigación y más si esta investigación lo voy a pasar como un trabajo de grado.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, si yo establezco cinco objetivos específicos, los jurados de grado se van a poner muy quisquillosos en que yo haya cumplido los cinco objetivos específicos.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, de cierta manera, lo que yo propongo es que sean tres y tres desarrollados de la siguiente manera.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, el primero enfocado a la exploración, a la investigación, Entonces, a revisar material académico.
+CAMILO ANDRÉS BARAJAS ROZO: El segundo orientado hacia el desarrollo, entonces diseñar, listo, desarrollar.
+CAMILO ANDRÉS BARAJAS ROZO: Y el primero a la validación, el último, perdón, o sea, a verificar que lo que se hizo en el segundo objetivo específico es correcto.
+CAMILO ANDRÉS BARAJAS ROZO: Y de esta manera no me doy, no me enriedo y las los jurados de los trabajos de grado van a darse cuenta que yo cumplí con mis tres objetivos específicos de mi trabajo de grado.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Porque si yo planteo cinco, pues se me va a ampliar mucho la cosa y yo puedo que no cumpla con esos objetivos y entonces ahí mi investigación va a estar en riesgo.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, lo que yo digo siempre centrémonos en tres y tres muy concretos, uno en investigación, otro en desarrollo y el último en validación o verificación.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Eso por esa parte.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, ¿qué nos dice acá?
+CAMILO ANDRÉS BARAJAS ROZO: ¿Qué nos dice la diapositiva?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, cada uno aporta al general.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, lo que yo les decía, cada uno es como un pedacito, entonces es como una especie de Lego o rompecabezas.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, yo agrego objetivos específicos y cuando yo termine con todos mis objetivos específicos, el rompecaces está completo.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, ¿qué quiere decir que esté completo?
+CAMILO ANDRÉS BARAJAS ROZO: Que yo cumplí con mi objetivo general.
+CAMILO ANDRÉS BARAJAS ROZO: Y si yo cumplo con mi objetivo general, cumplo con mi investigación.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, aporta el objetivo general y escribe un resultado.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, no es una actividad ni una solución.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, ojo con eso, porque la gente suele confundir objetivos con actividades.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, una actividad es algo que consume recursos, ya sea recursos en cuanto a dinero, tiempo, eh recursos humanos.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, recursos de, digamos, yo como investigador le dedico un tiempo, pero un objetivo no está diseñado para eso.
+CAMILO ANDRÉS BARAJAS ROZO: un objetivo sub principal, eh, o su principal es que un objetivo no bueno decir un objetivo, su principal objetivo es, pero de cierta manera un objetivo,
+ALFONSO GALEANO CONDE: función.
+ALFONSO GALEANO CONDE: Tal vez,
+CAMILO ANDRÉS BARAJAS ROZO: señor,
+ALFONSO GALEANO CONDE: tal vez el la principal función de un objetivo es
+CAMILO ANDRÉS BARAJAS ROZO: sí, la principal función de un objetivo es básicamente eso.
+CAMILO ANDRÉS BARAJAS ROZO: avanzar en el objetivo general, pero de cierta manera no decir la manera en que lo voy a hacer consumiendo recursos o tiempo o bueno, en general consumiendo recursos, sino de cierta manera es como una especie de paso a paso.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, veámoslo como una especie de algoritmo, ¿listo?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces en ese algoritmo yo tengo eh la parte principal que es mi objetivo general.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, para cumplir con ese objetivo general voy a pasar por mis objetivos específicos.
+CAMILO ANDRÉS BARAJAS ROZO: Pero es que yo creo que la mejor manera es dando un ejemplo.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, fíjense, por ejemplo, entonces, explorar modelos de optimización logística con relación a una mejora eficiencia operativa mediante una revisión de la actual.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, algo importante de una actividad es que siempre eh como resultado, o sea, consume recursos y como resultado genera un producto.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, fíjense que los objetivos específicos se desglosan en actividades.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, cuando yo puedo desglosar este objetivo, significa que efectivamente es un objetivo y no una actividad.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, fijémonos por acá más adelante en las actividades.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, yo planteo ese objetivo.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, digo, de qué manera va a darle solución a ese objetivo desde mis actividades.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, puedo irme, por ejemplo, al cronograma.
+CAMILO ANDRÉS BARAJAS ROZO: Eh, cronograma.
+CAMILO ANDRÉS BARAJAS ROZO: Cronograma.
+CAMILO ANDRÉS BARAJAS ROZO: Listo.
+CAMILO ANDRÉS BARAJAS ROZO: Objetivo número uno.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, ¿yo cómo hago para cumplir ese objetivo?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, una revisión sistemática de la literatura.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces esa revisión consume recursos en tiempo de investigación y y ya creo que es el único recurso porque en dinero no consume recurso.
+00:55:00
+CAMILO ANDRÉS BARAJAS ROZO: O bueno, quizás sí, si yo pago por fuentes de revisión bibliográfica, sí.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces consume un recurso y genera un producto.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, ¿cuál va a ser ese producto de la revisión sistemática de literatura?
+CAMILO ANDRÉS BARAJAS ROZO: Seguramente una matriz en donde yo tenga consolidado todos esos artículos que yo investigué.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, si ven como la diferencia, entonces la actividad consume recursos y genera un producto.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces una un objetivo es algo general que básicamente da cumplimiento al objetivo específico, que puede dividirse en actividades, pero no netamente produce un producto, sino produce varios que se dividen en actividades.
+CAMILO ANDRÉS BARAJAS ROZO: es quizás un poco complejo de ver y la diferencia es como como un poco difícil, pero a la hora de yo explicarles cómo se estructuran los objetivos, ya lo van a entender mejor.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, todavía no me quiero adelantar a esa parte, pero si observan, el objetivo está estructurado de manera diferente.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, cuando yo planteo una actividad, simplemente digo lo que voy a hacer.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces digo, bueno, análisis de comparativo, entonces una revisión sistemática, formulación de un modelo, entonces es algo muy concreto y muy sencillo, pero si observan un objetivo es algo más complejo.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, diseño de modelo de optimización logístico para la distribución de productos perecederos de una empresa frutiverde SAS que permite mejorar la eficiencia operativa y reducir los costos.
+CAMILO ANDRÉS BARAJAS ROZO: Si ven, es algo mucho más completo.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, ya ahorita vamos a a desglosar un poco más eso y yo creo que ya les va a quedar un poco más claro la la diferencia entre un objetivo y una actividad.
+CAMILO ANDRÉS BARAJAS ROZO: Bueno, y por último, la evidencia.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, yo, ¿cómo hago para verificar que mi objetivo esté bien?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, para eso vamos a utilizar algo que se llama metodología smart.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Y un objetivo se puede comprobar en datos.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, básicamente yo para verificar que mi objetivo se cumple, a diferencia de una actividad, una actividad genera un producto, ¿listo?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, el producto que sea.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, un producto puede ser un prototipo, puede ser un lo que les decía, un una matriz en donde haya una revisión bibliográfica, puede ser una simulación de algo, es un producto concreto.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, yo lo que hago en un objetivo no es darle un cumplimiento como si fuera una un producto que se generó, sino más bien yo lo voy a comprobar en datos porque si me devuelvo al inicio, un objetivo tiene que ser medible,
+CAMILO ANDRÉS BARAJAS ROZO: ¿no?
+CAMILO ANDRÉS BARAJAS ROZO: les había dicho.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, yo voy a buscar verbos que se puedan medir.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, yo voy a decir, "Bueno, el objetivo se mide mediante indicadores." Eso que les quede claro.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, un indicador es bueno, resulta que mejoró un 93%.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, eh si doy cumplimiento a mi objetivo porque verifico que mi sistema está funcionando, entonces doy cumplimiento a mi objetivo.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces por eso les digo que un objetivo siempre está asociado con un verbo medible.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces un objetivo yo lo mido con indicadores y una actividad yo la mido con productos.
+CAMILO ANDRÉS BARAJAS ROZO: Ya con eso queda un poco más claro.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Bueno.
+CAMILO ANDRÉS BARAJAS ROZO: Bueno.
+CAMILO ANDRÉS BARAJAS ROZO: Listo.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, ahora sí, ¿qué es la metodología Smart?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, la metodología Smart es para diseñar objetivos.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, para desglosar cuáles son las características que debe tener un objetivo.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Eh, y de cierta manera esto nos ayuda a orientarnos para generar objetivos.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, Smart se divide en varios componentes.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, S, M, A, R y T. Entonces, ¿qué quiere decirle a ese específico?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, esto se plantea desde una pregunta.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, eh siempre nos vamos a situar en la pregunta y vamos a comenzar a escribir nuestro objetivo.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, ese específico que quiere decir, ¿qué variable o población?
+CAMILO ANDRÉS BARAJAS ROZO: Perdón, ¿qué variable población y contexto sin ambigüedades?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, variable.
+CAMILO ANDRÉS BARAJAS ROZO: Pongamos un ejemplo.
+CAMILO ANDRÉS BARAJAS ROZO: Yo quiero investigar acerca de la contaminación de un río.
+CAMILO ANDRÉS BARAJAS ROZO: Puede ser del río Magdalena en la zona de Onda, Onda Cundinamarca.
+CAMILO ANDRÉS BARAJAS ROZO: Ah, no, eso ya no creo que no es Cundinamarca.
+CAMILO ANDRÉS BARAJAS ROZO: Bueno, en la zona de Onda,
+ALFONSO GALEANO CONDE: Tolima.
+CAMILO ANDRÉS BARAJAS ROZO: listo.
+ALFONSO GALEANO CONDE: Tolima.
+CAMILO ANDRÉS BARAJAS ROZO: Honda Tolima.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, yo quiero investigar sobre la contaminación del río Magdalena en la zona de Onda Tolima.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, hay un problema de investigación.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces ahí, ¿qué variable voy a utilizar?
+CAMILO ANDRÉS BARAJAS ROZO: La contaminación del río.
+CAMILO ANDRÉS BARAJAS ROZO: Pero, ¿qué que qué voy a relacionar una cosa con respecto a otra?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces puede ser, no sé, la contaminación de coliformes, que la coliformes son residuos fecales en el en el presencia de residuos fecales, básicamente, que eso genera diarrea crónica.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, voy a identificar la presencia de coliformes en el río Magdalena.
+CAMILO ANDRÉS BARAJAS ROZO: eh en el río Magdalena en onda.
+01:00:00
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, básicamente ya tengo la variable que yo quiero medir, la población específica y el contexto.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, básicamente estoy cumpliendo con la parte específica.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, lo ideal es que ustedes hagan como una especie de anotación, todavía no armen el objetivo, sino que comiencen primero desarrollando cada uno de los componentes smart.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, ¿qué quiere decir la M?
+CAMILO ANDRÉS BARAJAS ROZO: medible, qué dato, qué indicador o qué evidencia voy a verificar.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, lógicamente, yo voy a medir la presencia de coliformes, pero yo no estoy diciendo de que de qué manera, o sea, yo no estoy diciendo, por ejemplo, si el agua tiene un 75%, un 20%.
+CAMILO ANDRÉS BARAJAS ROZO: Ya de por sí un coliforme es bastante grave porque un coliforme genera diarrea crónica y diarrea crónica es la principal causa de mortalidad en los niños de Colombia.
+CAMILO ANDRÉS BARAJAS ROZO: Y eso es un dato eh que ustedes pueden mirar porque pues es un dato que hace no mucho eh yo había participado en una investigación de eso hace no mucho.
+CAMILO ANDRÉS BARAJAS ROZO: Justamente eh esa era justamente sí el principal e la principal mortalidad de los niños.
+CAMILO ANDRÉS BARAJAS ROZO: Diarrea crónica.
+CAMILO ANDRÉS BARAJAS ROZO: Producto de qué, de los coliformes, de aguas contaminadas con residuos fecales.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces voy a medir la presencia de coliformes.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces no voy a darle un porcentaje, no voy a darle un indicador, sino que netamente voy a decir si hay coliformes, entonces significa que hay una contaminación del río.
+CAMILO ANDRÉS BARAJAS ROZO: ¿En qué momento lo voy a hacer?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces ya pasamos a la Acanzable.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces ese estudio lo voy a desarrollar en tres etapas.
+CAMILO ANDRÉS BARAJAS ROZO: Lo voy a desarrollar en el mes de marzo, en el mes de mayo y en el mes de abril.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, durante tres momentos diferentes, voy a tomar tres muestras de ese río en esos tres momentos diferentes.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, ¿cuáles son los datos que voy a usar?
+CAMILO ANDRÉS BARAJAS ROZO: Pues lógicamente muestras examinadas por un laboratorio y que me hagan un conteo de partes por millón de coliformes que hay en el río.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Y cuáles son los recursos que yo dispongo?
+CAMILO ANDRÉS BARAJAS ROZO: Pues somos dos investigadores, somos un compañero y yo eh tengo un presupuesto de 10 millones de pesos y la universidad me da 15 millones de pesos para la investigación o la compra de equipos.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: ¿Qué otro recurso dispongo?
+CAMILO ANDRÉS BARAJAS ROZO: Dispongo del acceso de un laboratorio.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, yo tengo compañeros que estudian en la Universidad Nacional.
+CAMILO ANDRÉS BARAJAS ROZO: Ellos tienen acceso a los laboratorios de la Universidad Nacional.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, me van a dejar usar los las los laboratorios para yo hacer mis análisis y determinar la presencia de los coliformes.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, esos son los recursos que yo cuento.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, ahora pasamos a la siguiente fase.
+CAMILO ANDRÉS BARAJAS ROZO: relevante, responde al problema y aporta a alguien, pues sí responde a la problemática, porque yo estoy diciendo que justamente yo quiero verificar y yo ya me establecí en la problemática que la problemática de coliformes es
+CAMILO ANDRÉS BARAJAS ROZO: bastante grave porque genera la es la principal causa de mortalidad en los niños eh de los cero a los 4 años.
+CAMILO ANDRÉS BARAJAS ROZO: Eh, que de cierta manera en Colombia pasa algo particular, que por ejemplo en el río Bogotá se suelen eh muchos acueductos de diferentes localidades botan los residuos sanitarios al río Bogotá,
+CAMILO ANDRÉS BARAJAS ROZO: el río Bogotá desemboca en el río Magdalena y eso genera un problema bastante grave.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, yo ya establecí todo eso en mi problemática.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, sí resuelve mi problema, sí, porque yo estoy diciendo, quiero ver si hay contaminación en ese río.
+CAMILO ANDRÉS BARAJAS ROZO: ¿De qué?
+CAMILO ANDRÉS BARAJAS ROZO: De coliformes.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, eh, aporta a alguien.
+CAMILO ANDRÉS BARAJAS ROZO: Sí, obviamente aporta a la gente porque la gente se informa y la gente sabe que existe una contaminación del río y eso de cierta manera puede generar una acción a futuro.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: a estar más pendiente de eso y de cierta manera hervir siempre el agua, no tomar agua del río, tener una precaución, por ejemplo, con eh las hortalizas.
+CAMILO ANDRÉS BARAJAS ROZO: E eso está relacionado con la investigación que les comentaba que que participé hace unos años.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces resulta que en el río Bogotá, como les decía, desembocan lo que son muchos residuos de de sanitarios, ¿no?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces resulta que no recuerdo si es en la zona de Usme, ahí me perdonan, regaban con el agua del río Bogotá hortalizas, entonces regaban lechuga, celga, bueno, y otras hortalizas.
+CAMILO ANDRÉS BARAJAS ROZO: Y resulta que esas hortalizas llegaban a lo que es la plaza eh de Bogotá, a Corabastos.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, en corabastos identificamos con esas acelgas y lechugas de manera aleatoria, tomáamos acelgas y lechugas y cotramos presencias de coliformes porque venían de esa zona de Usme, creo.
+CAMILO ANDRÉS BARAJAS ROZO: Eh eh no me recuerdo si es Usme, Sua Bosa, de esa parte en donde regaba los hortalizas con aguas del río Bogotá.
+01:05:00
+CAMILO ANDRÉS BARAJAS ROZO: Entonces se encontraban coliformes en lo que es las verduras, eh, en general las hortalizas.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces observe que ahí hay una problemática.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, esa problemática deriva de ¿qué?
+CAMILO ANDRÉS BARAJAS ROZO: De la falta de conocimiento de la contaminación del río.
+CAMILO ANDRÉS BARAJAS ROZO: Aunque pues obviamente eso tiene más factores, ¿no?
+CAMILO ANDRÉS BARAJAS ROZO: No solo depende de una sola cosa, pero observen que si yo me encuentro formado, yo puedo rastrear el problema.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, si yo digo, bueno, esa esas acelgas vienen de allá que se riesgan por el río Bogotá, seguramente tengan coliformes, porque encontramos que el río tiene coliformes.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, yo ya hago una relación.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces observen que está aportando, está aportando la investigación.
+CAMILO ANDRÉS BARAJAS ROZO: Estamos construyendo más investigación y de cierta manera estamos informando a la población.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, sí está aportando algo.
+CAMILO ANDRÉS BARAJAS ROZO: Ahora, ¿en qué temporalidad lo voy a hacer?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, ya establecí que esto lo voy a lo e mi investigación va a durar eh 6 meses, 3 meses para realizar las mediciones y 3 meses para escribir el artículo.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, básicamente eso es la temporalidad.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, yo ya establecí todo esto.
+CAMILO ANDRÉS BARAJAS ROZO: Ahora, la intención es armar todos esos componentes Smart para escribir un objetivo, pero me falta algo que unifica todo.
+CAMILO ANDRÉS BARAJAS ROZO: Ese algo que unifica todo es un verbo.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, hay unos verbos que me permiten medir, ¿listo?
+CAMILO ANDRÉS BARAJAS ROZO: Me permiten verificar que mi objetivo se cumplió.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, cuando yo hablo de estos cambio, porque generan un cambio, entonces son verbos cuantificables, son verbos medibles.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, acá tengo un ejemplo de esos verbos que nosotros tenemos que usar en los objetivos.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, caracteridificar, comparar, analizar, evaluar, identificar, correlacionar, proponer y validar, porque son verbos que al final yo cuando esté escribiendo mis conclusiones en el trabajo de investigación, yo puedo decir, bueno, si se cumplieron mis objetivos o no se cumplieron mis objetivos por tal y tal razón.
+CAMILO ANDRÉS BARAJAS ROZO: Pero hay unos verbos que son ambiguos, que no se deberían usar en un trabajo de investigación, justamente porque yo, por ejemplo, cuando yo digo caracterizar, ya estoy diciendo, por ejemplo, que voy a caracterizar el río Bogotá, perdón, el río Magdalena en esa zona concreta.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, ya de cierta manera yo puedo medir y cuantificar.
+CAMILO ANDRÉS BARAJAS ROZO: Bueno, sí se caracterizó porque se hicieron tales y tales estudios y estos fueron los resultados concretos.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, un verbo medible que genera resultados.
+CAMILO ANDRÉS BARAJAS ROZO: Cuantificar.
+CAMILO ANDRÉS BARAJAS ROZO: Yo estoy cuantificando algo, listo.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, mis resultados son muy concretos.
+CAMILO ANDRÉS BARAJAS ROZO: Pero fíjense que hay verbos ambiguos.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, conocer, conocer puede ser muchas cosas, pero yo en mis conclusiones, ¿cómo puedo determinar que yo conocí algo?
+CAMILO ANDRÉS BARAJAS ROZO: Es algo complejo porque conocer se divide en muchas cosas.
+CAMILO ANDRÉS BARAJAS ROZO: entender.
+CAMILO ANDRÉS BARAJAS ROZO: El entendimiento primero parte de lo que es un criterio humano.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, lo que para mí puede ser entender, para otra persona puede ser entender.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, desde ahí ya entramos en una discrepancia.
+CAMILO ANDRÉS BARAJAS ROZO: Mejorar, mejorar tiene muchos ámbitos de mejora.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, si yo hablo, por ejemplo, mejorar las condiciones de una población, ese mejorar puede incluir desde acceso a la educación, acceso a a cualquier tipo de cosa, puede ser mejorar, mejorar muchos aspectos, ¿no?
+CAMILO ANDRÉS BARAJAS ROZO: Mejorar es un un verbo muy ambiguo, optimizar, concientizar.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, no son sutiles, pero exigen operación.
+CAMILO ANDRÉS BARAJAS ROZO: se medirá para decir qué mejoró, qué se comprendió.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, intentemos enfocarnos en esto.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, ahora sí vamos a unir todo esto verbo.
+CAMILO ANDRÉS BARAJAS ROZO: Mm.
+CAMILO ANDRÉS BARAJAS ROZO: Listo.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, vamos a ver de qué manera se desarrolla el verbo.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces acá tenemos el verbo uniendo todo eso.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, lo primordial es el verbo.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, es lo que va adelante.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, analizar.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, con este ejemplo vamos a construir antes de ver el ejemplo siguiente, nuestro objetivo general de lo que es eh el problema que yo les había dicho de los contaminantes en el río Magdalena.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, yo les decía, caracterizar la presencia de coliformes en el río Magdalena en tres muestras desarrolladas en el mes de marzo, abril y mayo, creo que era así,
+CAMILO ANDRÉS BARAJAS ROZO: cercanas a la población, me voy a inventar un nombre, población, ni siquiera un nombre, población tercera e en el año 2026. Entonces, básicamente estoy diciendo, estoy especificando mi población, mi contexto,
+CAMILO ANDRÉS BARAJAS ROZO: estoy midiendo cuál es el dato que me permite verificarlo, pues la presencia de coliformes alcanzable, el tiempo, los recursos.
+CAMILO ANDRÉS BARAJAS ROZO: Ah, me faltó un poco mencionar eso, como hacer un poco más eh ahondar un poco más en ese tema de los recursos.
+01:10:00
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, responde a la problemática, ¿sí?
+CAMILO ANDRÉS BARAJAS ROZO: Y temporalidad.
+CAMILO ANDRÉS BARAJAS ROZO: Justamente estoy mencionando el tiempo que me va a tomar.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, ahora vemos un ejemplo más concreto, un ejemplo que ya yo les tenía preparado.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, objetivo general, analizar la relación entre la capacidad útil de un banco de baterías, las prácticas de gestión y la apropiación comunitaria.
+CAMILO ANDRÉS BARAJAS ROZO: Fíjese que lo más importante es el verbo, analizar.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, ¿qué es importante también para que ustedes lo tengan en cuenta?
+CAMILO ANDRÉS BARAJAS ROZO: Un ver un objetivo solo tiene que tener un verbo.
+CAMILO ANDRÉS BARAJAS ROZO: Un objetivo no puede tener analizar y caracterizar, analizar y verificar, ¿no?
+CAMILO ANDRÉS BARAJAS ROZO: Porque entonces ahí la ya se dividiría es en dos objetivos.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces el objetivo tiene que ser uno solo, un verbo por objetivo.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, analizar la relación entre la capacidad útil de un banco de baterías y las relaciones de gestión y apropiación comunitaria y la confiabilidad del suministro nocturno en la microred salado durante el año 2026.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, ahora verifiquemos desde la metodología Smart que lógicamente se cumplen con estos criterios.
+CAMILO ANDRÉS BARAJAS ROZO: Listo.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, bueno, verifiquemos.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, específico.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, sí, porque nos habla de las variables, de la población y del contexto.
+CAMILO ANDRÉS BARAJAS ROZO: Medible, sí, porque se puede medir en kilowtios, eh, se pueden medir en perfiles, en entrevistas y en criterios.
+CAMILO ANDRÉS BARAJAS ROZO: Alcanzable, sí, porque justamente nos habla de 90 días de registro y dos entrevistas de simulación y también es durante el año 2026. relevante, sí, porque nos habla de confiabilidad, servicios esenciales y costos.
+CAMILO ANDRÉS BARAJAS ROZO: Temporalidad es en el periodo 2026. ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, también hay otros temas importantes.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, aquí nos habla de caracterizar el perfil de la demanda nocturna de las características de uso de 48 viviendas durante el 2026. Es como para darle un poco más de contexto a este objetivo.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, cuantificar la brecha entre la capacidad útil y el banco de baterías eh durante la demanda nocturna.
+CAMILO ANDRÉS BARAJAS ROZO: Analizar.
+CAMILO ANDRÉS BARAJAS ROZO: Estos son los verbos específicos, perdón, los objetivos específicos.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, analizar la relación práctica entre la gestión y apropiación comunitaria del suministro, identificar criterios de gestión de demanda y dimensión aplicables a la microredí que los objetivos específicos, a diferencia del objetivo general,
+CAMILO ANDRÉS BARAJAS ROZO: no necesariamente cumple con todos los criterios de la metodología Smart, pero sí tienen una característica muy importante que igualmente llevan un objetivo, un objetivo eh un objetivo de cambio, perdón, un verbo de cambio.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, lo que yo les había comentado, caracterizar, cuantificar, comparar, analizar, verbos medibles, verbos cuantificables.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, fíjense que acá nos habla de caracterizar el perfil de demanda nocturna.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Esto da cumplimiento o es parte para que se cumpla el objetivo general?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, cuantificar la brecha entre la capacidad útil del banco de baterías y la demanda nocturna.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, es otra pequeña parte.
+CAMILO ANDRÉS BARAJAS ROZO: que lógicamente da cumplimiento a mi objetivo general.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, analizar la relación práctica entre la gestión y apropiación comunitaria y la confiabilidad del suministro, identificar criterios de gestión de demanda y dimensiones aplicativas de la microrre.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, estos cuatro objetivos específicos que están acá, lógicamente dan cumplimiento a mi objetivo general.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, observen característica clave, tienen un verbo de cambio, un verbo medible, un verbo eh que se puede cuantificar también.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Bueno, entonces eso por esa parte.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces esto es una tarea.
+CAMILO ANDRÉS BARAJAS ROZO: Realizar dos entrevistas es una es una actividad.
+CAMILO ANDRÉS BARAJAS ROZO: Caracterizar el uso es un resultado.
+CAMILO ANDRÉS BARAJAS ROZO: Esto es como para que lo tengan en cuenta.
+CAMILO ANDRÉS BARAJAS ROZO: La actividad es el medio, el objetivo es el logro.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Sí?
+CAMILO ANDRÉS BARAJAS ROZO: Es algo muy diferente.
+CAMILO ANDRÉS BARAJAS ROZO: Bueno, entonces ya terminamos con esta primera parte.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, yo creo que ustedes a partir de la problematización ya pueden construir lo que es el objetivo general del proyecto, ya pueden también de cierta manera plantear lo que es la pregunta de investigación y escribir su título como tal.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Bueno, entonces eso por esa parte.
+CAMILO ANDRÉS BARAJAS ROZO: Ahora nos vamos ahora sí al apartado de la justificación.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, ¿qué quiere decir la justificación?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, aquí nos hace una afirmación muy interesante.
+CAMILO ANDRÉS BARAJAS ROZO: Justificar no es adornar, es argumentar la relevancia, veabilidad y valor de la problemática.
+01:15:00
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: de la problemática de investigación.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, ahora, ¿en qué frentes me voy a centrar yo en esta justificación?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, me voy a centrar primero en la justificación práctica, después en la justificación teórica y por último en la justificación metodológica.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, observemos que aunque sea un texto que está acá, hm, ¿dónde está la justificación?
+CAMILO ANDRÉS BARAJAS ROZO: Acá, por acá, problematización, justificación.
+CAMILO ANDRÉS BARAJAS ROZO: Observemos que aunque sea un texto, un texto muy corto, muy concreto, tiene unos apartados bastante claves.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, ¿a qué se refiere la justificación práctica?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, ¿a quién beneficia?
+CAMILO ANDRÉS BARAJAS ROZO: Recordemos que siempre las preguntas nos ayudan a orientar.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, por favor, tengan muy en cuenta estas preguntas, porque a partir de estas preguntas es que ustedes tienen que generar el texto de la justificación.
+CAMILO ANDRÉS BARAJAS ROZO: Recuerden también que es importante la justificación que ustedes coloquen referencias bibliográficas, porque si no hay una referenciación bibliográfica, pues no es posible argumentar la relevancia, ni la viabilidad ni el valor, que justamente es lo que le da de cierta manera eh eh como
+CAMILO ANDRÉS BARAJAS ROZO: su característica principal a la justificación, sino deja de ser una justificación.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, lo que yo les digo es que, por favor, al menos cinco referencias bibliográficas en la justificación.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Igual manera, al menos cinco referencias bibliográficas en la problematización.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, ahora sí, volviendo a retomar la justificación, en la justificación práctica ustedes tienen que dar respuesta a estas preguntas.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, ¿a quién beneficia?
+CAMILO ANDRÉS BARAJAS ROZO: ¿Qué problema concreto atiende?
+CAMILO ANDRÉS BARAJAS ROZO: ¿Qué decisión o práctica puede cambiar?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, en la parte temática, ¿qué vacío o debate abarca?
+CAMILO ANDRÉS BARAJAS ROZO: ¿Qué reconocimiento aporta o corrige?
+CAMILO ANDRÉS BARAJAS ROZO: En la metodológicas, ¿qué diseño o instrumento o evidencia aporta?
+CAMILO ANDRÉS BARAJAS ROZO: ¿Es replicable en otro contexto?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, ¿de qué manera lo voy a sacar?
+CAMILO ANDRÉS BARAJAS ROZO: Esta es la evidencia.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, por eso es que les digo que es importante que coloquen referenciación bibliográfica, porque yo para dar respuesta a estas preguntas tengo que tener una evidencia.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, en la evidencia práctica, ¿cómo voy a dar respuesta?
+CAMILO ANDRÉS BARAJAS ROZO: Pues con datos, con usuarios, con costos, con servicios.
+CAMILO ANDRÉS BARAJAS ROZO: En la justificación teórica, pues con evidencia de literatura que yo hice una investigación previa para saber cuáles son esos vacíos que yo estoy abordando, cuál es ese vacío de conocimiento que yo estoy aportando.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, ¿cuáles son esos antecedentes, modelos, todos estos tiene que ir en la evidencia para yo responder a esta pregunta?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, la metodología, entonces diseño mixto, registros, entrevistas, matriz de análisis, todo esto tiene que ir en la justificación metodológica.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: ¿Qué más por acá les puedo comentar acá?
+CAMILO ANDRÉS BARAJAS ROZO: Esto, recalcar esta parte.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces es importante que la energía es importante, nadie lo ha hecho, va a solucionar todo.
+CAMILO ANDRÉS BARAJAS ROZO: Son afirmaciones sin evidencia.
+CAMILO ANDRÉS BARAJAS ROZO: La justificación exige argumentos y límites.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, ¿cómo se construyen esos argumentos?
+CAMILO ANDRÉS BARAJAS ROZO: Con referenciación bibliográfica.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, por eso es que les digo, referencien bibliográficamente, porque eso es la parte fundamental en la justificación.
+CAMILO ANDRÉS BARAJAS ROZO: Bueno, entonces vamos a ver un ejemplo de justificación.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, esta es una justificación muy corta, muy sencilla.
+CAMILO ANDRÉS BARAJAS ROZO: Sin embargo, nuevamente yo les digo, acá tenemos un ejemplo de justificación mejor, un ejemplo más desarrollado y acá este también se los voy a colgar.
+CAMILO ANDRÉS BARAJAS ROZO: Tenemos otro ejemplo aún más completo de justificación.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, fíjense por acá.
+CAMILO ANDRÉS BARAJAS ROZO: H justificación.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces tenemos la justificación práctica, teórica, metodológica.
+CAMILO ANDRÉS BARAJAS ROZO: Si ven, es una justificación un poco incluso más completa.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces estas yo se las voy a dejar en la plataforma, pero este es un ejemplo muy sencillo, muy corto.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, estábamos hablando del mismo problema que habíamos visto en el objetivo general.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, habláamos de analizar la relación entre la capacidad útil de un banco de baterías y las prácticas de gestión y apropiación comunitaria y la confiabilidad del suministro nocturno en una microred salado durante el periodo 2026. ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, esta justificación justamente nos habla de eso mismo, de esa de ese de ese objetivo general que ya habíamos encontrado.
+01:20:00
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, ¿cuál es la justificación práctica?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, él nos habla que es en cuanto a costos y servicios.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, 48 viviendas en una escala y un puesto de salud.
+CAMILO ANDRÉS BARAJAS ROZO: Las interrupciones afectan a alimentos, estudio, atención.
+CAMILO ANDRÉS BARAJAS ROZO: El diesésel aumenta los costos y las emisiones.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Diesésel se refiere a que tuvieron que usar plantas eh de de diésel para generar energía eléctrica.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, lógicamente está describiendo o está justificando por qué es importante de cierta manera esa problemática de investigación.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, ahora, ¿cuál es la justificación teórica?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, vacío sociotécnico.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, los modelos de dimensión eh subestiman el pico nocturno y rara vez incorporan el uso práctico.
+CAMILO ANDRÉS BARAJAS ROZO: La literatura sociotécnica en Colombia es muy limitada.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, por eso es importante investigar.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Ahora, la evidencia metodológica.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, evidencia replicable como 90 registros con perdón combina 90 registros y dos entrevistas y una matriz de coherencia.
+CAMILO ANDRÉS BARAJAS ROZO: El diseño puede adaptarse en otras microrredes rurales.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Está muy bien.
+CAMILO ANDRÉS BARAJAS ROZO: Acá nos habla de viabilidad ética, entonces 90 días de registro, nos habla de herramientas, simulaciones, eh nos habla de ética con sentimientos informados.
+CAMILO ANDRÉS BARAJAS ROZO: Esto no tiene que ver netamente con la justificación, pero si tiene que ver con cosas que voy a ir desarrollando en el transcurso y que ya debo ir pensando que o lógicamente incorporar eh mi documento de investigación.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, para tener en cuenta, ¿no?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces aquí ya yo estoy estableciendo que esto lo va a hacer en 90 días y un acceso a la comunidad, aunque sin embargo esto yo ya lo había definido acá en mis objetivos.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, las herramientas, pues simulación, hojas de cálculo y análisis cuantitativo.
+CAMILO ANDRÉS BARAJAS ROZO: Esto no lo había definido netamente en mis objetivos, pero pues es importante que yo ya vaya pensando de qué manera voy a darle cumplimiento.
+CAMILO ANDRÉS BARAJAS ROZO: Lógicamente sentimiento informado, si voy a participar con personas, unas una anomalización y un crédito comunitario.
+CAMILO ANDRÉS BARAJAS ROZO: Eh, justificación, no promete salvar el mundo.
+CAMILO ANDRÉS BARAJAS ROZO: milita, perdón, delimita y demuestra por qué este proyecto y este contexto y estos recursos valen la pena.
+CAMILO ANDRÉS BARAJAS ROZO: Esta frase quédensela porque es muy importante.
+CAMILO ANDRÉS BARAJAS ROZO: Bueno, listo.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, con eso ya terminamos con los componentes de lo que es eh el apartado de la justificación.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, con esos elementos ustedes ya pueden básicamente entregar lo que es el ACA número uno.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, con eso prácticamente ya terminamos con este apartado de la ACA número uno.
+CAMILO ANDRÉS BARAJAS ROZO: Ahora, ¿qué es lo que yo quiero que ustedes aprendan para los siguientes eventos evaluativos que se nos vienen?
+CAMILO ANDRÉS BARAJAS ROZO: Porque recordemos que este semestre es muy corto y si no avanzamos en temáticas es muy difícil llegar a la final.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, ahora les voy a mostrar cómo se tiene que hacer un estado del arte y una matriz bibliográfica.
+CAMILO ANDRÉS BARAJAS ROZO: Listo.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, ¿qué es un estado del arte?
+CAMILO ANDRÉS BARAJAS ROZO: Básicamente, un estado del arte es donde yo hago un proceso de investigación, donde yo reúno citas bibliográficas, donde yo reúno citas bibliográficas y
+CAMILO ANDRÉS BARAJAS ROZO: reúno básicamente todas esas eh investigaciones que son claves para mi proyecto.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, es como una especie de caracterización del panorama de investigación en el cual yo puedo seguir por esa línea, no seguir por esa línea, pero de cierta manera me marca como un antecedente clave que es importante revisar.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, por acá nos determinan los factores clave.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, ¿qué es qué es el estado del arte?
+CAMILO ANDRÉS BARAJAS ROZO: Es una revisión crítica y actualizada de la literatura.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, es un mapa de tendencias, métodos, hallazgos y tensiones.
+CAMILO ANDRÉS BARAJAS ROZO: Es una conversación con fuentes, un desfil, no es un desfile de citas, es un punto de partida para argumentar el vacío.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, ¿qué no es un estado del arte?
+CAMILO ANDRÉS BARAJAS ROZO: No es una lista de resúmenes uno tras de otro.
+CAMILO ANDRÉS BARAJAS ROZO: ¿ Resúmenes de qué?
+CAMILO ANDRÉS BARAJAS ROZO: de de fuentes bibliográficas.
+CAMILO ANDRÉS BARAJAS ROZO: Muchos dicen autores, es decir, perdón, muchos dicen autores sin decir qué ni para qué.
+CAMILO ANDRÉS BARAJAS ROZO: Una copia de citas de análisis, un marco teórico, no es un marco teórico, porque un marco teórico básicamente define lo que son las teorías y conceptos que yo voy a trabajar en mi investigación.
+01:25:00
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, por ejemplo, si yo voy a hablar de formación térmica, voy a decir básicamente eh voy a regirme bajo las leyes de la termodinámica, como hizo explicar la ecuación de formación lineal termodinámica que va a definir ese apartado de mi investigación.
+CAMILO ANDRÉS BARAJAS ROZO: Pues eso no va ahí, eso no va en el estado del arte.
+CAMILO ANDRÉS BARAJAS ROZO: El estado del arte es 100% enfocado a hacer una revisión literaria.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Yo sé que e este apartado de investigación tiene mucho de revisión literaria.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, ya vimos que en justificación hay que hacer revisión literaria, en problematización hay que hacer revisión literaria, pero esta revisión literaria está de cierta manera orientada a justificar afirmaciones.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: El estado del arte no está orientado a justificar afirmaciones, sino que está orientado hacia básicamente buscar o describir esas tendencias, esas metodologías, esos hallazgos,
+CAMILO ANDRÉS BARAJAS ROZO: darle una relevancia crítica y una relevancia actualizada a mi investigación.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, no se trata de buscar para argumentar, sino buscar para situar mi investigación.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, algo hay algo muy chévere y que yo se los dejé acá en el Centro de Recursos de la Asignatura, que es esta matriz de análisis eh para que ustedes la puedan hacer.
+CAMILO ANDRÉS BARAJAS ROZO: Es una matriz de análisis del estado del arte.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, para que ustedes investiguen en esas fuentes bibliográficas y vayan anexando.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, yo encontré esta primera cita.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, ¿cuál es el problema de la investigación?
+CAMILO ANDRÉS BARAJAS ROZO: ¿Cuál es el objetivo que esa investigación nos menciona?
+CAMILO ANDRÉS BARAJAS ROZO: ¿Cuáles son esos aportes?
+CAMILO ANDRÉS BARAJAS ROZO: ¿Cuál es ese diseño?
+CAMILO ANDRÉS BARAJAS ROZO: ¿Cuáles son las variables?
+CAMILO ANDRÉS BARAJAS ROZO: las herramientas, los resultados, las limitaciones, las líneas de investigación y por último, ¿con qué se relaciona esa investigación que yo averigüé con la investigación que yo estoy desarrollando?
+CAMILO ANDRÉS BARAJAS ROZO: Y al rellenar esta tabla, yo voy a tener un panorama más grande y a partir de ello yo puedo escribir mi problemática de la investigación.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, por eso es que yo les deje, perdón, con eso es que yo puedo describir mi estado del arte.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, por eso que yo les dejé esta matriz de acá para que ustedes pudieran desglosar lo que son esos eso, ese estado del arte, esa investigación que ustedes tienen que hacer para después escribir el texto.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, eso es un eso es un estado del arte.
+CAMILO ANDRÉS BARAJAS ROZO: Bueno, eso por esa parte.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, ahora ustedes cómo van a buscar citas bibliográficas, porque ya sabemos que todo esto se trata de investigar.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, yo, ¿cómo voy a buscar citas bibliográficas?
+CAMILO ANDRÉS BARAJAS ROZO: Vamos a hacer un ejercicio bastante sencillo.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, aquí nos propone algo que se llama ecuaciones buleanas.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, no sé si ustedes, me imagino que sí, porque ustedes ya están en último semestre, ustedes ya son de décimo, noveno, la mayoría.
+CAMILO ANDRÉS BARAJAS ROZO: Ustedes ya han visto lógica matemática o conocen en programación estos conectores buleanos o en, por ejemplo, en circuitos se usa también este tema de los conectores buleanos, entonces el AR, el OR, el not.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, vamos a utilizar esos mismos conectores buleanos.
+CAMILO ANDRÉS BARAJAS ROZO: Si si alguien que no sabe qué son, por favor escríbame en el chat, levanten la mano o participen como para yo tenerlos en cuenta.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, recordemos estos voy a hacer un resumen muy rápido de los conectores buleanos.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, recordemos eh esto lo este resumen lo puedo hacer de mejor manera con apoyándome de una cosa como esto.
+CAMILO ANDRÉS BARAJAS ROZO: Eh, operaciones puleanas.
+CAMILO ANDRÉS BARAJAS ROZO: Listo.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, vamos a verlo de manera sencilla con esta tabla de acá de las tres operaciones buleanas más sencillas que hay.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, si yo me doy cuenta, voy a encontrar algo bastante interesante.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, acá yo veo que hay una operación que se llama ANT.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, esta operación buleana la asimilan a una multiplicación.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Por qué?
+CAMILO ANDRÉS BARAJAS ROZO: Porque observen que yo tengo un componente A y un componente B. ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Ah, acá queda mejor.
+CAMILO ANDRÉS BARAJAS ROZO: A o A por A, aunque A por A no me gusta.
+CAMILO ANDRÉS BARAJAS ROZO: No, no me gusta.
+CAMILO ANDRÉS BARAJAS ROZO: No me gustó ese.
+CAMILO ANDRÉS BARAJAS ROZO: Me gusta más cuando es A y B. Bueno, igual voy a explicarlo así.
+01:30:00
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, fíjense que acá el resultado, si yo tengo E ah, ya.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, el único resultado correcto, perdón, el único resultado, eh, esto no, esto está mal, esto está mal, ¿no?
+CAMILO ANDRÉS BARAJAS ROZO: Esto está mal.
+CAMILO ANDRÉS BARAJAS ROZO: Voy a cerrarlo porque esto está mal.
+CAMILO ANDRÉS BARAJAS ROZO: Ya me di cuenta que está mal.
+CAMILO ANDRÉS BARAJAS ROZO: Operadores buleanos.
+CAMILO ANDRÉS BARAJAS ROZO: Mm.
+CAMILO ANDRÉS BARAJAS ROZO: A ver qué se encuentra acá.
+CAMILO ANDRÉS BARAJAS ROZO: Es que no encuentro unas.
+CAMILO ANDRÉS BARAJAS ROZO: Yo la vez pasada había visto unas tablas bien chéveres para explicar esto, pero no las encuentro.
+CAMILO ANDRÉS BARAJAS ROZO: Eh, no.
+CAMILO ANDRÉS BARAJAS ROZO: Esta puede ser.
+CAMILO ANDRÉS BARAJAS ROZO: Listo.
+CAMILO ANDRÉS BARAJAS ROZO: Operadores buleanos, ignoren esta parte.
+CAMILO ANDRÉS BARAJAS ROZO: Esta parte es el símbolo eh electrónico para lo que es una cosa que se llaman compuertas lógicas.
+CAMILO ANDRÉS BARAJAS ROZO: Pero nosotros no vamos a trabajar este tema de las compuertas lógicas.
+CAMILO ANDRÉS BARAJAS ROZO: Esto es en cuanto a un circuito con relés.
+CAMILO ANDRÉS BARAJAS ROZO: Eh, esto es un un equivalente eléctrico porque en un momento, recordemos que los inicios de las computadoras eran relés cuando todavía no existían los transistores.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, la lógica binaria, la lógica binaria se fundamenta en esto que se llama lógica buleana, ¿no?
+CAMILO ANDRÉS BARAJAS ROZO: Operaciones lógicas.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, es una manera de hacer matemática desde la presencia o ausencia de electricidad.
+CAMILO ANDRÉS BARAJAS ROZO: Básicamente de eso se fundamenta un computador.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces para yo hacer ecuaciones lógicas, eh, perdón, para hacer esta lógica buleana, pues de esta manera es que también voy a buscar información en las fuentes bibliográficas.
+CAMILO ANDRÉS BARAJAS ROZO: Suena un poco raro, pero ya ahorita vamos a explicar.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, yo quiero, hay tres operaciones que quiero que entiendan.
+CAMILO ANDRÉS BARAJAS ROZO: La not, la an y la OR.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, si observamos la notga la entrada.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, yo tengo una entrada y tengo una salida.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, mi entrada va a ser A y mi salida va a ser Q. Entonces, cuando mi salida es cero, perdón, mi entrada es cero, mi salida es uno.
+CAMILO ANDRÉS BARAJAS ROZO: Yo estoy invirtiendo la salida.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, cuando yo tengo una entrada uno, mi salida va a ser cero.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, en la AD, fíjense que yo tengo A y B. Ah, pero acá no me da el resultado.
+CAMILO ANDRÉS BARAJAS ROZO: No, pero esto está muy incompleto, ¿no?
+CAMILO ANDRÉS BARAJAS ROZO: Bueno, les voy a explicar desde la teoría porque que veo que ninguna de estas tablas está interesante para explicar.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, si yo tengo la A, se supone que yo tengo entrada A y B, entonces funciona igual que una multiplicación.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, cuando yo multiplico algo por cero, el resultado siempre es cero.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, la única manera de obtener un resultado positivo a la salida es cuando ambos componentes es positivo.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, fíjense, cuando la entrada A y la entrada B es 1, mi salida va a ser uno, de lo contrario va a ser cer.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, si a si a perdón, si a es 1 o si b es 1 y el otro componente es er, el resultado va a ser cero.
+CAMILO ANDRÉS BARAJAS ROZO: La única manera de que salga uno es cuando tanto A y B sean 1. Y OR eh es cuando hay un uno, entonces se suele comparar con la suma.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, por ejemplo, cuando uno suma algo al cero, pues siempre va a dar algo más que cero, ¿no?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, por ejemplo, si la entrada A es 0 y la entrada B es 1, entonces 0 + 1 es 1. Entonces A y B 1 + 1 en este caso es 1 en lógica binaria, o sea, no es 2.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, A y B 1 + 0 es 1. Entonces, fíjense que acá la salida es todos van a ser uno, a no ser que las la entrada sea de ambos cero.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, si mi entrada es cer en A y CER en B, pues mi salida es cero.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, fíjense que funciona a la inversa.
+CAMILO ANDRÉS BARAJAS ROZO: Acá mi salida siempre es cero, a no ser que A y B sean siempre sean uno.
+CAMILO ANDRÉS BARAJAS ROZO: Y mi salida acá siempre va a ser uno, a no ser que ambos, tanto A y B, en mi entrada, sean cero.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, fíjense que esa es como la diferencia.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, esto lo podemos ver en teoría de conjuntos.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, yo tengo mis entradas, mi componente A y mi componente B. Teoría de conjuntos.
+01:35:00
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, en OR significa que yo tomo la totalidad del conjunto porque siempre va a ser uno.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, si existe x, existe y, ¿listo?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, si e si uno eh si a es 1 y b, pues yo voy a tomar la totalidad del conjunto.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, or, tanto x como Y. An significa que, perdón, not, perdón, an, ahora sí es el el término en común, porque el único resultado que yo voy a encontrar en AND and es cuando ambos componentes sea uno, de lo contrario siempre va a ser cero.
+CAMILO ANDRÉS BARAJAS ROZO: Significa que debe existir la presencia del A y la presencia de B. Entonces, por ejemplo, a diferencia del OR, puede existir A, como no puede existir B. Pero igualmente yo estoy tomando la totalidad.
+CAMILO ANDRÉS BARAJAS ROZO: Acá sí o sí tiene que existir A y tiene que existir B. Entonces sería la intersección en el conjunto.
+CAMILO ANDRÉS BARAJAS ROZO: Y el not pues es simplemente exceptuar este conjunto.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces llegó a not y, o sea, todo en donde esté a pero no este y.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, yo creo que queda un poco más claro en en teoría de conjuntos.
+CAMILO ANDRÉS BARAJAS ROZO: No sé cómo lo ven ustedes.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, de igual manera, para eso yo voy a usar estos conectores lógicos para buscar información en bases de datos académicas.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, fíjense que aquí yo tengo unas cosas que se llaman ecuaciones, ecuaciones buleanas.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, estas ecuaciones buleanas se usan para buscar términos clave en bases de datos.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, antes de que existiera la inteligencia artificial, yo tenía que buscar en buscadores, en donde básicamente son buscadores eh en donde hay artículos, tesis, documentos de investigación.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, yo para buscar eso tenía que ingeniármelas con estas ecuaciones buleanas.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, quiero mostrarles lo que es esas ecuaciones buleanas.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, para yo buscar, yo usaba el ORD para usar sinónimos.
+CAMILO ANDRÉS BARAJAS ROZO: Eh, acá está muy claro.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, yo quiero buscar microred.
+CAMILO ANDRÉS BARAJAS ROZO: Voy a buscar micro micro microred, microgre, microgrid.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, son sinónimos para ampliar el panorama de la búsqueda.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, ANT yo lo utilizo en este caso para que sean términos clave.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, como yo estoy usando acá la intersección, pues yo estoy limitando mi búsqueda.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces digo, no, tiene que decir microred y a su vez tiene que decir rural electrification.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Porque yo quiero hablar de microred, pero en un sentido rural.
+CAMILO ANDRÉS BARAJAS ROZO: O sea, yo no quiero que me muestre documentos de que no tengan que ver con este con este que no tengan que ver con rural electrification ni que no tengan que ver con estos tres términos de de microred.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, or se usa para ampliar la búsqueda, and para filtrar la búsqueda, que solo tenga esos términos clave y not para básicamente decir, bueno, eh, por ejemplo, cuando yo tengo términos que son similares, pero yo no quiero que una cosa se cruce con la otra,
+CAMILO ANDRÉS BARAJAS ROZO: por ejemplo, cuando yo quiero buscar redes neuronales, yo puedo decir not biología, porque yo hablo de redes neuronales desde el ámbito de la computación.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, se usa para excluir términos a los cuales yo no me refiero.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, para eso se usan lo que son las ecuaciones lógicas.
+CAMILO ANDRÉS BARAJAS ROZO: Ahora sí les voy a mostrar unos ejemplos de fuentes bibliográficas a las cuales ustedes pueden acceder.
+CAMILO ANDRÉS BARAJAS ROZO: Esta es la misma matriz que yo les pongo e que ustedes tienen que básicamente rellenar en el centro de recursos de la asignatura.
+CAMILO ANDRÉS BARAJAS ROZO: Esta es un poco una versión más sencilla, eh, pero es como una manera en que ustedes pueden guiarse para que lo puedan ir desarrollando.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Bueno, eh, bueno, entonces por acá, bueno, antes de mostrarles eso, les voy a mostrar las fuentes de las fuentes que yo les había comentado para que ustedes puedan hacer sus investigaciones.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, la primera es Google Académico.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, no sé si ustedes conocen Google Académico.
+CAMILO ANDRÉS BARAJAS ROZO: Es un buscador muy sencillo en donde lo que les comentaba, ustedes pueden encontrar tesis, artículos, documentos de investigación para que ustedes puedan aplicar estas ecuaciones buleanas y puedan encontrar lo que son sus artículos que consideren pertinentes para su investigación.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, vamos a poner un ejemplo de una ecuación bule.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, yo voy a decir eh redes neuronales.
+CAMILO ANDRÉS BARAJAS ROZO: Si lo encierran entre comillas funciona mucho mejor lo que es la los conectores buleanos.
+01:40:00
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, redes neuronales por hm acá CNNs
+CAMILO ANDRÉS BARAJAS ROZO: and eh, pongamos Acá
+CAMILO ANDRÉS BARAJAS ROZO: random forest forest.
+CAMILO ANDRÉS BARAJAS ROZO: Listo.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, fíjense que justamente hizo lo que yo le dije.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, buscó dónde encontraba la palabra de redes neuronales, CNNs, y que a su vez tuviera la palabra random forest.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, por acá nos encontró unos artículos bien interesantes.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, esto es como para que ustedes lo revisen.
+CAMILO ANDRÉS BARAJAS ROZO: Otro otro buscador que yo considero importante es eh este que está acá.
+CAMILO ANDRÉS BARAJAS ROZO: Este es más que todo orientado hacia lo que es habla hispana.
+CAMILO ANDRÉS BARAJAS ROZO: Se llama Sent cielo.
+CAMILO ANDRÉS BARAJAS ROZO: Este que está acá.
+CAMILO ANDRÉS BARAJAS ROZO: Este es otro buscador que es bastante importante.
+CAMILO ANDRÉS BARAJAS ROZO: Este básicamente es para documentos en español.
+CAMILO ANDRÉS BARAJAS ROZO: Hay otro que es muy chévere que se llama Dialnet.
+CAMILO ANDRÉS BARAJAS ROZO: Dialnet es enfocado a este, si no estoy mal, son base es una base de datos eh multidisciplinaria.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Qué quiere decir multidisciplinaria?
+CAMILO ANDRÉS BARAJAS ROZO: que acá hay tanto trabajos de ingeniería, psicología, eh como de otros temas, ¿no?
+CAMILO ANDRÉS BARAJAS ROZO: Hay otro que es de I triple, que ya es específicamente para ahí.
+CAMILO ANDRÉS BARAJAS ROZO: ingenieros se llama Ip Explore.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces es una base de datos donde básicamente hay documentos netamente de ingeniería.
+CAMILO ANDRÉS BARAJAS ROZO: Hay otro que no recuerdo muy bien el nombre que es una base de datos libre, pero ah, y ahora no recuerdo el nombre.
+CAMILO ANDRÉS BARAJAS ROZO: Bueno, ahí se las quedé viendo, pero si yo encuentro el nombre se las voy a enviar.
+CAMILO ANDRÉS BARAJAS ROZO: Y lógicamente la base de datos que ustedes tienen a mano, que es la biblioteca de la universidad, biblioteca Kun.
+CAMILO ANDRÉS BARAJAS ROZO: Listo.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, acá en la biblioteca de la Kun ustedes pueden también buscar documentos.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, vamos a buscar eh estas mismas palabras clave.
+CAMILO ANDRÉS BARAJAS ROZO: A ver qué podemos encontrar.
+CAMILO ANDRÉS BARAJAS ROZO: Bueno, no encontramos nada porque la biblioteca de la cun el contenido es un poco limitado, pero igual si ustedes buscan pueden encontrar eh bastantes cosas.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Bueno, vamos a ver en Iriple Explore.
+CAMILO ANDRÉS BARAJAS ROZO: Creo que no encontró.
+CAMILO ANDRÉS BARAJAS ROZO: A veces también tienen que usar palabras en inglés, ¿no?
+CAMILO ANDRÉS BARAJAS ROZO: Eh, porque así van a encontrar más cosas.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, fíjense que en Dialnet sí encontró bastantes documentos, bastantes artículos.
+CAMILO ANDRÉS BARAJAS ROZO: Otra plataforma que quiero mostrarles ya es una plataforma de IA, entonces algo más complejo, se llama Perplexity.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, acá la intención es que ustedes crean un prompt.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, aquí eh lo más ideal es que sigan la metodología Carpati.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces le digan al prom, bueno, eres un agente especializado en buscar eh, háganlo como si fuera un agente, ¿no?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, eres un agente especializado en buscar e eres un agente especializada, ¿no?
+CAMILO ANDRÉS BARAJAS ROZO: No más que en buscar, no.
+CAMILO ANDRÉS BARAJAS ROZO: Eres un agente especializado en redes neuronales, eh árboles de decisión, todo este tema de inteligencia artificial.
+CAMILO ANDRÉS BARAJAS ROZO: Ahora quiero que me busques las siguientes palabras clave.
+CAMILO ANDRÉS BARAJAS ROZO: y que me des los eh que me des los enlaces a las fuentes, que sean fuentes verificadas y que sean artículos, documentos de tesis o trabajos de investigación.
+CAMILO ANDRÉS BARAJAS ROZO: Y entonces perplexity se va a poner a trabajar y al final me va a dar lo que son los documentos o los trabajos de investigación.
+CAMILO ANDRÉS BARAJAS ROZO: Otra cosa que yo considero importante es comenzar a buscar por palabras clave.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, yo puedo sacar una lista de palabras clave y justamente esa lista pasársela perplexity y de cierta manera hacer como si fuera un agente.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, yo creo mi agente en ese entorno de Perplexity y él comienza a buscar y al final me extrae los documentos que yo considero relevantes para mi investigación y que lógicamente M. estén indexados y que sean en una base de datos de investigación.
+01:45:00
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, esas son como herramientas de búsqueda.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Qué más les quiero comentar en este apartado de acá?
+CAMILO ANDRÉS BARAJAS ROZO: Eh, bueno, eso sería como lo que les quería comentar.
+CAMILO ANDRÉS BARAJAS ROZO: Este último que es el canvas, que yo lo coloco acá como canvas de la propuesta, es básicamente que ustedes verifiquen la alineación entre la entre el problema, la pregunta problema y los objetivos.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, ya yo les había dicho que el problema tiene que ir relacionado con la pregunta de la investigación y que la pregunta de investigación tiene que ir relacionado con lo que son eh el objetivo y los objetivos generales son un desglose de ese objetivo
+CAMILO ANDRÉS BARAJAS ROZO: general.
+CAMILO ANDRÉS BARAJAS ROZO: Hay algo también muy chévere que eso se usa más para lo que es formulación de proyectos, que creo que acá quizás no no está en la diapositiva, que se llama matriz de marco lógico.
+CAMILO ANDRÉS BARAJAS ROZO: A ver, se lo se los muestro.
+CAMILO ANDRÉS BARAJAS ROZO: Marco lógico.
+CAMILO ANDRÉS BARAJAS ROZO: Esta es como una manera de hacer un resumen de un de un proyecto.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, también se puede usar para investigación, sin embargo, no lo veo un poco clave.
+CAMILO ANDRÉS BARAJAS ROZO: Esto es un poco para ver justamente esa relación entre justamente esos objetivos, esos propósitos, esos resultados que yo quiero generar y esas acciones.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, acá yo tengo mi objetivo general que está relacionado con los que son mis objetivos específicos, eh, que también a su vez pues sus objetivos específicos que son los resultados y las acciones que serían las actividades.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, acá yo le puedo asseñar unas metas, unos indicadores y unos supuestos.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, si alguien ha trabajado formulación de proyectos, sabe lo que es eh la tabla del marco lógico.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, esto es interesante un poco para definir más lo que es la relación entre los objetivos y de cierta manera eh ven cómo interactúan los objetivos y los validan de cierta manera con unos indicadores y de cierta manera también validan
+CAMILO ANDRÉS BARAJAS ROZO: cuáles son esos supuestos asociados y el medio de verificación con lo que van a lograr esos objetivos.
+CAMILO ANDRÉS BARAJAS ROZO: Listo.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, básicamente eso es lo que les quería comentar el día de hoy.
+CAMILO ANDRÉS BARAJAS ROZO: No sé si tienen dudas, preguntas, comentarios.
+CAMILO ANDRÉS BARAJAS ROZO: Bueno, de igual manera recuerden que estoy atento.
+CAMILO ANDRÉS BARAJAS ROZO: Me pueden escribir a mi correo electrónico si tienen preguntas, dudas o temas que consideren importantes que yo les debo aclarar.
+CAMILO ANDRÉS BARAJAS ROZO: Eh, voy a recordarles algo muy rápido.
+CAMILO ANDRÉS BARAJAS ROZO: Recuerden que tienen que entregar el ACA número uno para lo que es este domingo 13 de diciembre.
+CAMILO ANDRÉS BARAJAS ROZO: Se va a cerrar a las 23:59 horas.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, por temas de calendario, como yo les había indicado, estamos muy muy cortos de tiempo.
+CAMILO ANDRÉS BARAJAS ROZO: Este semestre es muy corto.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, si no entregan este ACA número uno, me queda muy difícil reabrirles el espacio que para que lo entreguen otro día.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, por favor, seamos muy conscientes y revisemos muy bien el cronograma del curso.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, estamos muy pendientes de lo que es el C digital para entregar a tiempo todos los eventos evaluativos.
+CAMILO ANDRÉS BARAJAS ROZO: Y no siendo más, yo creo que podemos finalizar por la sesión de hoy.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, nuevamente les recuerdo, estén pendientes de las fechas.
+CAMILO ANDRÉS BARAJAS ROZO: Ya tenemos una fecha de cierre de este primer ac.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, estén muy atentos y que no se les pase eh justamente esta primera entrega.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, yo creo que nos estaremos viendo la siguiente semana y entonces les deseo una feliz noche.
+La reunión finalizó después de 01:49:00 👋
+Esta transcripción editable se generó automáticamente y puede contener errores. Los usuarios también pueden cambiar el texto después de que se cree.

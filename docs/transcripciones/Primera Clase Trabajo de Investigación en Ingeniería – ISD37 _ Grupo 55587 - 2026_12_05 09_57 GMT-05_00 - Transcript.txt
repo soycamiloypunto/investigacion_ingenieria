@@ -1,0 +1,1215 @@
+﻿Primera Clase Trabajo de Investigación en Ingeniería – ISD37 / Grupo 55587
+Asistentes
+ANDREA VERÓNICA CASTELBLANCO URREGO, CAMILO ANDRÉS BARAJAS ROZO, CLEVER EDU PEREA RENTERIA, CRISTIAN CAMILO TABARES VILLANUEVA, CRISTIAN JOSE VERGARA ALFONSO, DEISY JOHANNA RODRIGUEZ RIVEROS, EDWIN GIOVANNY CARRANZA VARGAS, HERNÁN ALONSO BERRIO BETANCUR, JASMIN ALBINO BUITRAGO, JENNIFER VANESSA BAUTISTA ORTEGA, MARIA JOSE ACOSTA POLO, Presentación de CAMILO ANDRÉS BARAJAS ROZO, YADIR ALFREDO PULIDO LEON
+Transcripción
+CAMILO ANDRÉS BARAJAS ROZO: Bueno, eh, buenos días a todos.
+CAMILO ANDRÉS BARAJAS ROZO: Eh, acabo de finalizar la clase, estaba en clase ahorita con otro grupo.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, para las personas que se acabaron de conectar, muchas gracias por la puntualidad.
+CAMILO ANDRÉS BARAJAS ROZO: Ya vamos a iniciar la grabación y dentro de aproximadamente 10 minutos vamos a esperar a que se conecten más personas.
+CAMILO ANDRÉS BARAJAS ROZO: Iniciamos.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, buenos días para todos.
+CAMILO ANDRÉS BARAJAS ROZO: Buenos días a Edwin, buenos días eh a Cber, buenos días a Jazmín, buenos días Daisy.
+00:05:00
+CAMILO ANDRÉS BARAJAS ROZO: Bueno, buenos días para las personas que se acabaron de conectar.
+CAMILO ANDRÉS BARAJAS ROZO: Estamos esperando aproximadamente unos 6 minutos a que se conecten más personas.
+CAMILO ANDRÉS BARAJAS ROZO: Iniciamos.
+CAMILO ANDRÉS BARAJAS ROZO: Listo.
+00:10:00
+CAMILO ANDRÉS BARAJAS ROZO: Listo.
+CAMILO ANDRÉS BARAJAS ROZO: Eh, vamos a comenzar.
+CAMILO ANDRÉS BARAJAS ROZO: Eh, ya se está grabando la sesión.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, por favor, les pido a los que están conectados en el chat si me pueden escuchar, si me pueden ver y vamos a iniciar la sesión entonces como tal.
+CAMILO ANDRÉS BARAJAS ROZO: Listo.
+CAMILO ANDRÉS BARAJAS ROZO: Veo que Cristian eh reaccionó.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, bueno, vamos a iniciar la clase como tal.
+CAMILO ANDRÉS BARAJAS ROZO: Regáleme en un segundo les comparto pantalla e iniciamos.
+CAMILO ANDRÉS BARAJAS ROZO: Listo.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, eh de igual manera les pido confirmación si pueden ver mi pantalla y me cuentan aquí si la pueden observar.
+CAMILO ANDRÉS BARAJAS ROZO: Listo.
+CAMILO ANDRÉS BARAJAS ROZO: Ahí veo que sí que sí la pueden observar.
+CAMILO ANDRÉS BARAJAS ROZO: Muchas gracias a a las personas que reaccionaron.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces vamos a iniciar ahora sí la clase del día de hoy.
+CAMILO ANDRÉS BARAJAS ROZO: Bueno, entonces esta clase o bueno, el curso como tal se llama trabajo de investigación en ingeniería.
+CAMILO ANDRÉS BARAJAS ROZO: Más adelante vamos a abordar los contenidos del curso y vamos a ver qué es esto de la investigación en ingeniería.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Pero inicialmente quiero comentarles una situación bien particular que yo creo que muchos de ustedes ya se dieron cuenta y que también muchos de ustedes me lo manifestaron a través del correo electrónico.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces esta situación particular tiene que ver con respecto a lo lo que es que ya estamos en nuestra segunda semana de clase, ¿no?
+CAMILO ANDRÉS BARAJAS ROZO: y que de cierta manera la primera semana de clase la plataforma no estaba cargada, los contenidos no estaban cargados, no se les había agendado la sesión sincrónica como tal y de cierta manera vamos atrasados en una sesión.
+CAMILO ANDRÉS BARAJAS ROZO: Esto, ¿por qué sucedió?
+CAMILO ANDRÉS BARAJAS ROZO: Sucedió porque eh la universidad me informó de que justamente este curso lo tenía cargado yo como docente el día 26, jueves 26 de noviembre en la noche.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces me vine a enterar ya el viernes 27 y también tenía un lío contractual con mi contrato.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces mi contrato iba hasta el 30 de noviembre.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, ese mismo 30 en horas de la noche se hizo mi renovación, entonces sin ni siquiera un previso ni nada, sino que en horas de la noche fue la renovación del contrato.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, básicamente tuve estos primeros días de diciembre estuve corriendo un poco para programarles la clase y cargarles los contenidos del curso.
+CAMILO ANDRÉS BARAJAS ROZO: Y como esta no es mi única clase, entonces básicamente estuve un poco corriendo con con todos los cursos.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, les pido disculpas.
+CAMILO ANDRÉS BARAJAS ROZO: Eh, pues como les digo, no fue un tema mío, pero pues también quiero manifestar eh si en algún momento se vieron afectados porque la primera sesión no habían contenidos y no se había programado la clase, pero de cierta manera ya estamos retomando.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, en esta segunda sesión ya vamos a comenzar y y de cierta manera pues vamos a dar cumplimiento con lo que con los contenidos que hay dentro de curso como tal.
+CAMILO ANDRÉS BARAJAS ROZO: Algo también importante mencionarles y es eh con respecto a a la sesión del día de hoy.
+00:15:00
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, si ustedes se dan cuenta, lo cité de manera urgente prácticamente en el los pocos espacios que tenía libres, que fue el día sábado en la mañana.
+CAMILO ANDRÉS BARAJAS ROZO: no significa que las clases vayan a ser el sábado en la mañana.
+CAMILO ANDRÉS BARAJAS ROZO: De cierta manera es era como una situación de emergencia para que no se perdiera la segunda sesión de clases como tal.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, eh como para informarles que no las clases no van a ser los sábados, no van a ser en este horario, sino era como para comentarles eh la situación y justamente como que tuve que citarlos de emergencia el día sábado como para no perder esta segunda sesión de clases y ya
+CAMILO ANDRÉS BARAJAS ROZO: como habiendo dicho esto, bueno, primero regáleme un segundo, voy a ir por un vasito de agua y ya regreso.
+CAMILO ANDRÉS BARAJAS ROZO: Yeah.
+CAMILO ANDRÉS BARAJAS ROZO: Listo.
+CAMILO ANDRÉS BARAJAS ROZO: Perdón, la ausencia.
+CAMILO ANDRÉS BARAJAS ROZO: Ya, ya estoy de vuelta.
+CAMILO ANDRÉS BARAJAS ROZO: Eh, bueno, entonces, como les venía comentando, entonces el tema de de la sesión del día de hoy, una sesión que no pues fue una sección extraordinaria y si ustedes observan, yo en las en la zona de avisos eh en el correo electrónico y
+CAMILO ANDRÉS BARAJAS ROZO: en lo que es su calendario les programé la primera sesión, ¿no?
+CAMILO ANDRÉS BARAJAS ROZO: En esa primera sesión, si ustedes observan, tanto en la zona de avisos como en su correo electrónico como en el calendario, ven que les les dije que por favor llenaran un formulario, ¿no?
+CAMILO ANDRÉS BARAJAS ROZO: Ese formulario está orientado a elegir el día de la semana en que se van a desarrollar las clases.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, por favor, y si no lo han respondido, les pido encarecidamente que lo hagan.
+CAMILO ANDRÉS BARAJAS ROZO: De hecho, lo voy a enviar aquí en el chat para establecer el día concreto en que se van a dictar las clases.
+CAMILO ANDRÉS BARAJAS ROZO: Eh, y bueno, de paso me da la oportunidad para hablar de cómo se va a gestionar el desarrollo de las clases.
+CAMILO ANDRÉS BARAJAS ROZO: Este curso es muy corto.
+CAMILO ANDRÉS BARAJAS ROZO: Eh, generalmente el curso de trabajo de investigación, ingeniería, yo lo suelo dictar en 16 semanas, algo así.
+CAMILO ANDRÉS BARAJAS ROZO: Este curso va a tener solo seis o 7 semanas.
+CAMILO ANDRÉS BARAJAS ROZO: O sea, va a ser muy corto, muy muy corto.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, pues la intención es aprovechar el tiempo lo máximo posible, intentar aprovechar todas las secciones, todas las sesiones eh sincrónicas.
+CAMILO ANDRÉS BARAJAS ROZO: Eh, es un trabajo arduo porque es mucho el contenido que tenemos que explicar y les pido también paciencia y si en algún momento no entienden alguna temática o voy muy rápido también eh me lo indiquen, por favor.
+CAMILO ANDRÉS BARAJAS ROZO: Bueno, entonces este curso lo vamos a trabajar en solo 6 semanas porque desde la universidad se dispone que que qué se dicte una vez por semana una sesión sincrónica.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, básicamente vamos a vernos 2 horas semanalmente y lo que hay que definir es el día.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, tenemos de lunes a viernes de 5 a 7 pm.
+CAMILO ANDRÉS BARAJAS ROZO: Esto sí se los dejo que ustedes lo escojan.
+CAMILO ANDRÉS BARAJAS ROZO: Digamos, yo podría decirles que nos viéramos el jueves o el viernes, pero no considero que sea como la manera de hacerlos.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, yo soy alguien que me gusta mucho llegar a acuerdos.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, pues ahí se los dejo planteado para que podamos llegar a un acuerdo y entre ustedes, lógicamente entiendo que todos o la mayoría trabajan, entonces pues qué día les queda mejor y que se pueden conectar a la clase.
+CAMILO ANDRÉS BARAJAS ROZO: Otro aspecto importante es que el horario sí o sí tiene que ir de 5 a 7. Eso es algo que establece ya la dirección de investigaciones.
+00:20:00
+CAMILO ANDRÉS BARAJAS ROZO: Algunos estudiantes me estuvieron manifestando que por favor hiciéramos a las 6, entonces que el que la clase fuera de 6 a 8. Sin embargo, es muy imposible hacerlo de esta manera porque eh de cierta manera son el espacio que he programado para la clase.
+CAMILO ANDRÉS BARAJAS ROZO: Esta no es mi única clase, yo tengo más clases.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, si no es de 5 a siete, me queda difícil mover el horario.
+CAMILO ANDRÉS BARAJAS ROZO: Y lo otro es que también hay otras actividades y otras cosas programadas por la Dirección Nacional de Investigaciones.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, de cierta manera, el horario sí es muy difícil moverlo, pero el día sí lo pueden escoger de manera libre y pues yo en las votaciones voy a ver cuál es la que tuvo más votos y respecto a eso pues vamos a a concretar el día
+CAMILO ANDRÉS BARAJAS ROZO: concreto con que se van a desarrollar las sesiones.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, no sé si tienen dudas, preguntas, comentarios con respecto a esto, con respecto a lo que les comenté de por qué se inició y por qué estamos dictando la clase o la primera sesión el día sábado.
+CAMILO ANDRÉS BARAJAS ROZO: No sé si tienen dudas, preguntas, comentarios.
+CAMILO ANDRÉS BARAJAS ROZO: Bueno, muchas gracias ahí por reaccionar.
+CAMILO ANDRÉS BARAJAS ROZO: Eh, eso por esa parte.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, aprovechando que ya estamos aquí en la en la plataforma, pues vamos a a ver aspectos clave de la plataforma, ¿no?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, recordemos que en C digital prácticamente se va a desarrollar todo nuestro curso.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, más allá que las sesiones sincrónicas, como la sesión del día de hoy, se digital es como como nuestra guía.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, aquí es donde básicamente se van a cargar las temáticas, donde se van a cargar las clases, donde básicamente vamos a a cargar las notas.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, básicamente la plataforma es todo.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, más allá de las clases, la plataforma es todo.
+CAMILO ANDRÉS BARAJAS ROZO: Y yo quiero que ustedes sean famili Bueno, se no sé cómo explicarlo.
+CAMILO ANDRÉS BARAJAS ROZO: Familial.
+CAMILO ANDRÉS BARAJAS ROZO: Bueno, interactúen con la plataforma y la entiendan.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, la plataforma se divide en dos secciones principales.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, la primera es la parte de bienvenida y la parte general y la otra es con respecto a las temáticas.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, ya vamos a abordar qué corresponde a cada una de ellas.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, yo les dejé una zona de avisos, como ya se los había comentado anteriormente.
+CAMILO ANDRÉS BARAJAS ROZO: Esta zona de avisos es muy importante que ustedes la estén revisando periódicamente porque en la zona de avisos yo les voy a estar comentando aspectos clave, ¿no?, de la o generalidades del curso.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, por ejemplo, acá yo les cargué lo que es la primera clase.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, les dije, "Bueno, la primera clase se va a desarrollar tal día. Eh,
+CAMILO ANDRÉS BARAJAS ROZO: por favor, respondan el formulario de selección de los horarios." Pero acá también les voy a cargar lo que es
+CAMILO ANDRÉS BARAJAS ROZO: el el día y la hora de las asesorías.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, las asesorías las vamos a manejar los sábados, preferiblemente en la mañana.
+CAMILO ANDRÉS BARAJAS ROZO: Sin embargo, como yo les digo, la intención es llegar a acuerdos.
+CAMILO ANDRÉS BARAJAS ROZO: Si alguien no se puede conectar un sábado en la mañana, me avisan y de cierta manera hacemos una sesión extraordinaria.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Eh, también acá les voy a colgar, por ejemplo, si algún día no puedo dictar clase y más ahora que es muy usual.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, por ejemplo, si yo que sé, si en la selección de los horarios elegimos un jueves, eh recordemos que el jueves es 24 y 31 de diciembre, entonces nadie quiere asistir un jueves a clase porque, pues,
+CAMILO ANDRÉS BARAJAS ROZO: obviamente vamos a estar con la familia, eh, entonces es un momento para compartir y quizás no es como el momento para dictar clase porque no es el espacio como tal.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces ahí podríamos decir, "Bueno, es que ya esos dos jueves vamos a replantearlo y vamos a dictar la clase otros días, ¿no? Entonces ahí también les estaré comunicando en la zona de avisos si ustedes llegan a elegir un jueves como tal.
+CAMILO ANDRÉS BARAJAS ROZO: Eh, otro aspecto bastante importante, bueno, este formulario de selección va a estar disponible, yo creo que hasta el martes como para que ustedes tengan tiempo para elegir el horario.
+CAMILO ANDRÉS BARAJAS ROZO: Si ustedes llegan a elegir un lunes o un martes, entonces como la siguiente sesión la intención ya es programar clase, pues entonces estaremos programando otra clase provisional para que justamente para que
+CAMILO ANDRÉS BARAJAS ROZO: justamente pues tengan tiempo para responder el formulario y ya después de esa segunda clase provisional ya elegiríamos la clase permanente.
+CAMILO ANDRÉS BARAJAS ROZO: Pero si ustedes escogen el miércoles, jueves o viernes, pues ya sería de una vez la clase permanente y ya el resto de sesiones se irían desarrollando en esa clase como tal.
+CAMILO ANDRÉS BARAJAS ROZO: Otro aspecto importante de la plataforma es esto que se llama centro de recursos de la asignatura.
+CAMILO ANDRÉS BARAJAS ROZO: Listo.
+CAMILO ANDRÉS BARAJAS ROZO: Fíjese que se encuentra en el apartado general, vuelvo y les repito, centro de recursos de la asignatura.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, ¿por qué es tan importante este centro de recursos de la asignatura?
+00:25:00
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, acá la descripción es muy diciente.
+CAMILO ANDRÉS BARAJAS ROZO: La descripción básicamente nos dice que qué contiene este centro de recursos de la asignatura.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, inicialmente yo les dejo una carpeta de Google Drive.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, ¿qué contiene esa carpeta de Google Drive?
+CAMILO ANDRÉS BARAJAS ROZO: contiene la grabación de la clase, las diapositivas de cada una de las sesiones, los ejemplos y ejercicios que vamos a ir desarrollando en el transcurso de las clases, el material complementario, entonces cosas que yo les voy a ir cargando y otra que se denomina documentos importantes.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, vamos a ver qué son esos documentos importantes.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, para que por favor la revisen periódicamente y de cierta manera también hagan una copia de seguridad por si en algún momento se llega a caer la plataforma o Google Drive o alguna cosa.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Bueno, eso por esa parte.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, ahora sí vamos a ver qué es este centro de recursos de la asignatura.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, cuando ustedes le dan clic a esa carpeta de Google Drive, nos vamos a encontrar dos carpetas.
+CAMILO ANDRÉS BARAJAS ROZO: La primera es clases.
+CAMILO ANDRÉS BARAJAS ROZO: Esta clases está vacía porque ahí yo les voy a dejar las grabaciones y las diapositivas.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: La otra carpeta se llama documentos importantes.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, aquí van a haber varios documentos, van a haber seis documentos, bueno, cinco documentos en este caso.
+CAMILO ANDRÉS BARAJAS ROZO: Ya vamos a abordar qué corresponde cada uno de estos cinco documentos.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, el primero que quiero mostrarles es este que se denomina evaluación del curso.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, en este documento aquí mostramos un pequeño resumen de lo que son todos los eventos evalutivos del curso.
+CAMILO ANDRÉS BARAJAS ROZO: Sin embargo, ya ahorita los vamos a tocar más a profundidad.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, devolviéndonos a la plataforma, tenemos una sección que se llama sección de bienvenida o sección de bienvenidos.
+CAMILO ANDRÉS BARAJAS ROZO: Aquí yo les dejo lo que es un video de lo que es el modelo pedagógico.
+CAMILO ANDRÉS BARAJAS ROZO: Esto casi siempre lo encuentran en todos sus cursos como para que por favor lo revisen.
+CAMILO ANDRÉS BARAJAS ROZO: Les dejo otro eh archivo.
+CAMILO ANDRÉS BARAJAS ROZO: o PDF.
+CAMILO ANDRÉS BARAJAS ROZO: Este documento PDF es muy importante que por favor ustedes lo lean.
+CAMILO ANDRÉS BARAJAS ROZO: Este archivo PDF tiene que ver con normas APA.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, ¿por qué es tan importante las normas APA?
+CAMILO ANDRÉS BARAJAS ROZO: Eh, bueno, se ve medio mal, pero pues si lo pueden descargar mucho mejor.
+CAMILO ANDRÉS BARAJAS ROZO: Bueno, entonces este documento de norma SAPA es bien importante porque los entregables que vamos a desarrollar, los ACAS, eh, básicamente vamos a trabajarlos en normas APA, ¿listo?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, todo lo que todo lo que vayamos a entregar tiene que ir en norma SAPA.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, por eso es importante que lo lean.
+CAMILO ANDRÉS BARAJAS ROZO: Sin embargo, como este curso se llama trabajo de investigación en ingeniería, también vamos a dar un pequeño repaso a Normas SAPA, pero pues la intención es es también dedicarle un como un espacio a ello, pero es importante que también ustedes lean este documento como tal.
+CAMILO ANDRÉS BARAJAS ROZO: Algo también bastante importante es que si no tienen claro las normas SAPA, podemos gestionar y podemos programar una sesión de asesoría.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, en esa sesión de asesoría podemos hacer una asesoría de norma SAPA como para que quede bien claro.
+CAMILO ANDRÉS BARAJAS ROZO: Bueno, entonces también les dejo lo que es el foro de te queremos conocer.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, por favor respondan al foro de te queremos conocer porque la intención es que trabajemos ese esos documentos entregables en grupo, ¿listo?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, que sean grupos de máximo seis personas y que pues en este foro ustedes se van a van a conocer a sus compañeros, que van a decir, "Bueno, entonces este perfil encaja conmigo o es interesante esta persona. Entonces vamos a ver si podemos trabajar en grupo y en general como para que nos vayamos conociendo.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, ya que es un espacio virtual, pues es importante que que de cierta manera pues nos presentemos y digamos como nuestras generalidades en este foro.
+CAMILO ANDRÉS BARAJAS ROZO: también es importante para mí como docente porque pues de cierta manera yo puedo orientar mi clase con respecto a los perfiles que yo vea de ustedes como estudiantes.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces por favor respondan el el foro te queremos conocer.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces aquí ya les doy la bienvenida como tal a lo que es este grupo.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces trabajo de investigación en la ingeniería, el grupo 55587. ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces ahora sí pasamos a nuestra segunda sección de lo que es el curso como tal.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, en este curso vemos que está dividido por temáticas.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, tema uno, tema dos, tema tres y tema cuatro.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, estos temas representan los cortes.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, corte uno, corte dos, corte tres y el tema cuatro son entregables finales del corte número tres.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Como para que lo tengan en cuenta.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, cada tema corresponde a un corte, excepto el tema número cuatro.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, vamos a ver qué contiene cada uno de los temas.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, en el tema uno siempre nos vamos a dar cuenta que hay una hoja de presentación.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, en esta hoja de presentación están los contenidos de cada una de las semanas.
+00:30:00
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, recordemos que se va a editar clase por semana.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, significa que ya estamos en la semana número dos.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, hoy tenemos que abordar lo que corresponde al contenido número uno, o sea, la semana número uno y la semana número dos.
+CAMILO ANDRÉS BARAJAS ROZO: Listo, la acá está el contenido de la semana número tres y ya con eso finalizaríamos lo que es el corte número uno, básicamente.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, siempre, como les recuerdo, todos los cortes está la hoja de presentación.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, ahí están los temas por si se quieren ir adelantando, por si quieren ir mirando qué qué cuál es el contenido de cada uno de los cortes de las semanas, pues ahí está y se los dejo en la plataforma como tal.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Lo mismo para el corte tres.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, acá está la hoja y acá están los contenidos por cada una de las semanas.
+CAMILO ANDRÉS BARAJAS ROZO: Bueno, entonces, ¿qué más contiene el corte?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, contiene la evaluación docente.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, hay tres evaluaciones docentes, cada una por corte.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, aquí los observan.
+CAMILO ANDRÉS BARAJAS ROZO: Tema uno, evaluación uno, tema dos, evaluación dos, tema tres y evaluación tres.
+CAMILO ANDRÉS BARAJAS ROZO: Estas evaluaciones docentes son importantes que las respondan porque si no responden la evaluación docente no se les va a desbloquear los eventos evaluativos del corte.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces tienen que responder la evaluación docente uno para que se les desbloquee los eventos evalutivos del corte uno.
+CAMILO ANDRÉS BARAJAS ROZO: Tiene que responder la evaluación docente dos para que se les desbloquee los eventos evaluativos de la del corte número dos.
+CAMILO ANDRÉS BARAJAS ROZO: Y por último vamos a ver los eventos evaluativos.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, si nos damos cuenta, tenemos dos eventos evaluativos por corte.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces en el tema en el corte número uno va a ser quiz y AK1.
+CAMILO ANDRÉS BARAJAS ROZO: En el corte dos va a ser quizal 1. Y en el tema 3 va a ser AKA final y evaluación final.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, algo bastante importante, algo bastante importante de de qué, de esas de esos eventos evaluativos es que vamos a tener dos ACAS, justamente el ACA número uno,
+CAMILO ANDRÉS BARAJAS ROZO: que está en el corte número uno, y el ACA final que está en el corte número tres.
+CAMILO ANDRÉS BARAJAS ROZO: Estos son entregables, el resto van a ser evaluaciones.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, para comentarles un poco más acerca de estos entregables, entonces la asignatura se llama trabajo de investigación e ingeniería.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, la idea es que ustedes hagan un anteproyecto de un trabajo de investigación.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, el primer ACA está orientado a que ustedes desarrollen esa primera parte del trabajo de investigación de el trabajo de investigación.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, el trabajo de investigación que tienen que hacer es básicamente van a elegir un tema libre.
+CAMILO ANDRÉS BARAJAS ROZO: Yo no voy a ser como una camisa de fuerza, ustedes pueden elegir lo que quieran trabajar.
+CAMILO ANDRÉS BARAJAS ROZO: La intención es que se ajuste a cosas que vamos a ir desarrollando más adelante.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, básicamente que ustedes construyan una problematización, que digan cuáles son las causas, consecuencias.
+CAMILO ANDRÉS BARAJAS ROZO: de ese problema, que se pueda desarrollar desde la ingeniería, que se ajuste de cierta manera a unas líneas de investigación que tiene la CUN o a unas líneas generales eh que establece como para la para lo que es la
+CAMILO ANDRÉS BARAJAS ROZO: ingeniería.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, ella nos establece como unos puntos comunes.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, la idea sería como podernos acoplar a esos puntos comunes y de cierta manera que expongan ese problema, esa problemática.
+CAMILO ANDRÉS BARAJAS ROZO: Básicamente esto corresponde al ACA número uno.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Y en el ACA final pues es un avance del ACA número uno, pero ya digamos con todos los temas que vamos a trabajar en el semestre.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, ya eh digamos más allá que mostrar cuál es la problemática, es ver cuáles son los objetivos de esa problemática, cuál es el presupuesto que nosotros nos planteamos en ese proyecto de investigación, cuál sería el cronograma, cuál sería la metodología,
+CAMILO ANDRÉS BARAJAS ROZO: cuál sería la hipótesis en general, todo el documento completo.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces ese documento es un anteproyecto de investigación para que lo tengan en cuenta.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, significa que no lo vamos a desarrollar, no vamos a tocar la parte técnica.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, si vamos a decir que mi proyecto es identificamos una problemática en el Cauca.
+CAMILO ANDRÉS BARAJAS ROZO: El río Cauca está muy contaminado y queremos desarrollar un sistema de sensores para el río Cauca, pues no vamos a desarrollar el sistema de sensores, simplem simplemente vamos a hacer el planteamiento de cómo se trabajaría ese proyecto de investigación.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Eso por esa parte.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, ¿qué más les comento con respecto a eso?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, la intención es que el ACA número uno y el AKA final lo trabajemos en equipo.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, como les digo, equipo de máximo seis personas, pero si ustedes se quieren realizar solos, como les digo, eh, pues se trata de negociar entre ustedes y yo, lo podemos hacer.
+CAMILO ANDRÉS BARAJAS ROZO: Sin embargo, es importante que me lo hagan saber a través de mi correo electrónico para yo tenerlos en cuenta a la hora de la evaluación.
+00:35:00
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: porque pues entiendo que muchas personas por temas laborales o por temas personales no se pueden realizar en equipo.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, para que por favor me escriban a través del correo.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces voy a escribirles acá mi correo en el chat y mientras tanto, Clever, no sé si tienes una pregunta.
+CLEVER EDU PEREA RENTERIA: Eh, buenos días, profe.
+CLEVER EDU PEREA RENTERIA: Por lo menos en mi caso, yo vivo fuera del país.
+CLEVER EDU PEREA RENTERIA: Eh, por temas de horario, a mí se me dificultaría trabajar en
+CAMILO ANDRÉS BARAJAS ROZO: Sí,
+CLEVER EDU PEREA RENTERIA: grupo.
+CAMILO ANDRÉS BARAJAS ROZO: señor.
+CAMILO ANDRÉS BARAJAS ROZO: Eh, bueno, entonces ahí no habría problema, sería que me escribieras un correo explicándome la situación y yo te tengo en cuenta a la hora de la calificación como tal.
+CLEVER EDU PEREA RENTERIA: Perfecto.
+CAMILO ANDRÉS BARAJAS ROZO: Listo.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, ahí ya les dejé mi correo como para que me escriban y me comenten la situación y me la expliquen y y de cierta manera somos un poco o flexibles en cuanto a a ese apartado.
+CAMILO ANDRÉS BARAJAS ROZO: Bueno, entonces eso con respecto a al entregable como tal, al número uno y el A número dos.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, devolviéndonos al centro de recursos de la asignatura, recordemos que yo les había dicho el centro de recursos, estábamos en el apartado de documentos importantes, yo les había dicho que teníamos un documento que se llamaba evaluación, que en la evaluación se detallan lo que son los eventos evaluativos que están cargados en la plataforma.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, si observamos acá tenemos una pequeña tabla resumen que justamente se ven todos esos eventos evaluativos.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, si vemos acá en en el corte número uno, tenemos lo que es el quiz y el AK número uno, igualmente lo que se ve reflejado acá en el en la plataforma.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, este corte número uno tiene un peso del 30%.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, el quiz número 1 vale 10% y el AKA vale 20%.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, acá están las fechas.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, de paso aprovecho para negociar algo ahorita eh con respecto a este quiz uno.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, el quiz uno se supone que abre la segunda semana, entonces abre del 30 de noviembre al 6 de diciembre.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, el quiz el ACA número uno abre el 7 de diciembre y cierra el 13 de diciembre.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Eh, igual manera, acá está el resto de de entregables, ¿no?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, el quiz 2 este corresponde ya al segundo corte, entonces vale el 10%.
+CAMILO ANDRÉS BARAJAS ROZO: Se desarrolla durante la semana número cuatro, o sea, del 14 al 20 de diciembre y así con todos.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, la evaluación uno, esto hace parte del quiz, tiene un valor del 20%.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, aquí lo que quiere decir es que los porcentajes van de la siguiente manera.
+CAMILO ANDRÉS BARAJAS ROZO: 30% primer corte, 30% segundo corte y 40% tercer corte.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces la nota que más vale es el A final.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, para que lo tengan en cuenta.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, aquí están las semanas planteadas en el en lo que es el documento.
+CAMILO ANDRÉS BARAJAS ROZO: Eh, ¿qué más les quiero comentar aquí con respecto a este documento de evaluación de trabajo de investigación de la asignatura, que también acá están como las instrucciones y las generalidades como para que sepan cómo tienen que entregar sus acas,
+CAMILO ANDRÉS BARAJAS ROZO: cuál es el contenido de las evaluaciones.
+CAMILO ANDRÉS BARAJAS ROZO: Acá les habla un poco acerca de ello, les habla cuál es el contenido de los entregables, qué debe contener el AC número uno, eh las en general como los porcentajes, las evaluaciones y también les da la rúbrica.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces esta rúbrica es la que yo me voy a ceñir para la hora de realizar sus calificaciones.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, para que lo tengan en cuenta de lo saca y ya con esta parte entonces ya desglosamos lo que es este documento de el de la evaluación del curso que está nuevamente les repito, centro de recursos de la asignatura.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, ahora sí, algo que yo les quería mencionar y que es algo para negociar.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, yo les había dicho de la situación que justamente ocurrió de que, bueno, por temas de la universidad me asignaron el curso el 27, me renovaron el contrato hasta el 30, básicamente pues he tenido solo estos 5 días para cargarles todo en la plataforma.
+CAMILO ANDRÉS BARAJAS ROZO: para programar clase.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, hasta ahora estamos desarrollando nuestro primer encuentro sincrónico.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, la intención es que el día de hoy se explique la temática de la semana número uno y la semana número dos.
+CAMILO ANDRÉS BARAJAS ROZO: Es bastante extensa, pero pues vamos a intentar a ver si se logra.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, el quiz número uno justamente es una evaluación de esas dos temáticas de la semana número uno y la semana número dos, pero está para terminar el 6 de diciembre, entonces quizás estamos muy sobre el tiempo porque termina mañana.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, no sé ustedes qué opinan y si le damos un poquito más de plazo a este primer quiz.
+00:40:00
+CAMILO ANDRÉS BARAJAS ROZO: ¿Qué creen ustedes?
+CAMILO ANDRÉS BARAJAS ROZO: Como para ir para adelantarnos.
+CAMILO ANDRÉS BARAJAS ROZO: Ahí veo en el chat que sí.
+CAMILO ANDRÉS BARAJAS ROZO: Listo.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, e hasta cuándo creen que que sea pertinente darles plazo?
+CAMILO ANDRÉS BARAJAS ROZO: Por ejemplo, para el miércoles 9, para el viernes 11, es que el domingo 13 tengo ahí un problema.
+CAMILO ANDRÉS BARAJAS ROZO: Yo entiendo que la mayoría trabaja y el único tiempo o espacio que les queda son los fines de semana, pero es que si les dejo hasta el viernes 13 se estaría cruzando con el ACA número uno.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, ambos quedarían entregar para la misma fecha o bueno, en realidad el plazo es de una semana, lo pueden entregar antes, pero entonces no sé qué opinan ustedes, para qué día creen pertinente que yo les pueda dejar este curso y ustedes puedan desarrollarlo
+CAMILO ANDRÉS BARAJAS ROZO: correctamente no sé si tienen como una opinión y me la comenten por acá por el chat o quieren levantar la mano y opinar.
+CAMILO ANDRÉS BARAJAS ROZO: Bueno, pues si no podemos dejarlo para el viernes.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Qué opinan?
+CAMILO ANDRÉS BARAJAS ROZO: Viernes 11. No sé, ustedes me dirán.
+CAMILO ANDRÉS BARAJAS ROZO: Sí, listo.
+CAMILO ANDRÉS BARAJAS ROZO: Viernes está bien.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, nos vamos al viernes.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, hasta el viernes 11 vamos a dar plazo para que puedan desarrollar el quiz.
+CAMILO ANDRÉS BARAJAS ROZO: Bueno, importante también yo les aconsejo que esta tabla se la puedan pegar a Yemini o no sé a a la gente o a la que ustedes utilicen para manejar su horario y que ella misma les programe los recordatorios en en su calendario como para que tengan presente y no
+CAMILO ANDRÉS BARAJAS ROZO: se les pase.
+CAMILO ANDRÉS BARAJAS ROZO: que me ha pasado muchas veces de estudiantes que dicen, "Bueno, profe, ¿no es que usted no nos dijo las fechas o o de cierta manera no me di cuenta y Es como pues yo les les muestro un documento,
+CAMILO ANDRÉS BARAJAS ROZO: les dejo las notas bien programadas desde el inicio y aún así pues hay gente que de cierta manera no tiene como dice, "No, profe, es que usted no programó o no nos avisó." Y es como eh eso no es
+CAMILO ANDRÉS BARAJAS ROZO: eso no es verdad.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, para que por favor lo tengan en cuenta y de cierta manera que no no se vayan a a presentar este tipo de inconvenientes, que no se les vayan a pasar las fechas.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Bueno, eso por esa parte.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, creo que ya terminamos con la plataforma.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, ahora sí, vámonos con el resto de documentos de este centro, de este centro de recursos de la asignatura.
+CAMILO ANDRÉS BARAJAS ROZO: Eh, yo les dejé también lo que es una guía guía de presentación del documento final.
+CAMILO ANDRÉS BARAJAS ROZO: Esta guía básicamente nos dice qué es lo que tiene que contener el AK final.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, básicamente es muy sencillo porque yo les doy todo si ustedes se dan cuenta.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, ustedes ya saben que debe contener ese ACA final.
+CAMILO ANDRÉS BARAJAS ROZO: Tiene que contener título, portada, eh tiene que tener planteamiento del problema, justificación, objetivos.
+CAMILO ANDRÉS BARAJAS ROZO: Si no estoy mal, el primer ACA va hasta los objetivos.
+CAMILO ANDRÉS BARAJAS ROZO: Sí, hasta los objetivos.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces ustedes tienen que entregar esta primera sección hasta los objetivos de investigación.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces el ACA número uno es un avance del ACA final.
+CAMILO ANDRÉS BARAJAS ROZO: Significa que lo que entreguen en el ACA número uno va a ser un complemento del AK final.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, el AK final es básicamente terminar el AK número uno.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, esta guía del AK final, pues también es una guía del ACA número uno.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces esto es lo que tienen que desarrollar hasta el AC número uno.
+CAMILO ANDRÉS BARAJAS ROZO: Después acá les explico qué es la hipótesis, qué es lo que debe llevar una hipótesis, qué es una delimitación del proyecto, cuáles son los contenidos de esa delimitación del proyecto, qué es un diseño metodológico, que debe contener los recursos,
+CAMILO ANDRÉS BARAJAS ROZO: presupuesto, cronograma, referencias bibliográficas, anexos.
+CAMILO ANDRÉS BARAJAS ROZO: Listo.
+CAMILO ANDRÉS BARAJAS ROZO: También les coloco en esta guía lo que es las semanas, o sea, el cronograma que ustedes tienen que seguir para entregar para entregar el documento.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, supone que la semana número cinco ustedes ya tuvieron que haber entregado la AC número uno, ya tuvieron que realizar las correcciones de la retroalimentación que yo les di en el AC número uno.
+CAMILO ANDRÉS BARAJAS ROZO: En la semana número cinco ya tuvieron que haber terminado el capítulo número tres.
+CAMILO ANDRÉS BARAJAS ROZO: El capítulo número tres.
+CAMILO ANDRÉS BARAJAS ROZO: Capítulo número tres.
+CAMILO ANDRÉS BARAJAS ROZO: Bueno, esto se me hace raro porque no está debido en capítulos.
+CAMILO ANDRÉS BARAJAS ROZO: Bueno, capítulo número tres, prototipo MBP y validación.
+CAMILO ANDRÉS BARAJAS ROZO: Eh, bueno, esta parte sí tengo que corregirla.
+CAMILO ANDRÉS BARAJAS ROZO: Bueno, y la semana número seis ya tuvieron que haber terminado con las conclusiones y las referencias, o sea, ya debieron haber terminado su documento de investigación y ya al final yo hago la revisión y les entrego su nota.
+00:45:00
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Bueno, entonces acá también les coloco como unas recomendaciones que tienen que tener en cuenta a la hora de hacer estos entregables, una checklist, eh, y también una pequeña rúbrica.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, yo ya les había dicho que acá hay una rúbrica, pero esta es otra rúbrica de calificación que yo voy a usar también a la hora de calificar sus trabajos.
+CAMILO ANDRÉS BARAJAS ROZO: También les dejé esto, errores frecuentes, la checklist, como para que lo tengan en cuenta.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Bueno, eso por esa parte.
+CAMILO ANDRÉS BARAJAS ROZO: Si tienen dudas, preguntas con respecto a ese AKA final, el ACA número uno.
+CAMILO ANDRÉS BARAJAS ROZO: De igual manera también les dejo acá un ejemplo de cómo se tiene que entregar el AC número uno.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, acá hay un ejemplo de investigación.
+CAMILO ANDRÉS BARAJAS ROZO: Diseño de un modelo logístico para la distribución de productos perecederos de la empresa frutiverde SAS en la ciudad de Medellín.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, fíjense que contiene todas las secciones.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, contiene hipótesis de limitación del proyecto, marco referencial, contiene lo que es metodología, por acá está presupuesto, fíjense, presupuesto, recursos, también está lo del cronograma, fíjense que contiene ya el cronograma,
+CAMILO ANDRÉS BARAJAS ROZO: contiene la zona de referencias bibliográficas, entonces se pueden apoyar mucho de lo que es este ejemplo.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Eh, ¿qué más?
+CAMILO ANDRÉS BARAJAS ROZO: ¿Qué más acá hay en la plata?
+CAMILO ANDRÉS BARAJAS ROZO: En el centro de recursos de la asignatura.
+CAMILO ANDRÉS BARAJAS ROZO: Creo que es esto.
+CAMILO ANDRÉS BARAJAS ROZO: Les dejo también lo que es una matriz.
+CAMILO ANDRÉS BARAJAS ROZO: Esta matriz es para que ustedes vayan buscando información y vayan haciendo la construcción de lo que es e la parte del estado del arte.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, ya ahorita vamos a abordar más adelante qué es el estado del arte, cómo lo podemos construir.
+CAMILO ANDRÉS BARAJAS ROZO: Sin embargo, esta es una tabla para que ustedes vayan buscando referentes.
+CAMILO ANDRÉS BARAJAS ROZO: Se llama trabajo de investigación de la ingeniería.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, a pesar de que ustedes plantean un tema libre para entregar, ¿listo?
+CAMILO ANDRÉS BARAJAS ROZO: Ustedes plantean qué quieren hacer y demás.
+CAMILO ANDRÉS BARAJAS ROZO: En el ACA número uno y en el ACA final yo reviso todo, pues ustedes tienen que investigar qué han hecho otros autores con respecto a esa temática, con respecto a ese tema libre que ustedes escogieron.
+CAMILO ANDRÉS BARAJAS ROZO: No sé si tienen dudas, preguntas, comentarios al respecto.
+ANDREA VERÓNICA CASTELBLANCO URREGO: Buenos días, profe.
+CAMILO ANDRÉS BARAJAS ROZO: Buenos días,
+ANDREA VERÓNICA CASTELBLANCO URREGO: Yo sí tengo una en uno de los semestres pasados, pues hicimos eh un proceso de investigación con unas compañeras y pues estamos en el misma en la misma clase
+CAMILO ANDRÉS BARAJAS ROZO: Andrea.
+ANDREA VERÓNICA CASTELBLANCO URREGO: contigo.
+ANDREA VERÓNICA CASTELBLANCO URREGO: ¿Qué posibilidad hay que podamos continuar con esa pregunta investigativa?
+CAMILO ANDRÉS BARAJAS ROZO: Espera, me perdí.
+CAMILO ANDRÉS BARAJAS ROZO: O sea, ya tenía ya habían tenido clase
+ANDREA VERÓNICA CASTELBLANCO URREGO: No, no, no, no.
+CAMILO ANDRÉS BARAJAS ROZO: conmigo.
+ANDREA VERÓNICA CASTELBLANCO URREGO: En otra, eh es una pregunta investigativa que se llevó también en una de las áreas anteriores.
+CAMILO ANDRÉS BARAJAS ROZO: Ah, okay.
+CAMILO ANDRÉS BARAJAS ROZO: Eh, pero están en otro curso conmigo.
+CAMILO ANDRÉS BARAJAS ROZO: No entiendo.
+CAMILO ANDRÉS BARAJAS ROZO: O
+ANDREA VERÓNICA CASTELBLANCO URREGO: No, no, no es totalmente independiente.
+CAMILO ANDRÉS BARAJAS ROZO: sea,
+ANDREA VERÓNICA CASTELBLANCO URREGO: Quiero saber si hay posibilidad de que podamos continuar de pronto con esa misma pregunta investigativa en
+CAMILO ANDRÉS BARAJAS ROZO: sí,
+ANDREA VERÓNICA CASTELBLANCO URREGO: tu clase, en tu mater
+CAMILO ANDRÉS BARAJAS ROZO: sí, sí, Andrea.
+CAMILO ANDRÉS BARAJAS ROZO: No, no hay problema.
+CAMILO ANDRÉS BARAJAS ROZO: podrían continuar con lo que han venido desarrollando siempre y cuando se ciñan a a lo que es el entregable.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, pues simplemente que que adaptarlo a lo que se pide en esta en la entrega como tal.
+ANDREA VERÓNICA CASTELBLANCO URREGO: Okay.
+CAMILO ANDRÉS BARAJAS ROZO: Sin embargo, pues eh si tienen preguntas, dudas, comentarios con respecto también a a su pregunta problema y quieren que yo los oriente un poco más, también podemos hacer sesiones de asesoría como para observar que justamente vayan por buen camino y eso como
+CAMILO ANDRÉS BARAJAS ROZO: para en general para todos.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Pero si pueden continuar con algo que ya tengan hecho o con algo que lo que quieran o que hayan pensado, o sea, es totalmente libre el tema.
+ANDREA VERÓNICA CASTELBLANCO URREGO: Listo, profe.
+ANDREA VERÓNICA CASTELBLANCO URREGO: Gracias.
+ANDREA VERÓNICA CASTELBLANCO URREGO: Yeah.
+CAMILO ANDRÉS BARAJAS ROZO: Vale, Andrea.
+CAMILO ANDRÉS BARAJAS ROZO: Eh, otro aspecto importante, eh, les coloqué un correo, perdón, me confundí, este, no es mi correo, el anterior, el de abajo, el último sí es mi correo.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, se los voy a dejar ahí como para que que lo tengan en cuenta.
+CAMILO ANDRÉS BARAJAS ROZO: El primero, me confundí, el que está en el chat es el segundo correo.
+CAMILO ANDRÉS BARAJAS ROZO: Bueno, entonces eh continuamos por acá.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, ya terminamos con la plataforma y con el Centro de Recursos de la Asignatura.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, ahora sí, vámonos directamente a lo que corresponde con la sesión del día de hoy.
+CAMILO ANDRÉS BARAJAS ROZO: Ah, pero bueno, me faltaba una cosa que también está en el Centro de Recursos de la Asignatura.
+CAMILO ANDRÉS BARAJAS ROZO: Esto es también para las personas que están viendo la grabación.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, por favor, y para las personas que están conectados, respondan el acuerdo pedagógico.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, el acuerdo pedagógico está en el centro de recursos de la asignatura, pero también se los voy a dejar acá en el chat.
+00:50:00
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, vayan respondiendo el acuerdo pedagógico.
+CAMILO ANDRÉS BARAJAS ROZO: H, vamos a ver si así queda.
+CAMILO ANDRÉS BARAJAS ROZO: Listo, ahí quedó el acuerdo pedagógico.
+CAMILO ANDRÉS BARAJAS ROZO: Eh, bueno, entonces, por favor, vayan respondiendo el acuerdo pedagógico.
+CAMILO ANDRÉS BARAJAS ROZO: Mientras tanto, yo les voy explicando cosas fundamentales del acuerdo pedagógico mientras ustedes lo van respondiendo.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, eh acuerdo pedagógico.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, ¿qué es importante este acuerdo pedagógico?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, el acuerdo pedagógico nos habla justamente del reglamento estudiantil.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, no sé si ustedes conocen el reglamento estudiantil, para los que no lo conocen, es este el reglamento estudiantil.
+CAMILO ANDRÉS BARAJAS ROZO: De hecho, se los voy a copiar acá de una vez en el en el chat.
+CAMILO ANDRÉS BARAJAS ROZO: Les voy a fijar el acuerdo pedagógico ahí como para que lo vean.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, eh es importante el reglamento estudiantil porque básicamente nos establece todo, todo, todo, todo que tenemos que tener en cuenta, bueno, que ustedes tienen que tener en cuenta como estudiantes de la CUN.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, nos establece nuestros derechos y nuestros deberes, ¿listo?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, nos establece lo que es el tema de, bueno, primero es obligatorio ustedes leerlo y conocerlo, pero nos establece también lo que son eh temas de regulaciones académicas, regulaciones o reglas financieras, administrativas, disciplinarias.
+CAMILO ANDRÉS BARAJAS ROZO: Nos establece también lo que es la matrícula.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, cómo se gestiona el tema de la matrícula, el pago de la matrícula, bueno, demás cosas, ¿no?
+CAMILO ANDRÉS BARAJAS ROZO: Los tiempos de la matrícula.
+CAMILO ANDRÉS BARAJAS ROZO: También nos habla del comportamiento de ustedes como estudiantes de la CUN dentro y fuera de la institución y cuáles son esos principios éticos que como estudiantes de la CUN deben tener.
+CAMILO ANDRÉS BARAJAS ROZO: También nos habla de apartados bien interesantes que ya son más pertinentes con el desarrollo del curso y que voy a ir trabajando poco a poco.
+CAMILO ANDRÉS BARAJAS ROZO: El primero es el artículo 36. Entonces, ¿qué nos establece este artículo 36?
+CAMILO ANDRÉS BARAJAS ROZO: Este nos habla de la evaluación.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, aquí nos habla primero de esos eventos evaluativos.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, tienen que ser tres cortes.
+CAMILO ANDRÉS BARAJAS ROZO: Esos tres cortes, eh, el primero vale el 30%, el segundo el 30, el último el 40%, que cada corte tiene que tener dos entregables por corte.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, todo eso nos lo define el artículo 36. El artículo 39 y 40 nos habla de lo que es la prueba y los parciales.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, ¿cómo se construye una prueba?
+CAMILO ANDRÉS BARAJAS ROZO: eh de cierta manera nos da como esa regulación.
+CAMILO ANDRÉS BARAJAS ROZO: Lo que yo manejo para un parcial es o para los quizes parciales y demás son dos intentos.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, el intento más alto es la nota que ustedes van a obtener.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Eh, esos dos, cada uno de los intentos tienen 2 horas para responderlo, o sea, son 4 horas en total los dos intentos y es en un banco de preguntas de 36 preguntas de opción múltiple y les van a salir solo 10 preguntas.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: y van a ver su nota al final de que respondan los dos parciales.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Esa es como lo que bueno, los dos intentos como lo que yo establezco dentro de los cuises y parciales.
+CAMILO ANDRÉS BARAJAS ROZO: Todo esto, vuelvo y les repito, se cñe a lo que es el el reglamento estudiantil al artículo 39 y 40. Bueno, entonces también nos habla del artículo 44 y 45. Esto nos habla del escalafón cualitativo.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, básicamente la calificación tiene que ser en un rango de 0 a cinco.
+CAMILO ANDRÉS BARAJAS ROZO: Eh, ahí también nos establece una nota mínima.
+CAMILO ANDRÉS BARAJAS ROZO: Si ustedes quieren ir a revisar cuál es la nota mínima, por favor lean el artículo 44 y 45. Eso se los voy a dejar de tarea.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Cuál es la nota mínima que les pueden asignar?
+CAMILO ANDRÉS BARAJAS ROZO: ¿Cuáles son los criterios de aprobación?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, las criterios de aprobación se ciñen ante una rúbrica, una rúbrica que yo ya les cargué y les definí previamente.
+CAMILO ANDRÉS BARAJAS ROZO: Mm.
+CAMILO ANDRÉS BARAJAS ROZO: También nos habla del artículo 60. El artículo 60 nos habla de las obligaciones como estudiante.
+CAMILO ANDRÉS BARAJAS ROZO: Nos habla de las obligaciones como estudiante presencial, entonces la asistencia y la puntualidad.
+CAMILO ANDRÉS BARAJAS ROZO: En el caso de virtualidad, pues es importante que ustedes asistan al encuentro sincrónico.
+CAMILO ANDRÉS BARAJAS ROZO: No es obligatorio la asistencia al encuentro sincrónico.
+CAMILO ANDRÉS BARAJAS ROZO: Ojo con eso, pero sí es importante que ustedes revisen la grabación del encuentro sincrónico.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: O sea, es importante que ustedes eh se conecten, revisen la grabación y vean cuáles son los temas que trabajamos durante la sesión.
+CAMILO ANDRÉS BARAJAS ROZO: Eso sí es importante.
+CAMILO ANDRÉS BARAJAS ROZO: Bueno, y esto ya son como generalidades para tener en cuenta en a la hora de del curso como tal.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, ¿cuáles son los medios de comunicación oficiales?
+CAMILO ANDRÉS BARAJAS ROZO: Pues el correo institucional.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, por favor, todo por correo electrónico.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Para qué?
+CAMILO ANDRÉS BARAJAS ROZO: para que quede una trazabilidad y para que de cierta manera si ustedes quieren escalar el caso, pues haya evidencia de que ustedes ya enviaron un correo previo.
+00:55:00
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, ustedes me pueden escribir un correo a mí y yo lo yo lo voy a gestionar directamente o si quieren escalar el caso, pues ya de una vez con un cami ticket, listo.
+CAMILO ANDRÉS BARAJAS ROZO: Pero la comunicación con con el docente va a ser a través del correo electrónico o en su defecto se digital, pero siempre a través de correo electrónico, eh, primordialmente, porque una estudiante, no sé cómo pasó, eso, me pasó hace poco,
+CAMILO ANDRÉS BARAJAS ROZO: me escribió a través de mi número de de teléfono.
+CAMILO ANDRÉS BARAJAS ROZO: No, no sé cómo se consiguió mi número de teléfono, no sé si en algún momento quedó en alguno de los recursos o o se filtró por ahí o pero bueno, me escribió a través de mi de mi teléfono personal.
+CAMILO ANDRÉS BARAJAS ROZO: Recuerden que eso no es un medio oficial, entonces no hay trazabilidad de eso.
+CAMILO ANDRÉS BARAJAS ROZO: Tampoco sirve como una evidencia.
+CAMILO ANDRÉS BARAJAS ROZO: Todo tiene que quedar a través del correo electrónico o en su defecto a través de ese digital.
+CAMILO ANDRÉS BARAJAS ROZO: Algo que les recomiendo mucho es que por favor antes de poner un ticket me escriban a través del correo electrónico.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Por qué?
+CAMILO ANDRÉS BARAJAS ROZO: Resulta que algo pasa con los tickets.
+CAMILO ANDRÉS BARAJAS ROZO: Los tickets ya es como la última instancia porque un ticket básicamente lo revisa los que se encargan de la gestión de los tickets, de los Cami tickets.
+CAMILO ANDRÉS BARAJAS ROZO: Eso pasa a la dirección de investigaciones y la dirección de investigaciones me remite a mí el ticket.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces es un proceso extenso.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces si ustedes escriben un ticket hoy, lo más probable es que le van a dar respuesta 8 días después.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, para reducir todo ese trámite, escríbame directamente a través del correo electrónico.
+CAMILO ANDRÉS BARAJAS ROZO: Ya si no hay otra alternativa o si hay que escalar el caso, pues a través de un cami ticket, pero inicialmente escríbame a través del correo electrónico, ¿listo?
+CAMILO ANDRÉS BARAJAS ROZO: como para gestionarle rápidamente, porque eh me pasó con este todo este lío administrativo que les comentaba de por eso inició la clase el día de hoy, me llenaron ese ese correo de tickets.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, intentemos reducir los tickets al máximo y que la interacción sea a través de del correo electrónico.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: como para tenerlo en cuenta.
+CAMILO ANDRÉS BARAJAS ROZO: Eh, bueno, entonces el tema de asistencia, puntualidad, o sea, lo que les comentaba anteriormente.
+CAMILO ANDRÉS BARAJAS ROZO: E entonces, pues yo no les exijo asistencia, yo no les exijo puntualidad, pero sí que por favor vean las grabaciones.
+CAMILO ANDRÉS BARAJAS ROZO: Bueno, entonces la evaluación ya se los había indicado anteriormente, el silabus, estamos a la espera de que nos lo carguen.
+CAMILO ANDRÉS BARAJAS ROZO: Sin embargo, pues yo ya les adelanto, son dos créditos.
+CAMILO ANDRÉS BARAJAS ROZO: El curso, la importancia de este curso es lógicamente porque la investigación es uno de los pilares en la en la ingeniería, porque todo de un proceso de investigación.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, antes de que una idea se vuelva un negocio o que se vuelva una implementación que favorezca una comunidad, a una población, etcétera, pasa por un proceso de investigación.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, todo primero es como el derecho, o sea, todo primero pasa por un proceso previo.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, para que un producto llegue a ser viable, por ejemplo, este termo o este celular, mejor dicho, pasa por un proceso de investigación.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, hay unos investigadores que se encargan de tener esa curiosidad y aplicar sus herramientas de ingeniería para encontrar nuevos métodos y nuevas maneras de hacer las cosas y que eso después se transforme en un producto tangible.
+CAMILO ANDRÉS BARAJAS ROZO: o en una solución.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, básicamente la investigación es el pilar de la ingeniería, pero no solo el pilar de la ingeniería, sino de casi todo, o sea, todo parte de un proceso de investigación.
+CAMILO ANDRÉS BARAJAS ROZO: Bueno, entonces esto es otro aspecto con respecto a la ley de tratamiento de los datos.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, tenemos lo que es la ley 1581. Esto es una ley que rige a la CUN.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, para que por favor tengan en cuenta que todo el material que les comparte el docente, eh pues tengan en cuenta que yo ese material lo desarrollo, pero ese material en teoría no me pertenece, le pertenece a la universidad.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, para que por favor sean muy meticulosos con ese con ese material que que justamente tiene la universidad, eso tiene una protección de tratamiento de los datos y eso puede incurrir en sanciones.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, por favor, intenten no compartir material e o filtrar material o utilizarlo para entrenar una guía.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, por favor, se tengan en cuenta eso.
+CAMILO ANDRÉS BARAJAS ROZO: Bueno, otro aspecto, las retroalimentaciones.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, yo les voy a dar la retroalimentación tanto del ACA final como del ACA número uno en un plazo máximo de una semana calendario.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: como para que lo tengan en cuenta.
+CAMILO ANDRÉS BARAJAS ROZO: Y ya con respecto a eso, estos son como cosas para rellenar el acuerdo pedagógico.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, si lo quieren leer, pues bienvenido sea.
+CAMILO ANDRÉS BARAJAS ROZO: Eh, sin embargo, pues yo creo que con toda la información que tienen ya pueden responder el acuerdo pedagógico.
+01:00:00
+CAMILO ANDRÉS BARAJAS ROZO: Fíjense que en el chat están preguntando para hacer grupo.
+CAMILO ANDRÉS BARAJAS ROZO: No sé si quieren de una vez compartirse sus sus teléfonos o algo o ir gestionando y coordinando por ahí por el chat.
+CAMILO ANDRÉS BARAJAS ROZO: Bueno, entonces por favor respondan el acuerdo pedagógico, eh, y los que están en la grabación, los que ven la grabación también, por favor, respondan el acuerdo pedagógico.
+CAMILO ANDRÉS BARAJAS ROZO: Bueno, Cristian, ¿tienes una pregunta?
+CRISTIAN CAMILO TABARES VILLANUEVA: Sí, profe, buenos días.
+CRISTIAN CAMILO TABARES VILLANUEVA: Un gusto.
+CRISTIAN CAMILO TABARES VILLANUEVA: Eh, una pregunta con respecto a los grupos.
+CRISTIAN CAMILO TABARES VILLANUEVA: Yo sé que pues es necesario por parte de la dinámica de la del área eh conformar grupos es obligatorio.
+CRISTIAN CAMILO TABARES VILLANUEVA: No, no me quedó de pronto esa partecita clara o podría trabajar de manera individual esa partecita.
+CRISTIAN CAMILO TABARES VILLANUEVA: No me quedó de todo clara.
+CRISTIAN CAMILO TABARES VILLANUEVA: Gracias.
+CRISTIAN CAMILO TABARES VILLANUEVA: Okay.
+CAMILO ANDRÉS BARAJAS ROZO: Bueno, Cristian, como para aclararte esa parte, eh, no es obligatorio como tal, si bien si es muy importante que intenten como incorporarse un grupo no es obligatorio, pero sí es importante que por favor me escriban un correo,
+CAMILO ANDRÉS BARAJAS ROZO: me expliquen la situación y yo los tengo en cuenta a la hora de de las entregas como taj.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, por favor, si van a trabajar de manera individual, sí, por favor, escíbame en un correo y me explican la situación, pero pues no es más.
+CRISTIAN CAMILO TABARES VILLANUEVA: Sí, sí, pasa, pasa mucho que normalmente en las últimas áreas, en en los últimos semestres están solicitando que sea obligatorio y pues si no está en un grupo prácticamente le reducen a la nota uno al mínimo, creo que a 35 cu.
+CRISTIAN CAMILO TABARES VILLANUEVA: Por eso lo pregunto, porque pues más que todo lo hago es por el tema de tiempos,
+CAMILO ANDRÉS BARAJAS ROZO: Bueno,
+CRISTIAN CAMILO TABARES VILLANUEVA: tal como usted lo mencionaba al comienzo del de la reunión, del de la sesión,
+CAMILO ANDRÉS BARAJAS ROZO: Mhm.
+CRISTIAN CAMILO TABARES VILLANUEVA: muchos de nosotros trabajamos de domingo a domingo, entonces a veces tratar de cuadrar los horarios para que todos podamos estar en el mismo lugar.
+CRISTIAN CAMILO TABARES VILLANUEVA: Incluso he intentado también trabajar por vía Google Drive, que cada uno vaya agregando sus partes y solamente reunirnos en situaciones específicas, pero a veces es bastante complejo y mucho más ahorita pues que en diciembre, que muchos de nosotros trabajamos de sol a sol aprovechando la temporada.
+CRISTIAN CAMILO TABARES VILLANUEVA: Es eso.
+CAMILO ANDRÉS BARAJAS ROZO: Exactamente, Cristian.
+CAMILO ANDRÉS BARAJAS ROZO: Sí. Eh, y muy bien que expongas ahí la problemática y pues, evidentemente, pues la intención es llegar a acuerdos entre todos.
+CAMILO ANDRÉS BARAJAS ROZO: Eh, no me quiero meter con los otros cursos, no sé cómo lo estén gestionando.
+CAMILO ANDRÉS BARAJAS ROZO: Yo sé que el acuerdo estudiantil no los obliga a trabajar en grupo, sin embargo, pues es es no sé muy bien ahí cómo se manejará la situación, pero digamos no es obligatorio, que yo sepa, no es obligatorio, pero pues sí importante que me comenten la situación.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Y eso por ese lado.
+CAMILO ANDRÉS BARAJAS ROZO: Eh, bueno, entonces continuemos.
+CAMILO ANDRÉS BARAJAS ROZO: Ahora sí, ya con el contenido del curso.
+CAMILO ANDRÉS BARAJAS ROZO: Bueno, entonces eh ahora qué pasamos, qué pasamos.
+CAMILO ANDRÉS BARAJAS ROZO: Bueno, creo que pasamos a Ya me acordé.
+CAMILO ANDRÉS BARAJAS ROZO: Listo.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, ahora sí, toda esa carreta, pero yo no me he presentado, ustedes no saben quién soy.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, pues aprovechemos este espacio para contarles un poco más acerca de mí y de cierta manera cuáles son esas cosas que son importantes, no tanto como para decirles, bueno, yo hice esto, hice lo otro, porque pues eso es como irrelevante,
+CAMILO ANDRÉS BARAJAS ROZO: sino más bien qué habilidades y qué experiencia tengo justamente para el curso que les estoy dictando.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, para que vean más o menos mi perfil y que ustedes puedan ver en qué les puedo ayudar.
+CAMILO ANDRÉS BARAJAS ROZO: Lógicamente yo soy su docente y ustedes véanme más como una persona que los orienta y que los ayuda, no como la persona que está ahí para para rajarlos o no.
+CAMILO ANDRÉS BARAJAS ROZO: Listo.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces es como lo que les decía, o sea, se trata mucho de negociar y de ir haciendo este curso un poco más a menos.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, mi nombre es Camilo Andrés Barajas Roso.
+CAMILO ANDRÉS BARAJAS ROZO: Yo soy ingeniero electrónico egresado de la Universidad Cooperativa de Colombia, eh de grado meritorio.
+CAMILO ANDRÉS BARAJAS ROZO: Eh tengo estudios en profundización de metodologías para la formulación de proyectos en la Universidad de los Andes y estudios también, bueno, un diplomado en análisis de datos de la Universidad Distrital.
+CAMILO ANDRÉS BARAJAS ROZO: Listo.
+CAMILO ANDRÉS BARAJAS ROZO: Eh, bueno, entonces habilidades de programación, esto es como como para mostrarles ahí la carreta, como algo que que sé y que de pronto les puede servir a ustedes.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, habilidades de programación en Python, MATLAB, Arduino, Linux para el desarrollo de sistemas embebidos y análisis de datos.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, en temas de documentación, como yo soy profe de investigación, o sea, soy docente de investigación de la CUN, ese es mi cargo como tal.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, pues obviamente yo tengo que estar escribiendo artículos, tengo que estar presentando ponencias, tengo que estar eh básicamente metido en la investigación de lleno.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, sepan que eso es una gran ventaja para ustedes, porque aparte de yo estar dictándoles una materia de trabajo de investigación, yo soy investigador, entonces yo investigo, escribo y publico artículos.
+01:05:00
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, para que lo tengan en cuenta, eh manejo una plataforma que se llama Látex para la composición de textos científicos y textos académicos.
+CAMILO ANDRÉS BARAJAS ROZO: es como una especie de lenguaje de programación para para construir un un documento académico.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, eh esto me gustaría como incorporarlo a la materia, por eso lo nombro ahí, porque me gustaría que ustedes también manejaran látex, porque cuando ustedes están como en las grandes ligas de investigación, eh, generalmente en las revistas que son pues de un ranking alto les exigen
+CAMILO ANDRÉS BARAJAS ROZO: plantillas en látex, entonces eso ya es más especializado para lo que es las ciencias y la ingeniería.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, no es una plantilla de Word, sino una plantilla de látex.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, la intención es que ustedes también aprendan que es látex y de cierta manera lo aprendan a manejar.
+CAMILO ANDRÉS BARAJAS ROZO: Eh, también tengan en cuenta que tengo habilidades eh, obviamente por mis estudios formulación de proyectos en la Universidad de los Andes.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces lo que es temas de designing, formulación de proyectos, innovación, creación.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces también por si en algún momento hay que hacer algo, pues sepan también que que digamos soy soy una persona que tiene conocimientos y y habilidades con respecto a eso.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, experiencia, experiencia, pero enfocada a netamente lo que lo que ustedes les importa, ¿no?, que es la investigación.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, como les había dicho, soy profe de investigación.
+CAMILO ANDRÉS BARAJAS ROZO: Eh, tengo un semillero, por si en algún momento les interesa.
+CAMILO ANDRÉS BARAJAS ROZO: El semillero se denomina Lumia.
+CAMILO ANDRÉS BARAJAS ROZO: En este semillero lo que hacemos es trabajar con inteligencia artificial, pero no con inteligencia artificial, por ejemplo, con temas de proms o con temas de lls o con temas de agentes, si bien es interesante, sí, pero no es el foco del semillero.
+CAMILO ANDRÉS BARAJAS ROZO: Y si en algún momento ustedes tienen un proyecto sobre eso, pues igual tampoco los voy a cortar.
+CAMILO ANDRÉS BARAJAS ROZO: Y si les interesa unirse a mi semillero, eh, mi semillero, básicamente el foco que tiene es generaria.
+CAMILO ANDRÉS BARAJAS ROZO: Listo.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, no lo que hacemos no es utilizar IA en por ejemplo la Gemina e Cloud, ¿no?
+CAMILO ANDRÉS BARAJAS ROZO: Lo que hacemos es generar modelos de inteligencia artificial.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces tenemos herramientas como lo son redes neuronales, cabecinos, eh tenemos árboles de decisión y lo que hacemos es entrenar esas ías para generar una inteligencia artificial que cumpla un objetivo.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, por ejemplo, predicción de precios.
+CAMILO ANDRÉS BARAJAS ROZO: reconocimiento de imagen, eh qué más podemos trabajar, temas de biomedicina, temas médicos, todo eso con una inteligencia artificial programada directamente y entrenada para una solución específica, pero sin embargo queremos como expandirnos también en ese semillero.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces no netamente quedarnos en e en echar código con Python y programar y entrenar inteligencias artificiales.
+CAMILO ANDRÉS BARAJAS ROZO: Queremos como también expandirnos un poco más.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, si alguien le llama la la atención, pues eh es como un semillero muy interesante y donde también pueden aprender mucho.
+CAMILO ANDRÉS BARAJAS ROZO: Eh, recuerden que también pues por mi experiencia, por mi trayectoria también puedo llevarlos a a escalar como a ámbitos como muy chéveres.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, pues eh tengo contactos en la Universidad Javariana, en la Universidad Nacional, entonces podemos hacer como encuentros con profes y que con sistemas parecidos, ¿no?
+CAMILO ANDRÉS BARAJAS ROZO: y que nos pueden ayudar también, que es como muy interesante ese contexto de aumentar el aprendizaje.
+CAMILO ANDRÉS BARAJAS ROZO: Eh, bueno, entonces, eh, experiencia como un poco en investigativa.
+CAMILO ANDRÉS BARAJAS ROZO: Vamos a a ver qué de pronto esto les puede servir a ustedes.
+CAMILO ANDRÉS BARAJAS ROZO: Bueno, entonces eh durante bastante tiempo trabajé en el parque científico de innovación social antes de estar en la CUN.
+CAMILO ANDRÉS BARAJAS ROZO: Ahí hice parte de la rectoría que se denomina parque científico de innovación social.
+CAMILO ANDRÉS BARAJAS ROZO: Es una rectoría que no está enfocada a dictar clases, sino que es una rectoría que está enfocada en lo que es el desarrollo de proyectos.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, básicamente, yo lo que hacía era desarrollar proyectos ahí.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, eh llegué a ser líder de lo que es la parte un área que se llama raya, que creo que está por acá una foto raya, que es una sección en donde netamente trabaja la innovación y el prototipado.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, lo que hacíamos era sentar a los inversionistas, sentar a la población beneficiada del proyecto, sentar a justamente esa gente que se se dedica a hacer la formulación del proyecto.
+CAMILO ANDRÉS BARAJAS ROZO: Entre todos nos sentábamos, generábamos prototipos y generábamos soluciones para las comunidades.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Y eso era como parte también de investigación, pero investigación más aplicada porque pues eran proyectos de inversión, entonces recibía dinero de regalías, dinero de fundaciones, de ONGs, eh de sectores públicos, privados para hacer proyectos, básicamente.
+01:10:00
+CAMILO ANDRÉS BARAJAS ROZO: Proyectos.
+CAMILO ANDRÉS BARAJAS ROZO: Bueno, entonces eh estos son como proyectos de investigación que he desarrollado, bueno, proyectos investigación y general porque pues un proyecto parte desde la investigación pero continúa.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces un proyecto de investigación muy chévere y y que es bien interesante y que me gustaría mencionárselos como para que vean.
+CAMILO ANDRÉS BARAJAS ROZO: Es un proyecto bioacústico con inteligencia artificial.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces ahí un poco nace también el semillero que estamos desarrollando desde la Cun.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces este proyecto fue con la Universidad de Cornel y con la Universidad de los Andes.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces ese proyecto básicamente lo que hacíamos fue identificamos que en la zona de Huasca, Cundinamarca, no se tenía un registro de la bifauna de la zona, que de cierta manera se estaba perdiendo la bifauna y que no sabíamos tampoco la
+CAMILO ANDRÉS BARAJAS ROZO: migración de las aves o el recorrido de las aves en esta zona de Huasca.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, lo que hicimos fue diseñar un sistema desde cero con paneles solares, un micrófono que se llama Auromode, que es un micrófono muy preciso para detectar señales específicamente orientadas hacia el reconocimiento de fauna.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, eh con ese micrófono, con unos paneles solares, montamos un sistema y entrenamos una inteligencia artificial para que escuchara esos ruidos de las aves y lograra identificar a qué ave pertenece.
+CAMILO ANDRÉS BARAJAS ROZO: Y con eso describíamos el panorama general de las aves que se encontraban en Guasakundinamarca.
+CAMILO ANDRÉS BARAJAS ROZO: mirábamos la ruta de migración de las aves y bueno, como que la gente logró eh saber cuáles eran esas aves que estaban presentes en esa zona y y conservar un poco más lo que es la la fauna de esa
+CAMILO ANDRÉS BARAJAS ROZO: zona como tal.
+CAMILO ANDRÉS BARAJAS ROZO: Bueno, entonces otro otro proyecto de investigación, un proyecto de una plataforma de electroencefalograma eh para lo que fue las afectaciones del COVID-19.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, ¿qué quiere decir esto?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, esto fue con la Universidad Cooperativa de Colombia.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, básicamente lo que ellos identificaron fue que habían unos problemas de rezagos cognitivos por la pandemia de COVID-19 en los niños.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, hay una vaina que desarrolló la Universidad Javeriana que se llama escala abreviada del desarrollo, donde básicamente mide el desarrollo en las primeras etapas de la infancia.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces se observó que por el COVID esa escala se había visto afectada, entonces que el desarrollo de los niños de cierta manera se había truncado un poco.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, lo que hicimos fue desarrollar un electroencefalograma desde cero, que el electroencefalograma es esas cosas que se ponen en el cerebro y que detectan las señales y que se ven como las frecuencias de las señales y verificar que esas esa esas señales se correlacionaran con lo que
+CAMILO ANDRÉS BARAJAS ROZO: era la escala abreviada del desarrollo y que de cierta manera pudiéramos ver cuál era ese rezago en las habilidades básicas de un niño y cuáles eran esas que se veían afectadas tanto cerebralmente, cognitivamente,
+CAMILO ANDRÉS BARAJAS ROZO: en un niño eh justamente causado por la pandemia.
+CAMILO ANDRÉS BARAJAS ROZO: También proyectos en energía solar fotovoltaica.
+CAMILO ANDRÉS BARAJAS ROZO: Si ustedes tienen algún proyecto de eso, pues sepan que también tengo eh eh habilidades y experiencia en ello.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, básicamente en generar soluciones sostenibles para instituciones educativas, ¿no?
+CAMILO ANDRÉS BARAJAS ROZO: También como por si les interesa, pero pues esto es más allá que montar el sistema solar, o sea, el sistema solar está bien.
+CAMILO ANDRÉS BARAJAS ROZO: hace los cálculos, el inversor, la batería, los controladores, bueno, todo lo que incorpora un sistema solar.
+CAMILO ANDRÉS BARAJAS ROZO: Pero incluso más allá de todo este tema también está el tema de la sustentabilidad y la apropiación social del conocimiento.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, las comunidades se tienen que apropiar de esas tecnologías, que sepan que no es igual que un que un sistema conectado a una red tradicional, que un sistema solar es igual que un celular, tiene una batería y hay que aprender a gestionar esa batería,
+CAMILO ANDRÉS BARAJAS ROZO: ¿listo?
+CAMILO ANDRÉS BARAJAS ROZO: y que ellos se interesen por la tecnología y que también ayuden que la tecnología se conserve.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, lógicamente que las personas limpien los paneles solares, que sepan que esta tecnología es de todos, entonces que cuiden de cierta manera todo ese sistema.
+CAMILO ANDRÉS BARAJAS ROZO: Bueno, eso por esa parte.
+CAMILO ANDRÉS BARAJAS ROZO: Eh, ya no les hablo más carreta de lo que hice, de lo que he hecho.
+CAMILO ANDRÉS BARAJAS ROZO: Y ahora sí, vámonos a a lo verdaderamente importante que es el contenido del curso de la sesión del día de hoy.
+CAMILO ANDRÉS BARAJAS ROZO: Si tienen preguntas, dudas, comentarios, algo que les haya quedado sonando de lo que quieran hablar.
+CAMILO ANDRÉS BARAJAS ROZO: Listo.
+CAMILO ANDRÉS BARAJAS ROZO: No, ahí veo que por ahí Da reaccionó.
+CAMILO ANDRÉS BARAJAS ROZO: Bueno, entonces ahora sí vámonos a a lo importante.
+CAMILO ANDRÉS BARAJAS ROZO: Lo importante es este, básicamente la sesión del día de hoy.
+01:15:00
+CAMILO ANDRÉS BARAJAS ROZO: trabajar las temáticas de la semana número uno y la semana número dos.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, vuelvo y les repito, la semana número uno y la semana número dos es el contenido del quiz número uno.
+CAMILO ANDRÉS BARAJAS ROZO: O sea, básicamente lo que yo hable esta semana es lo que va a aparecer en el quiz número uno.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, vamos a intentar abordar todas las temáticas.
+CAMILO ANDRÉS BARAJAS ROZO: Si no se logran abordar todas las temáticas, les queda como tareita revisar el resto de temáticas.
+CAMILO ANDRÉS BARAJAS ROZO: esto.
+CAMILO ANDRÉS BARAJAS ROZO: Sin embargo, pues obviamente vamos a abordarlas la siguiente semana por si algo quedó pendiente, por si hay dudas, por si hay preguntas.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, pues la intención es abordar esas dos temáticas en esta sesión del día de hoy.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Bueno, entonces la primera temática que vamos a trabajar es el método científico y el origen de la idea.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, vamos a trabajar temas muy clave como lo es la pregunta de la investigación, que es básicamente sobre lo que se se centra la investigación.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, uno se da cuenta básicamente, bueno, ustedes se han dado cuenta de que una investigación nace de una necesidad o nace de una inquietud, nace de algo que ustedes se plantean y que quieren darle solución.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, eso lo vemos muy claro con respecto a la ingeniería, porque nosotros somos muy curiosos, nosotros de cierta manera queremos desarrollar, queremos crear.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, eso es la ventaja de de digamos la investigación e ingeniería, que siempre ideas van a sobrar, pero es también como un poco fundamentar y promover esas ideas y de qué manera vamos a a generar más ideas y vamos a identificar mejor esas problemáticas
+CAMILO ANDRÉS BARAJAS ROZO: de de investigación.
+CAMILO ANDRÉS BARAJAS ROZO: Imagino que aquí la mayoría ya tiene definido un tema que quiere trabajar, ¿listo?
+CAMILO ANDRÉS BARAJAS ROZO: Me imagino que aquí la mayoría ya sabe sobre cuál es ese problema que que les genera inquietud y que quieren trabajarlo desde la investigación.
+CAMILO ANDRÉS BARAJAS ROZO: Bueno, pero entonces este problema de investigación sobre qué se fundamenta.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, primero hay que comentarles cuál es el objetivo de esta sesión del día de hoy, qué es lo que yo quiero que ustedes aprendan y que al final de la sesión se les quede.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, básicamente es sobre estos aspectos que están acá.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, el primero es que ustedes aprendan a distinguir qué es una investigación.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, ¿cómo es una investigación en el desarrollo técnico?
+CAMILO ANDRÉS BARAJAS ROZO: Una investigación también en el desarrollo de no tanto técnicos y también eh, por ejemplo, en la búsqueda bibliográfica, que sepan describir el ciclo de una investigación, cuál es el método científico y que justamente todo lo trabajen desde una
+CAMILO ANDRÉS BARAJAS ROZO: evidencia, desde algo verificable, porque somos ingenieros.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, recordemos que nosotros nos fundamentamos en evidencia, en lo que podemos describir.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Eh, también vamos a ver y van a aprender a ustedes a elegir el método de investigación.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Ustedes ya tienen una temática establecida o bueno, la van a ir estableciendo conforme vayamos avanzando, pero importante que ustedes le den un foco.
+CAMILO ANDRÉS BARAJAS ROZO: Tienen ustedes que saber que hay diferentes tipos de investigación, que existe una investigación cuantitativa, una investigación cualitativa, una investigación mixta.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Que aprendan a filtrar ideas de investigación.
+CAMILO ANDRÉS BARAJAS ROZO: también es importante.
+CAMILO ANDRÉS BARAJAS ROZO: Y por último, que incorporemos temas de diseño.
+CAMILO ANDRÉS BARAJAS ROZO: Esos temas de diseño tienen que ver más con generalidades de con generalidades del de la presentación del de la investigación como tal.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, que son normas APA, vamos a explorar un poco acerca de la biblioteca de la c** y bueno, demás cosas ahí que son interesantes.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Bueno, entonces eh voy a pasar esto.
+CAMILO ANDRÉS BARAJAS ROZO: Esto es básicamente el contenido del curso.
+CAMILO ANDRÉS BARAJAS ROZO: Si ustedes quieren tomar una foto, eh, o si quieren después leerlo, no hay ningún tipo de problema.
+CAMILO ANDRÉS BARAJAS ROZO: Recuerden que estas diapositivas se los voy a dejar colgada en el centro de recursos de la asignatura.
+CAMILO ANDRÉS BARAJAS ROZO: Bueno, entonces pasemos.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, ahora sí, primera parte, ciencia, método y evidencia.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces aquí nos menciona un concepto muy clave.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces nos dice investigar no es solo resolver, es espérenme un segundo, espérenme un segundo que creo que esto lo coloqué mal, ¿eh?
+CAMILO ANDRÉS BARAJAS ROZO: A ver.
+CAMILO ANDRÉS BARAJAS ROZO: Listo, listo.
+CAMILO ANDRÉS BARAJAS ROZO: Ahora sí.
+CAMILO ANDRÉS BARAJAS ROZO: es que me gusta más eh este.
+01:20:00
+CAMILO ANDRÉS BARAJAS ROZO: Listo.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, estábamos hablando de que ya pasamos a esta primera parte que era ciencia, método y evidencia.
+CAMILO ANDRÉS BARAJAS ROZO: Básicamente, ¿a qué se refiere esto?
+CAMILO ANDRÉS BARAJAS ROZO: Lo primero es entender muy bien qué es investigar.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, ¿ustedes qué creen que sea investigación?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, no sé si quieren participar en el chat, si quieren pueden levantar la mano, participar.
+CAMILO ANDRÉS BARAJAS ROZO: Hm.
+CAMILO ANDRÉS BARAJAS ROZO: Bueno, entonces eh vamos a ir avanzando.
+CAMILO ANDRÉS BARAJAS ROZO: Sin embargo, yo estoy atento ahí si ustedes responden por el chat, pero bueno, investigar es básicamente es resolver.
+CAMILO ANDRÉS BARAJAS ROZO: Acá nos dice resolver literalmente, pero no necesariamente es simplemente construir un documento que A veces eso creemos que es investigar, construir un documento, que es un poco un parte de lo que estamos haciendo en el curso, ¿no?
+CAMILO ANDRÉS BARAJAS ROZO: Construir un documento de investigación, ¿no?
+CAMILO ANDRÉS BARAJAS ROZO: Simplemente documentar un proceso.
+CAMILO ANDRÉS BARAJAS ROZO: Investigar es producir conocimiento transferible.
+CAMILO ANDRÉS BARAJAS ROZO: Eso es el como la palabra clave de investigación.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, construir documento y que ese perdón, construir conocimiento y que ese conocimiento se pueda transferir, porque si se no se puede transferir deja de ser investigación, simplemente es aprendizaje como tal, ¿no?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces es como bastante importante.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces la investigación se fundamenta en esto y por eso es que cuando uno va a investigar encuentra que existen unas bases de datos como Google Académico, como la biblioteca de la universidad, ces son investigadores que se dedican a transferir su conocimiento.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, de eso se basa la investigación.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, por acá nos habla de la investigación en ingeniería.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, ¿qué es la investigación en ingeniería?
+CAMILO ANDRÉS BARAJAS ROZO: Es un proceso sistemático, crítico y empírico que genera conocimiento sobre problemas técnicos, socioeconómicos, con evidencia verificable y la posibilidad de replicarlo.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, fíjense que acá hay unos términos muy importantes.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, el primero que ya les había hecho es generar conocimiento, ¿no?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, si no generamos conocimiento, es investigación, ¿no?
+CAMILO ANDRÉS BARAJAS ROZO: Es investigación.
+CAMILO ANDRÉS BARAJAS ROZO: También nos habla de sobre una problemática técnica y sociotécnica.
+CAMILO ANDRÉS BARAJAS ROZO: Recordemos que nosotros somos ingenieros.
+CAMILO ANDRÉS BARAJAS ROZO: Nosotros siempre nos vamos al valor tecnológico y desde ese valor, desde la tecnología y desde las soluciones tecnológicas, vamos a construir un valor técnico y vamos a darle solución a una problemática.
+CAMILO ANDRÉS BARAJAS ROZO: Eso es lo que nos diferencia a nosotros con las ciencias básicas.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, por ejemplo, ¿qué cuál es la diferencia entre investigación en ingeniería y investigación en física?
+CAMILO ANDRÉS BARAJAS ROZO: que un físico se plantea sobre los fenómenos físicos y sobre lo que está pasando.
+CAMILO ANDRÉS BARAJAS ROZO: Un ingeniero, ¿no?
+CAMILO ANDRÉS BARAJAS ROZO: Un ingeniero aplica, un ingeniero resuelve problemas.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, por eso es que es tan importante esta parte que les comento acá.
+CAMILO ANDRÉS BARAJAS ROZO: Y último, con evidencia verificable y posibilidad de replicación.
+CAMILO ANDRÉS BARAJAS ROZO: Esto se fundamenta más que todo en el método científico.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, el método científico se basa en que nosotros podamos replicar algo.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, si no podemos replicar algo, básicamente ese experimento no cuenta.
+CAMILO ANDRÉS BARAJAS ROZO: De eso se basa el método científico.
+CAMILO ANDRÉS BARAJAS ROZO: Se basa en plantear algo, hacer experimentos y replicar esos experimentos y obtener el mismo resultado.
+CAMILO ANDRÉS BARAJAS ROZO: Eso es el método científico.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, nosotros somos ingenieros tenemos que ceñirnos al método científico.
+CAMILO ANDRÉS BARAJAS ROZO: O sea, lo que nosotros hagamos en en algo de investigación se puede replicar, ¿listo?
+CAMILO ANDRÉS BARAJAS ROZO: Y tiene que ser una evidencia verificable porque nos basamos en ciencias, en matemáticas.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, aquí les pongo un ejemplo.
+CAMILO ANDRÉS BARAJAS ROZO: Supongamos, yo quiero solucionar una problemática en un río.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, yo identifico que eh por el fracking las fuentes hídricas se contaminan de petróleo.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, yo encuentro una investigación de la NASA donde básicamente nos habla de unos tapetes de pelo y de sus propiedades en la absorción de grasas.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Y y eso eso lo hablo porque es una investigación verídica, ¿no?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, la NASA investigó y creó unos tapetes de pelo de pelo pelo convencional en donde observaban que tenían posibilidades de absorber la grasa y en Chile, supongamos que nosotros somos parte de esos investigadores chilenos.
+CAMILO ANDRÉS BARAJAS ROZO: En Chile desarrollaron unos tapetes para absorber la grasa en fuentes hídricas contaminadas por el fraque.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces ahí de cierta manera es una investigación que estoy desarrollando, estoy generando conocimiento para la demás comunidad para que sepan que el pelo tiene unas propiedades para absorber petróleo, para limpiar los ríos, pero me estoy basando en evidencia.
+01:25:00
+CAMILO ANDRÉS BARAJAS ROZO: Entonces esa evidencia es algo que básicamente construyó la NASA.
+CAMILO ANDRÉS BARAJAS ROZO: Son unas pruebas de laboratorio que miraron la capacidad de absorción de grasa del pelo, la capacidad de durabilidad y bueno, cierta evidencia que respalda lógicamente mi investigación y la posibilidad de replicarlo.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, no solo las personas en Chile pueden replicar eso.
+CAMILO ANDRÉS BARAJAS ROZO: La las personas en Colombia, ahorita que está tan de moda el tema del fracking, cuando tengamos los ríos llenos de petróleo, una solución puede ser limpiar el río a través de tapetes de pelo, porque es una investigación que se ha ido desarrollando.
+CAMILO ANDRÉS BARAJAS ROZO: Recordemos que la ciencia no se basa en supuestos, la ciencia se basa en hechos.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Y es un poco a veces lo que la gente confunde.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, vean, ahí están los hechos.
+CAMILO ANDRÉS BARAJAS ROZO: Esos son los hechos, las causas de, por ejemplo, lo del cambio climático.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, hay oportunidades para hacer cosas con el cambio climático, eh las consecuencias del fracking, hay múltiples cosas y lo bueno es que los investigadores están trabajando en ello.
+CAMILO ANDRÉS BARAJAS ROZO: Lo malo es que a veces no hay intención política, pero no nos vamos a meter en eso.
+CAMILO ANDRÉS BARAJAS ROZO: Eh, pero bueno, entonces eso es lo importante de la investigación.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, basarnos en hechos y en realidades, cosa que si no está verificable no cuenta.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Y son cosas que se pueden replicar.
+CAMILO ANDRÉS BARAJAS ROZO: Eh, bueno, entonces vámonos a a otros temas.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, estamos hablando ahora de de que nosotros tenemos que incorporar esto.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, tenemos que incorporar también la parte sistemática.
+CAMILO ANDRÉS BARAJAS ROZO: O sea, la investigación no simplemente es plantear algo con respecto a lo que ya habíamos dicho, sino que también tiene que partir de un plan estructurado.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Nosotros tenemos que establecer y y ese es el objetivo del ACA final, establecer ese plan estructurado para saber cómo nosotros vamos a abordar esa problemática desde la investigación y cuál va a ser ese proceso.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, hay que seguir un método.
+CAMILO ANDRÉS BARAJAS ROZO: Ese método ya lo vamos a ver más adelante y de qué se basa ese método.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, también la investigación es muy crítica, ¿listo?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, se trata de cuestionar cosas.
+CAMILO ANDRÉS BARAJAS ROZO: Se trata de no comernos el cuento, sino basarnos en realidades, en mediciones.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Y también parte tiene una parte empírica, una parte de observación, una parte de medición, una parte de prueba.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, la prueba y error es muy importante en la ingeniería.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, acá hay una diferencia entre la técnica y la investigación.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, el desarrollo técnico.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, resuelve un caso concreto con una solución que funciona aquí y ahora.
+CAMILO ANDRÉS BARAJAS ROZO: En investigación, ¿no?
+CAMILO ANDRÉS BARAJAS ROZO: En investigación buscamos explicar el por qué funciona, para qué son las condiciones y cuáles son los límites.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, quédense con esta definición clave porque a veces la gente suele confundir mucho la técnica con la investigación.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Bueno, ¿qué más es importante acá?
+CAMILO ANDRÉS BARAJAS ROZO: Yo creo que podemos avanzar.
+CAMILO ANDRÉS BARAJAS ROZO: Bueno, eh avancemos a al componente del método científico.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, yo les había les había dicho el método científico inicialmente que era la posibilidad de replicar las cosas.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, el método científico básicamente es algo que es un método también muy experimental, ¿no?
+CAMILO ANDRÉS BARAJAS ROZO: O sea, se basa de una prueba, verificar que lo que yo digo es correcto y que se pueda replicar.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, ese es como el método científico, ¿no?
+CAMILO ANDRÉS BARAJAS ROZO: Eh, entonces, básicamente aquí no lo describe de una manera más formal.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, lo primero es observar y preguntar, que aquí es donde nace el planteamiento de nuestra investigación, nuestra pregunta problema, ¿qué es ese problema que nosotros queremos resolver?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, aquí la pregunta sería, ¿qué anomalía o necesidad exige explicación desde un método científico?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, nos tenemos que formular una hipótesis.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, ¿qué es una hipótesis?
+CAMILO ANDRÉS BARAJAS ROZO: Una hipótesis es una una afirmación que yo quiero confirmar o desmentir.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, vamos a ponerlo en términos muy sencillos.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, una afirmación en investigación es es decir, por ejemplo, creo que hoy lloverá o o en la tarde va a llover.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, es una afirmación que me estoy planteando.
+CAMILO ANDRÉS BARAJAS ROZO: Esto es como a manera de un ejemplo muy sencillo, ¿no?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, creo que lloverá.
+CAMILO ANDRÉS BARAJAS ROZO: Esa afirmación se tiene que sustentar en datos, tiene que estar en algo que se permita comprobar.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, yo puedo colocar unos sensores que me indiquen, no sé, el la luminosidad.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, yo veo que el cielo está anublado, yo veo que hay humedad en el ambiente, hay sensores de humedad.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, con eso puedo plantear y refutar o confirmar mi hipótesis.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, la intención es que al final de la investigación yo logre saber si mi hipótesis es correcta o no.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, yo me planteo algo en investigación.
+01:30:00
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, por ejemplo, yo planteo que existe una correlación entre vamos a basarnos en en algo que ya en un proyecto que yo ya les había dicho anteriormente.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, en el desarrollo cognitivo de los niños, entonces eh justamente el desarrollo cognitivo de los niños se vio afectado por el COVID-19.
+CAMILO ANDRÉS BARAJAS ROZO: Estoy planteando en la afirmación, entonces yo tengo que ver si esa afirmación es correcta o no.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces ahí yo paso por todo ese proceso, ese proceso de la parte técnica.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces hago el desarrollo y mido mido el desarrollo cognitivo de los niños y justamente puedo decir, bueno, ¿sí o no?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, se vio afectado el desarrollo cognitivo de los niños.
+CAMILO ANDRÉS BARAJAS ROZO: Sí. ¿Por qué?
+CAMILO ANDRÉS BARAJAS ROZO: Porque se observaron estas mediciones en el electroencefalograma y en la escala brevidad del desarrollo, ¿no?
+CAMILO ANDRÉS BARAJAS ROZO: ¿Por qué?
+CAMILO ANDRÉS BARAJAS ROZO: porque los resultados fueron coherentes y hay una relación entre el electroencefalograma y la escala brevidad del desarrollo.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, importante que la hipótesis sea esa afirmación que nosotros nos tenemos que confirmar o desmentir a la hora de plantearnos una investigación en ingeniería y una investigación en general.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, vayan pensando en eso.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Cuál es la pregunta de investigación?
+CAMILO ANDRÉS BARAJAS ROZO: Esta pregunta de investigación es importante que se fundamenten causas y efectos.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, cuando yo estoy diciendo que eso es un problema, yo estoy diciendo que es un problema.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Por qué?
+CAMILO ANDRÉS BARAJAS ROZO: Porque, por ejemplo, no sé, que se caiga un edificio, ¿cuáles son las causas de que se caiga un edificio?
+CAMILO ANDRÉS BARAJAS ROZO: Las vigas no estaban bien, eh, la temperatura afectó los cimientos o el concreto.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Cuáles serían las consecuencias?
+CAMILO ANDRÉS BARAJAS ROZO: Pues que el edificio se caiga.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, ¿cuál sería mi cuál sería mi pregunta de la investigación?
+CAMILO ANDRÉS BARAJAS ROZO: ¿Cómo diseñar un sistema de vigas eficiente?
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, básicamente estoy describiendo las causas, las consecuencias, estoy planteando mi pregunta de investigación, me hago una afirmación.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, yo puedo decir, bueno, las vigas realizadas a partir de materiales tal y tal, eh, tienen una resistencia mayor.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, yo busco comprobar esa afirmación.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces aquí ya pasamos al diseño.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces encontramos esas variables que están dentro de la formulación y dentro de la dentro de la pregunta problema.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces variables que se van a medir, porque recordemos que todo parte de una medición en ingeniería, ¿no?
+CAMILO ANDRÉS BARAJAS ROZO: Bueno, ahí tenemos que saltarnos también a los tipos de investigación.
+CAMILO ANDRÉS BARAJAS ROZO: No todas las investigaciones son medibles, pero de cierta manera es como para contextualizarlos, ¿no?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces vamos a medir, por ejemplo, eh el desarrollo cognitivo de los niños en la resistencia de las vigas en un edificio.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, ¿cuáles serían las variables ahí?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, en las vigas podría ser, ¿no?
+CAMILO ANDRÉS BARAJAS ROZO: Podría ser la deformación con respecto a la temperatura.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, ya tengo temperatura y deformación.
+CAMILO ANDRÉS BARAJAS ROZO: Tengo dos variables.
+CAMILO ANDRÉS BARAJAS ROZO: Son variables que, fíjense que se correlacionan.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, conforme aumento la temperatura se va a producir una mayor deformación.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, ahí puedo validar mi hipótesis.
+CAMILO ANDRÉS BARAJAS ROZO: puedo decir, bueno, este material sí es resistente a tales condiciones de temperatura porque justamente estoy midiendo unas variables y ahí parte un instrumento.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, la manera en que yo voy a calentar esas vigas y que voy a realizar mi comprobación y para demostrar que esas vigas aguantan esa temperatura.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, estoy realizando un instrumento y por último realizo unas muestras y unos criterios.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, esas muestras tienen que ver más con estudios de población.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, por ejemplo, yo voy a hacer un estudio con respecto a la población del Cauca.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, yo tengo que muestrear para establecer muy bien cuál es esa población específica en donde yo voy a realizar mi investigación, cuáles son esos criterios específicos.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, vamos a pasar a la parte de análisis y la evidencia y ahí vamos a sacar unas conclusiones que son unos resultados a partir de esas mediciones de las variables y vamos a establecer si nuestra hipótesis es correcta o
+CAMILO ANDRÉS BARAJAS ROZO: no.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Básicamente esto es el método científico y esto es investigación.
+CAMILO ANDRÉS BARAJAS ROZO: O sea, en esta hoja se resume lo que es investigación.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, ahora sí, vámonos a los componentes de la investigación.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces tenemos eh bueno, esto vamos a soltárnoslo.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, acá tenemos una hipótesis.
+CAMILO ANDRÉS BARAJAS ROZO: Eh, pero regáleme en un momento, regáleme un segundo.
+01:35:00
+CAMILO ANDRÉS BARAJAS ROZO: Listo.
+CAMILO ANDRÉS BARAJAS ROZO: Ahora sí, perdón que me ausenté un segundo.
+CAMILO ANDRÉS BARAJAS ROZO: Eh, bueno, entonces continuemos.
+CAMILO ANDRÉS BARAJAS ROZO: Estamos hablando de la hipótesis.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, habíamos definido que una hipótesis en investigación era una afirmación como tal.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, aquí tenemos eh un ejemplo de hipótesis como tal.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, vamos a ver este ejemplo de hipótesis.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, nos habla de una microred solar comunitaria.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, 48 viviendas, una escala y un puesto de salud, un sistema de 22 kilw, me imagino, eh, con un inversor de 20 kW y un banco de baterías de 60 kWh.
+CAMILO ANDRÉS BARAJAS ROZO: La demanda nocturna creció un 28%.
+CAMILO ANDRÉS BARAJAS ROZO: y hasta un 60 y hasta 62 kW en el último año.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, es básicamente como una contextualización de la problemática.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, sería como el caso diagnóstico como tal.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, aquí básicamente lo primero que yo haría sería observar.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, eh el inversor se desconecta entre las 18 y las 22 y cae 96 V. Entonces, yo me pregunto, ¿por qué la tensión cae en un pico nocturno y no durante el día?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, ya tengo mi pregunta de investigación.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, tengo una problemática que nace a partir de un contexto que esta es mi problematización, por eso es tan importante construir la problematización.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, estamos eh planteándonos esa duda, planteamos esa pregunta de investigación.
+CAMILO ANDRÉS BARAJAS ROZO: Recordemos que lo primero es la problematización.
+CAMILO ANDRÉS BARAJAS ROZO: La hipótesis sería, la capacidad útil de un banco no cubre la demanda nocturna tras el crecimiento de cargas.
+CAMILO ANDRÉS BARAJAS ROZO: Pues eso hay que validarlo, ¿no?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, aquí, ¿cómo lo contrastamos?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, hacemos un perfil de carga de 30 días.
+CAMILO ANDRÉS BARAJAS ROZO: Este es el método.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Recuerdan que yo les había hecho de un método?
+CAMILO ANDRÉS BARAJAS ROZO: Este es el método.
+CAMILO ANDRÉS BARAJAS ROZO: Estamos diseñando el instrumento, perdón.
+CAMILO ANDRÉS BARAJAS ROZO: Ese es el instrumento.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, estamos hablando de, a ver, estábamos hablando de que vamos a medir el perfil de cargas en 30 días, que vamos a hacer una simulación de carga y una prueba controlada.
+CAMILO ANDRÉS BARAJAS ROZO: Y por último, vamos a refutar o no refutar mi hipótesis.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, yo digo que cuál sería mi conclusión con respecto a las variables que yo medí y con respecto a mi hipótesis.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, sería un déficit de 14 kW en la noche.
+CAMILO ANDRÉS BARAJAS ROZO: El inversor no es la causa principal.
+CAMILO ANDRÉS BARAJAS ROZO: La solucción exige gestionar una demanda y ampliar el almacenamiento.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, fíjense que es como bastante interesante y este sería un proceso de investigación.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, ven que tienen como pequeños componentes, pero todos son muy claves.
+CAMILO ANDRÉS BARAJAS ROZO: Pero más allá incluso que esto, vamos a a ver a profundidad cada uno de estos componentes, que es como la intención de este curso como tal.
+CAMILO ANDRÉS BARAJAS ROZO: Pero primero vamos a hablar de los diferentes tipos de investigación, cuantitativa y cualitativa y mixta.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, ¿qué quiere decir estos diferentes tipos de investigación?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, cuantitativa, como su nombre no lo dice, cuantitativo, o sea, cuánto tiene que ver con datos.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Cuántos?
+CAMILO ANDRÉS BARAJAS ROZO: Listo.
+01:40:00
+CAMILO ANDRÉS BARAJAS ROZO: Cuantitativo.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, básicamente su lógica es deductiva, es hipotético deductiva y lo que hacemos es buscar medir y explicar cosas.
+CAMILO ANDRÉS BARAJAS ROZO: Básicamente esto es como el método preferido por los ingenieros, el método cuantitativo.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, ¿qué es lo que nosotros vamos a usar?
+CAMILO ANDRÉS BARAJAS ROZO: ¿Cuáles serían los datos para alimentar ese proceso cuantitativo?
+CAMILO ANDRÉS BARAJAS ROZO: Pues son números, son escalas, son mediciones de sensores, son registros, son cosas numéricas.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Por eso se llama cuantitativo, porque lo podemos expresar en cantidad.
+CAMILO ANDRÉS BARAJAS ROZO: Ahora, si yo quisiera realizar una muestra representativa de estos datos, pues tiene que ser una muestra aleatoria, ¿listo?
+CAMILO ANDRÉS BARAJAS ROZO: Porque pues una muestra aleatoria representa mejor el conjunto de los datos.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, si ustedes ya vieron estadística, se dan cuenta de diferentes tipos de muestreo.
+CAMILO ANDRÉS BARAJAS ROZO: Sin embargo, eso lo vamos a trabajar más adelante, pero es como para que lo tengan en cuenta inicialmente.
+CAMILO ANDRÉS BARAJAS ROZO: Esa muestra representativa de los datos tiene que ser aleatoria.
+CAMILO ANDRÉS BARAJAS ROZO: y tiene que ser muy representativa de lo que es el conjunto de datos original.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, voy a poner un ejemplo rápidamente.
+CAMILO ANDRÉS BARAJAS ROZO: Supongamos que nosotros queremos medir el censo de la población e y vamos a hacer una encuesta, ¿listo?
+CAMILO ANDRÉS BARAJAS ROZO: Eh, por ejemplo, para las votaciones regionales.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, hay tres candidatos a la alcaldía, candidato A, candidato B y candidato C. Entonces, yo tengo que hacer mi encuesta representativa de la población general.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, yo quiero evidentemente sacar un censo, pero yo no voy a preguntarle a todas las personas que van a votar porque pues primero no sé cuántos van a votar, ¿no?
+CAMILO ANDRÉS BARAJAS ROZO: Yo tengo unas estimaciones de cuántas personas van a votar, eh, pero no les puedo ir a preguntar a todos por quién va a votar en el senso de, no sé, para el alcalde de de alguna ciudad o de algún pueblo,
+CAMILO ANDRÉS BARAJAS ROZO: de algún de algún lugar.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, yo lo que hago es representar ese conjunto de personas.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, para eso lo que hago es basarme de la estadística.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, digo, bueno, el 30% de la población de de ese municipio es eh bueno, municipio, ¿no?, municipio, ciudad, lo que sea.
+CAMILO ANDRÉS BARAJAS ROZO: El 30% de esa de esa población es población en estado de vulnerabilidad o pobreza.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: El 20% son, no, incluso más, yo creo, como el 90% están en situación de de pobreza o vulnerabilidad.
+CAMILO ANDRÉS BARAJAS ROZO: el 10%, no menos del 10%, el 9% son clase media y el 1% son personas ricas, ¿listo?
+CAMILO ANDRÉS BARAJAS ROZO: De de lo que es la ciudad o la municipio o lo que sea.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces ahí básicamente yo tengo que es mi población a la que yo le voy a preguntar tiene que distribuirse de esa misma manera.
+CAMILO ANDRÉS BARAJAS ROZO: El 90% es clase baja, clase trabajadora, eh, de bajos recursos.
+CAMILO ANDRÉS BARAJAS ROZO: el la el otro 9% es clase media y el 1% es clase rica.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, tiene que de cierta manera representar la muestra que yo estoy tomando a mi conjunto general.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces también que el 20% es población afroamericana.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, afroamericana, ¿no?
+CAMILO ANDRÉS BARAJAS ROZO: Eh, porque afroamericanos son los del norte, son eh descendientes de personas afro.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, justamente, pues tengo que representar eso dentro del contexto de las personas que yo le voy a preguntar en el censo.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, básicamente que los porcentajes sean similares para yo lograr representar desde una muestra, o sea, por ejemplo, desde un grupo de 10 personas que les voy a preguntar el total de la población, que, por ejemplo, el total de la población de los habitantes de Bogotá,
+CAMILO ANDRÉS BARAJAS ROZO: no sé cuánto es como a ver, población de Bogotá.
+CAMILO ANDRÉS BARAJAS ROZO: son 8 millones de personas.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, si yo le pregunto a 10, tiene que tener esa misma distribución de los 8 millones de personas.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, esto es lo que buscamos desde el método cuantitativo.
+CAMILO ANDRÉS BARAJAS ROZO: También buscamos medir relaciones.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, ¿qué es lo que se busca en el método cuantitativo?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, buscamos medir, relacionar o generalizar.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces ahí hay diferentes tipos de de de investigaciones, digamos, de momento nos quedamos en los enfoques de investigaciones, pero también hay unos tipos de investigaciones que eso los vamos a abordar más a profundidad.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, yo puedo decir, "No, yo quiero describir eh un fenómeno físico y voy a realizar mediciones de ese fenómeno físico. Eso sería un método cuantitativo.
+CAMILO ANDRÉS BARAJAS ROZO: Por ejemplo, yo voy a describir las propiedades de un material.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, yo tengo un material eh el grafeno.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, voy a medir cuáles son sus resistencias a la temperatura, cuál es su deformación, cuál es, no sé, diferentes cosas de ese material.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, yo estaría siendo un estudio cuantitativo que busca medir o describir las propiedades de algo.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, puede ser relacional.
+01:45:00
+CAMILO ANDRÉS BARAJAS ROZO: También yo puedo mirar la relación entre lo que les decía, las cálas del desarrollo o el desarrollo cognitivo de los niños y las afectaciones del COVID-19, ¿no?
+CAMILO ANDRÉS BARAJAS ROZO: O también puedo hacer una relación para medir, por ejemplo, lo que es la deformación de las vigas con respecto a la temperatura en un edificio, lo que habíamos visto de ese ejemplo de esa problemática.
+CAMILO ANDRÉS BARAJAS ROZO: O puedo yo medir, por ejemplo, la limpieza del río.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, niveles de contaminación con los tapetes de pelo y sin los tapetes de pelo.
+CAMILO ANDRÉS BARAJAS ROZO: Y yo puedo generalizar, que es lo último que puedo hacer en una investigación cuantitativa.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, yo puedo decir, bueno, por ejemplo, con el con el de las encuestas, entonces yo puedo decir, el 25% de las personas van a votar por el candidato A. El otro 25% de las personas va a votar por el candidato B y el 50%
+CAMILO ANDRÉS BARAJAS ROZO: de las personas va a votar por el candidato C. Estoy generalizando.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, eso es muy importante en el método cuantitativo.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Y cuáles serían esos riesgos del método cuantitativo?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, medir sin teoría o confundir relación con causalidad.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, medir sin teoría puede ser incluso medir sin teoría, no no lo no lo diría yo tan así, sino como medir sin tener el contexto de algo.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, por ejemplo, si yo voy a encontrar la relación entre la temperatura y la deformación de un material, pues yo tengo que implicar teorías.
+CAMILO ANDRÉS BARAJAS ROZO: Recordemos que soy ingeniero.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, hay una deformación de materiales que nos da una ecuación eh que vamos a ver si encontramos la ecuación de deformación de los materiales, que justamente eso no lo establece la termodinámica, ecuación de formación lineal.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Fíjense que esta es la ecuación que establece la deformación lineal.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, ¿qué quiere decir esto?
+CAMILO ANDRÉS BARAJAS ROZO: Si yo tengo un resorte, si yo tengo un tubo de metal, a ver, con respecto a la temperatura, acá está esta.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, acá yo tengo un tubo o una varilla o cualquier cosa lineal.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, yo quiero medir la deformación y quiero establecer una relación entre la deformación y la temperatura.
+CAMILO ANDRÉS BARAJAS ROZO: Pues yo tengo que tener en cuenta que todo eso se fundamenta en una teoría física.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces que justamente tenemos una varilla.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces el el delta de L, que L es la longitud del material, el delta es una diferencia, es igual a lambda, creo que esto es lambda, eh, o alfa, no recuerdo.
+CAMILO ANDRÉS BARAJAS ROZO: Bueno, esta esta letra griega que nos establece una constante de formación del material, la longitud inicial y la diferencia en las longitudes.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, justamente esa es como la ecuación que nos establece esta deformación de los materiales.
+CAMILO ANDRÉS BARAJAS ROZO: Y por acá tenemos ejemplos de eso.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, justamente si yo quiero hacer un estudio, pues yo me tengo que basar en teorías.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Yeah.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, justamente también para justificar que lo que estoy haciendo es correcto y esto de no confundir relación con causalidad, esto es muy importante.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, en investigación nos vamos a dar cuenta más adelante que vamos a definir la relación.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, hay una cosa que se llaman coeficientes de correlación de correla relación.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, ¿qué nos establecen estos coeficientes de correlación?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, hay uno que es muy interesante, que se utiliza para gráficas lineales, que es una correlación de Pierson.
+CAMILO ANDRÉS BARAJAS ROZO: Es este que está acá.
+CAMILO ANDRÉS BARAJAS ROZO: Esta es la correlación de Pierson.
+CAMILO ANDRÉS BARAJAS ROZO: La famosa correlación de Pierson.
+CAMILO ANDRÉS BARAJAS ROZO: Es una correlación lineal.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, ¿qué quiere decir?
+CAMILO ANDRÉS BARAJAS ROZO: Que es una correlación lineal que se basa en una gráfica pues lineal, ¿no?
+CAMILO ANDRÉS BARAJAS ROZO: O sea, conforme va creciendo el eje X, crece el eje Y. Entonces, yo puedo tener temperatura con respecto a deformación de un material.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, yo puedo definir una correlación entre la temperatura y la deformación del material.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces esta línea, estos son los puntos que nosotros medimos experimentalmente.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces esta línea es esa correlación.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, entre más se acerque, por ejemplo, la correlación de Pearson, acá está, entre más se acerque a uno significa que es una correlación perfecta.
+CAMILO ANDRÉS BARAJAS ROZO: O sea, que básicamente la ecuación lineal, que recordemos que la ecuación lineal es es e es y = mx + b, o sea, sigue esa relación, sigue esa ecuación, listo, que m es la pendiente, recordemos,
+CAMILO ANDRÉS BARAJAS ROZO: y y x serían las variables.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, conforme más se vaya alejando, fíjense que entre más se acerque es es uno.
+01:50:00
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, eso es una, fíjense, esta es la ecuación de correlación de Pieron.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, justamente entre mis variables, yo tengo que sacar este coeficiente R. ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces esta es la ecuación de Pearson.
+CAMILO ANDRÉS BARAJAS ROZO: Yo mido mi coeficiente R y si encuentro que hay una correlación, ese valor de R se acerca a 1. Conforme más se aleja de uno, significa que no hay una correlación.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, si se acerca -1, es una correlación inversamente proporcional.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, si la temperatura crece, la deformación disminuye o si la temperatura aumenta, la deformación crece.
+CAMILO ANDRÉS BARAJAS ROZO: Si ven la diferencia entre eh relación negativa y no negativa, acá hay una que es correlación cero.
+CAMILO ANDRÉS BARAJAS ROZO: Básicamente los puntos no se ajustan a una ecuación lineal.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, ¿qué quiere qué nos quiere decir esto de confundir correlación y causalidad?
+CAMILO ANDRÉS BARAJAS ROZO: Básicamente, ¿qué yo digo?
+CAMILO ANDRÉS BARAJAS ROZO: Bueno, si la temperatura se relaciona linealmente con la deformación de un material, Yo puedo establecer que ese edificio se cayó por un exceso de temperatura, pero ojo, la correlación no es causalidad, o sea,
+CAMILO ANDRÉS BARAJAS ROZO: no el el edificio no se cayó por causa de la correlación entre la temperatura y la deformación de un material.
+CAMILO ANDRÉS BARAJAS ROZO: También pudo ser una causa de vibración.
+CAMILO ANDRÉS BARAJAS ROZO: Hubo una frecuencia que se filtraba en las vigas y y se hubo una vibración del material y se cayó.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, eso pasa mucho.
+CAMILO ANDRÉS BARAJAS ROZO: Hay conclusiones en investigaciones en donde se establecen unas relaciones entre dos variables, se saca un coeficiente de Pierson y dice, "Bueno, es que esto se cayó o esto sucedió por esto, pero no es así." O sea,
+CAMILO ANDRÉS BARAJAS ROZO: si hay relaciones entre variables, pero no necesariamente esa es la causa y eso es un problema de la investigación cuantitativa.
+CAMILO ANDRÉS BARAJAS ROZO: Ahora, la investigación cualitativa.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, ¿qué nos establece la relación cualitativa?
+CAMILO ANDRÉS BARAJAS ROZO: La perdón, el enfoque investigación cualitativo.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, el enfoque es quali quali.
+CAMILO ANDRÉS BARAJAS ROZO: A diferencia del quanti, que son datos, mediciones, cuánto, quali, tómenlo como cualidades.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, lo cuantitativo, perdón, lo cualitativo se basa es en estudiar a la persona, es en un ámbito más humano.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, yo lo que hago es interpretar.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces se trata de describir a partir de las emociones o del contexto lo que estoy viendo, ¿no?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, por ejemplo, la lógica, ¿qué nos dice lo cualitativo?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, que es inductivo, interpretativo, ojo.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, aquí podemos encontrar una diferencia clave.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, miramos que en lo cuantitativo tenemos que desarrollar un instrumento, ¿no?, para justamente tomar esas variables.
+CAMILO ANDRÉS BARAJAS ROZO: En lo cualitativo, lo que yo debo hacer es que yo mismo soy el instrumento, yo soy el que estoy interpretando los datos.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Eso por esa parte.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces ahí el método no me define nada.
+CAMILO ANDRÉS BARAJAS ROZO: O sea, yo soy el que defino y hago las conclusiones.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Básicamente, eh, y acá básicamente pues los datos son los que determinan la nuestra conclusión y aquí básicamente soy yo, porque yo soy el que estoy interpretando a partir de esos datos.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, ¿cómo generamos los datos en lo cualitativo?
+CAMILO ANDRÉS BARAJAS ROZO: Puede ser textos, imágenes, discursos, observaciones.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, yo puedo enfocarme en eso, en estudiar un texto, en estudiar una observación.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, algo muy interesante en lo cualitativo puede ser la experiencia de usuario.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, nosotros estamos desarrollando una página web.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, nosotros podemos hacer un estudio cualitativo para ver cómo la gente se siente más cómodo respecto al diseño de una página web con respecto a otro.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, ¿cuál es el color que ellos prefieren?
+CAMILO ANDRÉS BARAJAS ROZO: ¿Cuál es la tipografía que prefieren?
+CAMILO ANDRÉS BARAJAS ROZO: Eso sería un estudio cualitativo, como intentar un poco medir más esa interacción humana.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, para eso se el enfoque cualitativo.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces ahí, ¿cuál es el tipo de muestreo que tenemos?
+CAMILO ANDRÉS BARAJAS ROZO: Es una muestreo intencional.
+CAMILO ANDRÉS BARAJAS ROZO: Pues obviamente es intencional porque nosotros nos vamos a enfocar en una sola cosa.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, ya sea en un texto, en una imagen, en una población muy específica, ahí no necesariamente tiene que ser representativa, ¿no?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, ¿cuál sería el análisis?
+CAMILO ANDRÉS BARAJAS ROZO: Pues el análisis parte de nosotros.
+CAMILO ANDRÉS BARAJAS ROZO: Ahí los instrumentos estadísticos pasarían como un segundo plano y más bien pasaría más bien por una interpretación que nosotros tengamos.
+CAMILO ANDRÉS BARAJAS ROZO: de esa información.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, por eso, ¿qué es lo que buscamos?
+CAMILO ANDRÉS BARAJAS ROZO: Interpretar, contextualizar y comprender.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, ¿cuál es el riesgo de una investigación cualitativa?
+CAMILO ANDRÉS BARAJAS ROZO: Pues interpretar sin rigor y perdón o generalizar desde pocos casos.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, yo no puedo decir que porque una persona le gusta esa plataforma, significa que a todas las personas les gusta ese diseño de la plataforma que estoy realizando.
+01:55:00
+CAMILO ANDRÉS BARAJAS ROZO: Estoy generalizando con un caso pequeño.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, yo tengo que hacer un estudio más amplio para determinar, bueno, es que los gustos en una plataforma bancaria se ajustan más a esto.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, yo puedo plantear mi diseño web de la plataforma conforme a este estudio que estoy haciendo acá.
+CAMILO ANDRÉS BARAJAS ROZO: interpretar sin rigor es básicamente eh es que es muy diciente la palabra, básicamente sacarme los resultados de cualquier lado.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces yo a pesar de que esté interpretando de que no me esté basando en datos, pues yo tengo que tener una metodología para hacerlo.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, de eso se refiere a interpretar sin rigor.
+CAMILO ANDRÉS BARAJAS ROZO: Y el último, el método mixto es básicamente que combina lo cuantitativo y lo cualitativo.
+CAMILO ANDRÉS BARAJAS ROZO: Algo importante de lo mixto es que es la solución facilista.
+CAMILO ANDRÉS BARAJAS ROZO: Hay gente que no se toma la molestia de determinar si lo que están haciendo es cualitativo o cuantitativo.
+CAMILO ANDRÉS BARAJAS ROZO: Y eso es muy fácil de ver.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, si tiene que ver con humanos o con experiencias, pues es cualitativo.
+CAMILO ANDRÉS BARAJAS ROZO: Si tiene que ver con fenómenos físicos, con temas de medición de variables, pues es cuantitativo.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, a veces es como yo les estoy hablando de de de vigas, ¿no?
+CAMILO ANDRÉS BARAJAS ROZO: Esto hablando de resistencia de materiales de las vigas, pues eso obviamente es cuantitativo porque yo voy a buscar justamente esa resistencia de la medición de las vigas.
+CAMILO ANDRÉS BARAJAS ROZO: Yo no voy a ir a preguntarle a una persona, oiga, ¿qué material cree que es mejor para una viga?
+CAMILO ANDRÉS BARAJAS ROZO: O sea, sí, pero no es netamente el enfoque de esa investigación.
+CAMILO ANDRÉS BARAJAS ROZO: O yo no puedo intentar medir, por ejemplo, eh, supongamos un mouse.
+CAMILO ANDRÉS BARAJAS ROZO: Listo, tengo un mouse.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, eso puede ser, lo enfoco desde el método cualitativo.
+CAMILO ANDRÉS BARAJAS ROZO: Yo busco de qué manera la gente se siente mejor con un mouse.
+CAMILO ANDRÉS BARAJAS ROZO: Yo estoy haciendo un estudio cualitativo.
+CAMILO ANDRÉS BARAJAS ROZO: Estoy preguntándole a la gente sensaciones, los sentimientos que les transmite una forma concreta de de un mouse, pero yo desde lo cualitativo puedo irme a la forma más eficiente de fabricar un mouse y que yo perda menos dinero,
+CAMILO ANDRÉS BARAJAS ROZO: pero no sería el enfoque y me tengo que enfocar en la ergonomía.
+CAMILO ANDRÉS BARAJAS ROZO: Eso pasa mucho con lo que es el tema de las cápsulas en la NASA.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces pasó que se enfocaron en un método cuantitativo para optimizar el espacio de las cápsulas de los transbordadores, fue algo que no funcionó porque la gente necesitaba comodidad, entonces un astronauta no podía rendir si no podía descansar bien.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces ahí hay necesario un método cualitativo para mirar qué es lo que a la gente le conviene.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces no se trata de hacer un zancocho de los dos, se trata de tener bien claro el enfoque.
+CAMILO ANDRÉS BARAJAS ROZO: Si es un enfoque netamente en la experiencia humana es cualitativo.
+CAMILO ANDRÉS BARAJAS ROZO: es un enfoque en la medición y en los datos, es un enfoque cuantitativo.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, por eso les digo que la solución facilista es el mixto, porque básicamente es no enfocarnos en una cosa o en la otra, pero no enfocarnos en nada.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, hay veces que que la gente lo hace es como por como por facilidad, es el método facilista, pero no se centra específicamente en un cualitativo o en un cuantitativo.
+CAMILO ANDRÉS BARAJAS ROZO: Un mixto es cuando en realidad lo amerita.
+CAMILO ANDRÉS BARAJAS ROZO: Por ejemplo, cuando se cae un avión.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, yo tengo que analizar los datos de por qué se cayó ese avión.
+CAMILO ANDRÉS BARAJAS ROZO: Tengo que analizar la caja negra, pero también le tengo que preguntar a las personas qué fue lo que pasó en el incidente, qué fue lo que observaron en el incidente.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, es un método mixto, pero en realidad lo amerita.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, hay que tener en cuenta muy bien esa parte.
+CAMILO ANDRÉS BARAJAS ROZO: Bueno, entonces por acá les dejo como una manera para escoger los tres enfoques.
+CAMILO ANDRÉS BARAJAS ROZO: Esto es como un diagrama muy sencillo.
+CAMILO ANDRÉS BARAJAS ROZO: Hm.
+CAMILO ANDRÉS BARAJAS ROZO: Ay, no recuerdo cómo se llama ese diagrama.
+CAMILO ANDRÉS BARAJAS ROZO: Bueno, pero es un diagrama de decisión.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, acá eh básicamente entonces necesito explicar por qué ocurre.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, cuantitativo que puede ser mixto, sí, cuantitativo.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, busco comprender el significado cualitativo, ¿no?
+CAMILO ANDRÉS BARAJAS ROZO: Eh, revisa tu pregunta, básicamente.
+CAMILO ANDRÉS BARAJAS ROZO: Bueno, entonces por acá les dejo también lo que es eh lo que se ve a la luz, no es un tema de investigación, sino un síntoma de la pregunta.
+CAMILO ANDRÉS BARAJAS ROZO: Bueno, estos son como más para que tengan en cuenta también el ámbito ético en la construcción de una pregunta de investigación.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, a veces no tenemos en cuenta lo que es la población.
+CAMILO ANDRÉS BARAJAS ROZO: Hay que tener en cuenta lo que es primero la pertinencia, la novedad, la viabilidad y la ética.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, ¿cuáles son esos riesgos?
+CAMILO ANDRÉS BARAJAS ROZO: ¿Cuál es esa población?
+CAMILO ANDRÉS BARAJAS ROZO: ¿Cuáles son esas comunidades que se ven afectadas?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, para yo construir mi pregunta de investigación, me tengo que basar en este embudo de acá.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, si mi investigación no es pertinente, pues no tiene sentido.
+CAMILO ANDRÉS BARAJAS ROZO: O si no genera novedad, pues también es una investigación que está pasada a recoger.
+CAMILO ANDRÉS BARAJAS ROZO: Es una investigación que no tiene cabida.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, quiero que se pregunten esto antes de hacerme el planteamiento de la investigación.
+02:00:00
+CAMILO ANDRÉS BARAJAS ROZO: Pregúntesen esto que está acá en el embudo y díganme si su investigación sí cumple con estos requisitos para lograr un planteamiento correcto de la pregunta de investigación.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, es importante también los antecedentes y la búsqueda.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, antes de yo plantearme una investigación como tal, tengo que hacer un proceso de una revisión.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, para eso existen lo que son unas bases, unas bases eh de investigación.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, existe Google Académico, existe Ipile Explorer, existe Scopus, existe la biblioteca de la universidad.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, estas bases de datos lo que contienen son artículos, libros, eh tesis y ahí es donde yo voy a mirar lo que se ha hecho en investigación.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, hay una cosa muy interesante que se llaman operadores buleanos, que estos operadores nos ayudan a filtrar entre palabras clave.
+CAMILO ANDRÉS BARAJAS ROZO: Eso se los dejo ahí como para que como para que lo averigüen un poco más.
+CAMILO ANDRÉS BARAJAS ROZO: Y bueno, básicamente eso es lo que quiero que revisen.
+CAMILO ANDRÉS BARAJAS ROZO: Todo esto quiero que lo tengan en cuenta para hacer el planteamiento de la investigación.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, plantee su pregunta de la investigación, definigación es cuantitativa, cualitativa o mixta.
+CAMILO ANDRÉS BARAJAS ROZO: Definan también cuál es esa hipótesis que ustedes se van a plantear y definigación o cuando se planteen la investigación, escriban esa problemática.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, ¿cuáles son las causas, consecuencias?
+CAMILO ANDRÉS BARAJAS ROZO: Su problemática es pertinente, tiene una viabilidad y tiene una ética.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces es importante eso para que lo vayan pensando.
+CAMILO ANDRÉS BARAJAS ROZO: Y por último, les quería mostrar esto también, pero no me alcanzó el tiempo.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, les pido por favor eh profundicen acerca de esto.
+CAMILO ANDRÉS BARAJAS ROZO: Eh esta esto es básicamente mostrarles un poco de normatividad ITE, normatividad APA y las consideraciones éticas que ustedes tienen que tener en cuenta.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, por acá nos habla de de unas leyes que son bien importantes, leyes de protección de tratamiento de los datos.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Listo?
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, la ley colombiana nos establece unas una ley de protección de tratamiento de los datos.
+CAMILO ANDRÉS BARAJAS ROZO: Hay unos tipos de licencias también de derechos de autor.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, tengan en cuenta eso a la hora de citar.
+CAMILO ANDRÉS BARAJAS ROZO: Y entonces la próxima clase estaremos abordando lo que es eh bueno, esto también por favor revísenlo, que esto es matriz de vester.
+CAMILO ANDRÉS BARAJAS ROZO: Esto es básicamente para encontrar lo que son nuestras objetivos como tal y darle como un foco al a los objetivos.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, la siguiente clase vamos a seguir profundizando sobre esta temática y vamos a a finalizar con este primer esquema de investigación en donde tenemos la hipótesis, la problematización, la pregunta problema y los objetivos.
+CAMILO ANDRÉS BARAJAS ROZO: Listo.
+CAMILO ANDRÉS BARAJAS ROZO: No sé si tienen dudas, preguntas, comentarios.
+CAMILO ANDRÉS BARAJAS ROZO: ¿Todo está claro?
+CAMILO ANDRÉS BARAJAS ROZO: Listo.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, recuerden que el primer quiz quedó para el viernes, para el viernes 10 de de diciembre.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, yo creo que si no más.
+CAMILO ANDRÉS BARAJAS ROZO: Entonces, les deseo una feliz tarde.
+CAMILO ANDRÉS BARAJAS ROZO: Eh, buen provecho los que van a almorzar ahorita y nos estaremos viendo la siguiente semana.
+ANDREA VERÓNICA CASTELBLANCO URREGO: Gracias, profe.
+CAMILO ANDRÉS BARAJAS ROZO: Vale, hasta luego.
+CAMILO ANDRÉS BARAJAS ROZO: Muchas gracias.
+CAMILO ANDRÉS BARAJAS ROZO: M.
+La reunión finalizó después de 02:03:22 👋
+Esta transcripción editable se generó automáticamente y puede contener errores. Los usuarios también pueden cambiar el texto después de que se cree.
