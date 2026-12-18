@@ -22,8 +22,9 @@ investigacion_ingenieria/
 │   ├── estado_arte/                   # Matriz sistemática de referentes (12 artículos indexados)
 │   ├── planes/                        # Planes de trabajo e historial de retroalimentación del docente
 │   └── transcripciones/               # Transcripciones de las sesiones sincrónicas
-└── sustentacion/                      # Material de apoyo visual para la sustentación
-    ├── README.md                      # Guía de uso de la presentación
+└── sustentacion/                      # Material para la sustentación (10 minutos)
+    ├── README.md                      # Guía de uso de la presentación y tiempos
+    ├── guion_sustentacion_10min.md    # Guion hablado en primera persona + banco de preguntas
     └── presentacion_aca_final.html    # Presentación web interactiva (11 diapositivas)
 ```
 
@@ -33,7 +34,7 @@ investigacion_ingenieria/
 
 1. **Antes de subir a la plataforma:** Abre `TABARES_CRISTIAN_ACA_FINAL.docx` y reemplaza `[Completar código estudiantil]` en la portada por tu código estudiantil oficial, luego vuelve a exportar a PDF si lo deseas.
 2. **Gestión bibliográfica:** Importa `referencias_zotero.ris` en Zotero para tener las 20 referencias con sus DOIs y URLs oficiales listos para citar o validar.
-3. **Estudio para sustentación:** Navega las 11 diapositivas de `sustentacion/presentacion_aca_final.html` (usa las flechas `←` y `→`).
+3. **Estudio para sustentación:** Revisa `sustentacion/guion_sustentacion_10min.md` mientras navegas las 11 diapositivas de `sustentacion/presentacion_aca_final.html` (usa las flechas `←` y `→`).
 
 ---
 
